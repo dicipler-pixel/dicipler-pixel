@@ -1,0 +1,20 @@
+[
+  {
+    "family": "additive_id_ad",
+    "file": "m4_exact_conditioned_8_33_additive_id_ad.json",
+    "parameter_scale": 10000,
+    "nonzero_prices": 561,
+    "total_price": 9999,
+    "minimum_clean_score": 9,
+    "minimizer_count": 1
+  },
+  {
+    "family": "additive_id_ad_offset",
+    "file": "m4_exact_conditioned_8_33_additive_id_ad_offset.json",
+    "parameter_scale": 10000,
+    "nonzero_prices": 576,
+    "total_price": 10020,
+    "minimum_clean_score": 8,
+    "minimizer_count": 1
+  }
+]

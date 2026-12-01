@@ -1,0 +1,37 @@
+{
+  "q": 64,
+  "v": 4161,
+  "k": 65,
+  "seed": 5351138,
+  "seed_hex": "0x51a6e2",
+  "MC_trials": 20000,
+  "python_version": "3.12.14",
+  "sampler": "random.Random(seed).sample(range(4161),65), independent uniform subsets",
+  "quantile": "nearest rank, ceil(p*n)-1 zero-based index",
+  "singer_units": 2592,
+  "singer_mean_max_forward_gap": "21953/72",
+  "singer_population_variance": "31740503/5184",
+  "singer_quantiles": {
+    "0.025": 196,
+    "0.25": 250,
+    "0.5": 288,
+    "0.75": 336,
+    "0.975": 542
+  },
+  "MC_mean_max_forward_gap": "6072679/20000",
+  "MC_population_variance": "2049301222959/400000000",
+  "MC_quantiles": {
+    "0.025": 202,
+    "0.25": 253,
+    "0.5": 291,
+    "0.75": 340,
+    "0.975": 479
+  },
+  "MC_min": 153,
+  "MC_max": 817,
+  "MC_tail_at_A64_568_count": 106,
+  "MC_tail_at_A64_568_fraction": "53/10000",
+  "singer_units_above_MC_median": 1224,
+  "singer_units_inside_MC_central95": 2448,
+  "A64_global_max_forward_gap": 568
+}

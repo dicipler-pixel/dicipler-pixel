@@ -1,0 +1,45 @@
+{
+  "moving_parallelogram": {
+    "instance": "b=2,q=4,k=8,D=7400",
+    "atoms": 44,
+    "conclusion": "all 16 transferred profiles DEAD as universal support-exclusion families; this does not disturb their separate finite (8,33) certificates"
+  },
+  "multiple_copy": {
+    "instances": [
+      {
+        "parent": "Singer_p251",
+        "K": 268,
+        "D": 69657,
+        "signed_gain": 2167,
+        "R_copy_modulus": 16,
+        "mixture_min_slacks": [
+          11,
+          0
+        ]
+      },
+      {
+        "parent": "Bose_p251",
+        "K": 267,
+        "D": 69210,
+        "signed_gain": 2079,
+        "R_copy_modulus": 16,
+        "mixture_min_slacks": [
+          35,
+          0
+        ]
+      },
+      {
+        "parent": "Ruzsa_p251",
+        "K": 266,
+        "D": 69867,
+        "signed_gain": 889,
+        "R_copy_modulus": 16,
+        "mixture_min_slacks": [
+          15,
+          0
+        ]
+      }
+    ],
+    "conclusion": "each atom already has unconditioned load 16 at the copy modulus; they are not model-2/model-3 counterlaws. Their role here is the fixed signed-gain stress test and the separate 2/sqrt(b(b+2)) ceiling, not a refutation of a conditioned Farkas certificate."
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "k": 6,
+    "D": 16,
+    "configurations": 1365,
+    "minimum": 34,
+    "nonzero_rows": 41,
+    "total_weight": 1003,
+    "status": "PROOF (finite exhaustive certificate)"
+  },
+  {
+    "k": 7,
+    "D": 24,
+    "configurations": 33649,
+    "minimum": 34,
+    "nonzero_rows": 183,
+    "total_weight": 9997,
+    "status": "PROOF (finite exhaustive certificate)"
+  },
+  {
+    "k": 8,
+    "D": 33,
+    "configurations": 906192,
+    "minimum": 2,
+    "nonzero_rows": 586,
+    "total_weight": 9996,
+    "status": "PROOF (finite exhaustive certificate)"
+  },
+  {
+    "k": 9,
+    "D": 43,
+    "configurations": 26978328,
+    "minimum": 8,
+    "nonzero_rows": 1248,
+    "total_weight": 100010,
+    "status": "PROOF (finite exhaustive certificate)"
+  }
+]

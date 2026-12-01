@@ -1,0 +1,38 @@
+{
+  "grade": "COMPUTATION; nine declared D=150 fibers and one separate D=151 OPT15 control; no bound or instrument-validity claim",
+  "fixed_survivor_cells": "126/126 pair-stage cells and 18/18 raw/window cells match archived CSV",
+  "archived_pairs_field": "first-zero gap-pair count + 1 on 9/9 rows",
+  "adaptive_fewer_pairs": 2,
+  "adaptive_more_pairs": 2,
+  "equal_pairs": 5,
+  "fewer_pairs_with_no_more_scans": 2,
+  "more_pairs_with_no_fewer_scans": 2,
+  "fewer_pairs_with_exactly_equal_scans": 0,
+  "more_pairs_with_exactly_equal_scans": 0,
+  "adaptive_more_total_scans": 6,
+  "adaptive_fewer_total_scans": 3,
+  "adaptive_equal_total_scans": 0,
+  "decision_line_verdict": "TIE",
+  "strict_exact_equal_scans_verdict": "TIE",
+  "control": "OPT15 survived every round both arms and is the unique survivor after full 14-pair run",
+  "false_certificate": "REJECTED at generation; exit 4",
+  "posthoc_weighting_case": "52-63-80 stage 6: pair 9-10 score 5312 leaves 2447; pair 1-3 score 4951 leaves 2256",
+  "cross_review_m1": {
+    "checked": true,
+    "m1_results_path": ".ultramath/smx2zpw44/m1/adaptive_results.json",
+    "fibers": 10,
+    "pair_stage_cells": 146,
+    "internal_rounds": 987,
+    "adaptive_score_cells": 1022,
+    "result": "EXACT MATCH",
+    "stage_breakdown": {
+      "nine_fiber_arm_stages": 118,
+      "control_arm_stages": 28,
+      "total": 146
+    },
+    "m1_report_path": ".ultramath/smx2zpw44/m1/MEETING_ADAPTIVE_ORDER_m1.md",
+    "m1_report_sha256": "6f10cea4f3ebe565b3bfb40f808f645e7a9c14a498ea668a676160787acc0c4e",
+    "m1_report_review": "ACCEPTED: no technical blocker",
+    "m1_data_sha256_at_review": "3b79f2e9e7db066edf1032ccf6b32afcdaf4cc691dd93cfe9413a596bbe0f9b3"
+  }
+}

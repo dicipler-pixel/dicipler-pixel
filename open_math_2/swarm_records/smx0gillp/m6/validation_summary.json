@@ -1,0 +1,548 @@
+{
+  "status": "ALL_13_EXACT_CERTIFICATES_AND_MINIMIZERS_PASS",
+  "rows": [
+    {
+      "k": 12,
+      "D": 72,
+      "W": 987,
+      "W_by_type": {
+        "c": 156,
+        "u": 47,
+        "p": 734,
+        "v": 50
+      },
+      "B_dirty_bound": 73759,
+      "dirty_multiplier_beta": 73760,
+      "minimum_clean_score": 44,
+      "minimizer": [
+        0,
+        1,
+        13,
+        25,
+        35,
+        46,
+        49,
+        57,
+        63,
+        65,
+        67,
+        72
+      ],
+      "ordered_configurations": 461738052776,
+      "clean_orientations": 121049800,
+      "canonical_clean_scored": 60524900,
+      "exact_margin": "44/987",
+      "nonzero_prices": 358,
+      "price_types": {
+        "c": 66,
+        "u": 6,
+        "p": 285,
+        "v": 1
+      },
+      "sha256": "867f474fdc17f150dc0eac6625f7386d463ddba320be0cf069c7ffc0ffbe17f2",
+      "independent_original_enumerator_replay": "PASS: same minimum, minimizer, total and clean counts"
+    },
+    {
+      "k": 12,
+      "D": 73,
+      "W": 987,
+      "W_by_type": {
+        "c": 156,
+        "u": 47,
+        "p": 734,
+        "v": 50
+      },
+      "B_dirty_bound": 73759,
+      "dirty_multiplier_beta": 73760,
+      "minimum_clean_score": 72,
+      "minimizer": [
+        0,
+        1,
+        4,
+        7,
+        10,
+        19,
+        27,
+        35,
+        49,
+        60,
+        71,
+        73
+      ],
+      "ordered_configurations": 536211932256,
+      "clean_orientations": 113014800,
+      "canonical_clean_scored": 56507400,
+      "exact_margin": "24/329",
+      "nonzero_prices": 358,
+      "price_types": {
+        "c": 66,
+        "u": 6,
+        "p": 285,
+        "v": 1
+      },
+      "sha256": "c6d277dd16c65a4023010cd5937d08b81e2c8e9c419e57787da022797499f243"
+    },
+    {
+      "k": 12,
+      "D": 74,
+      "W": 987,
+      "W_by_type": {
+        "c": 156,
+        "u": 47,
+        "p": 734,
+        "v": 50
+      },
+      "B_dirty_bound": 73759,
+      "dirty_multiplier_beta": 73760,
+      "minimum_clean_score": 49,
+      "minimizer": [
+        0,
+        1,
+        8,
+        19,
+        25,
+        30,
+        39,
+        46,
+        59,
+        62,
+        72,
+        74
+      ],
+      "ordered_configurations": 621324937376,
+      "clean_orientations": 166351716,
+      "canonical_clean_scored": 83175858,
+      "exact_margin": "7/141",
+      "nonzero_prices": 358,
+      "price_types": {
+        "c": 66,
+        "u": 6,
+        "p": 285,
+        "v": 1
+      },
+      "sha256": "fbfc014fe43a4a5defd5b243e01ffe20f10f49adc84cf55f82615d10787ec1ce"
+    },
+    {
+      "k": 12,
+      "D": 75,
+      "W": 987,
+      "W_by_type": {
+        "c": 156,
+        "u": 47,
+        "p": 734,
+        "v": 50
+      },
+      "B_dirty_bound": 73759,
+      "dirty_multiplier_beta": 73760,
+      "minimum_clean_score": 44,
+      "minimizer": [
+        0,
+        1,
+        9,
+        12,
+        17,
+        22,
+        36,
+        43,
+        50,
+        69,
+        73,
+        75
+      ],
+      "ordered_configurations": 718406958841,
+      "clean_orientations": 204113892,
+      "canonical_clean_scored": 102056946,
+      "exact_margin": "44/987",
+      "nonzero_prices": 358,
+      "price_types": {
+        "c": 66,
+        "u": 6,
+        "p": 285,
+        "v": 1
+      },
+      "sha256": "9769f5ac37fa67084fcd768f01936a3a49402d4f08c9c8c2c3b567171fefd1ff"
+    },
+    {
+      "k": 12,
+      "D": 76,
+      "W": 987,
+      "W_by_type": {
+        "c": 156,
+        "u": 47,
+        "p": 734,
+        "v": 50
+      },
+      "B_dirty_bound": 73759,
+      "dirty_multiplier_beta": 73760,
+      "minimum_clean_score": 48,
+      "minimizer": [
+        0,
+        3,
+        10,
+        17,
+        31,
+        33,
+        51,
+        52,
+        63,
+        67,
+        71,
+        76
+      ],
+      "ordered_configurations": 828931106355,
+      "clean_orientations": 306025920,
+      "canonical_clean_scored": 153012960,
+      "exact_margin": "16/329",
+      "nonzero_prices": 358,
+      "price_types": {
+        "c": 66,
+        "u": 6,
+        "p": 285,
+        "v": 1
+      },
+      "sha256": "f590cb7fdb2d0a1124604907d66727de9916f51b857ff0f35d856e672dbbcc2a"
+    },
+    {
+      "k": 12,
+      "D": 77,
+      "W": 987,
+      "W_by_type": {
+        "c": 156,
+        "u": 47,
+        "p": 734,
+        "v": 50
+      },
+      "B_dirty_bound": 73759,
+      "dirty_multiplier_beta": 73760,
+      "minimum_clean_score": 37,
+      "minimizer": [
+        0,
+        1,
+        5,
+        18,
+        25,
+        35,
+        46,
+        54,
+        62,
+        68,
+        74,
+        77
+      ],
+      "ordered_configurations": 954526728530,
+      "clean_orientations": 320884676,
+      "canonical_clean_scored": 160442338,
+      "exact_margin": "37/987",
+      "nonzero_prices": 358,
+      "price_types": {
+        "c": 66,
+        "u": 6,
+        "p": 285,
+        "v": 1
+      },
+      "sha256": "3f4f07bd255d026908634a34f665869cc07347f34f1045a9d209540c4bb892d6"
+    },
+    {
+      "k": 12,
+      "D": 78,
+      "W": 987,
+      "W_by_type": {
+        "c": 156,
+        "u": 47,
+        "p": 734,
+        "v": 50
+      },
+      "B_dirty_bound": 73759,
+      "dirty_multiplier_beta": 73760,
+      "minimum_clean_score": 28,
+      "minimizer": [
+        0,
+        1,
+        4,
+        16,
+        28,
+        38,
+        52,
+        59,
+        61,
+        70,
+        72,
+        78
+      ],
+      "ordered_configurations": 1096993404430,
+      "clean_orientations": 455495618,
+      "canonical_clean_scored": 227747809,
+      "exact_margin": "4/141",
+      "nonzero_prices": 358,
+      "price_types": {
+        "c": 66,
+        "u": 6,
+        "p": 285,
+        "v": 1
+      },
+      "sha256": "84c1b1427eefda8da6be8bf56bc7995d8f0e824194800903d528eeb3af825765"
+    },
+    {
+      "k": 12,
+      "D": 79,
+      "W": 1000,
+      "W_by_type": {
+        "c": 91,
+        "u": 138,
+        "p": 474,
+        "v": 297
+      },
+      "B_dirty_bound": 47720,
+      "dirty_multiplier_beta": 47721,
+      "minimum_clean_score": 77,
+      "minimizer": [
+        0,
+        3,
+        11,
+        18,
+        20,
+        37,
+        50,
+        51,
+        63,
+        73,
+        75,
+        79
+      ],
+      "ordered_configurations": 1258315963905,
+      "clean_orientations": 522991248,
+      "canonical_clean_scored": 261495624,
+      "exact_margin": "77/1000",
+      "nonzero_prices": 17,
+      "price_types": {
+        "c": 3,
+        "u": 2,
+        "p": 11,
+        "v": 1
+      },
+      "sha256": "043d2c4dd88be8365565c20a3fa8ca50658b36073b7ce7cdaa5269b0990315de"
+    },
+    {
+      "k": 12,
+      "D": 80,
+      "W": 1000,
+      "W_by_type": {
+        "c": 87,
+        "u": 123,
+        "p": 533,
+        "v": 257
+      },
+      "B_dirty_bound": 53597,
+      "dirty_multiplier_beta": 53598,
+      "minimum_clean_score": 117,
+      "minimizer": [
+        0,
+        1,
+        4,
+        7,
+        12,
+        17,
+        27,
+        41,
+        50,
+        59,
+        78,
+        80
+      ],
+      "ordered_configurations": 1440680596355,
+      "clean_orientations": 760556156,
+      "canonical_clean_scored": 380278078,
+      "exact_margin": "117/1000",
+      "nonzero_prices": 37,
+      "price_types": {
+        "c": 7,
+        "u": 5,
+        "p": 24,
+        "v": 1
+      },
+      "sha256": "21c275f7ce3cd2613eef27f7b20fad03fdfa997782ee1c84dc24db751e83c91a"
+    },
+    {
+      "k": 12,
+      "D": 81,
+      "W": 998,
+      "W_by_type": {
+        "c": 89,
+        "u": 170,
+        "p": 541,
+        "v": 198
+      },
+      "B_dirty_bound": 54448,
+      "dirty_multiplier_beta": 54449,
+      "minimum_clean_score": 21,
+      "minimizer": [
+        0,
+        2,
+        3,
+        19,
+        31,
+        36,
+        46,
+        57,
+        61,
+        68,
+        75,
+        81
+      ],
+      "ordered_configurations": 1646492110120,
+      "clean_orientations": 882894276,
+      "canonical_clean_scored": 441447138,
+      "exact_margin": "21/998",
+      "nonzero_prices": 36,
+      "price_types": {
+        "c": 5,
+        "u": 4,
+        "p": 26,
+        "v": 1
+      },
+      "sha256": "3a1a68fb7632c9c16194ca7a4b1007b8d59d13a69b9e6543eb6c8daf8615d1e3"
+    },
+    {
+      "k": 12,
+      "D": 82,
+      "W": 1002,
+      "W_by_type": {
+        "c": 186,
+        "u": 217,
+        "p": 435,
+        "v": 164
+      },
+      "B_dirty_bound": 44089,
+      "dirty_multiplier_beta": 44090,
+      "minimum_clean_score": 61,
+      "minimizer": [
+        0,
+        2,
+        14,
+        25,
+        32,
+        36,
+        53,
+        58,
+        63,
+        73,
+        79,
+        82
+      ],
+      "ordered_configurations": 1878392407320,
+      "clean_orientations": 1094786448,
+      "canonical_clean_scored": 547393224,
+      "exact_margin": "61/1002",
+      "nonzero_prices": 55,
+      "price_types": {
+        "c": 8,
+        "u": 8,
+        "p": 38,
+        "v": 1
+      },
+      "sha256": "3df284942a5c61f69a7e3b4299b967e8b6a5ba557d1828e58571c381e0927d41"
+    },
+    {
+      "k": 12,
+      "D": 83,
+      "W": 999,
+      "W_by_type": {
+        "c": 91,
+        "u": 275,
+        "p": 524,
+        "v": 109
+      },
+      "B_dirty_bound": 52857,
+      "dirty_multiplier_beta": 52858,
+      "minimum_clean_score": 22,
+      "minimizer": [
+        0,
+        1,
+        9,
+        17,
+        30,
+        33,
+        36,
+        61,
+        71,
+        76,
+        81,
+        83
+      ],
+      "ordered_configurations": 2139280241670,
+      "clean_orientations": 1332100988,
+      "canonical_clean_scored": 666050494,
+      "exact_margin": "22/999",
+      "nonzero_prices": 108,
+      "price_types": {
+        "c": 9,
+        "u": 16,
+        "p": 82,
+        "v": 1
+      },
+      "sha256": "10eb6a3270a9ef8a31e1d76d9a3c154567169604c879b8f0ba912762537be902"
+    },
+    {
+      "k": 12,
+      "D": 84,
+      "W": 999,
+      "W_by_type": {
+        "c": 120,
+        "u": 178,
+        "p": 614,
+        "v": 87
+      },
+      "B_dirty_bound": 61818,
+      "dirty_multiplier_beta": 61819,
+      "minimum_clean_score": 15,
+      "minimizer": [
+        0,
+        1,
+        8,
+        15,
+        26,
+        29,
+        32,
+        45,
+        49,
+        72,
+        82,
+        84
+      ],
+      "ordered_configurations": 2432332329570,
+      "clean_orientations": 1889322090,
+      "canonical_clean_scored": 944661045,
+      "exact_margin": "5/333",
+      "nonzero_prices": 164,
+      "price_types": {
+        "c": 23,
+        "u": 12,
+        "p": 128,
+        "v": 1
+      },
+      "sha256": "ab2465870bbf544438f0344489b7002181a7e7857cecdc4fd258423af8fd2770"
+    }
+  ],
+  "upper_witness": {
+    "D": 85,
+    "ruler": [
+      0,
+      2,
+      6,
+      24,
+      29,
+      40,
+      43,
+      55,
+      68,
+      75,
+      76,
+      85
+    ],
+    "distinct_differences": 66,
+    "M4_point_mass_feasible": true,
+    "scope": "upper witness only; this script does not exclude D<72"
+  },
+  "scope": "Exclusions for each D=72..84; no monotonicity and no exclusion claim for D<72.",
+  "independent_full_replay": "Original enumerator at D=72; original/fast controls also at (8,33),(9,43),(11,71)."
+}

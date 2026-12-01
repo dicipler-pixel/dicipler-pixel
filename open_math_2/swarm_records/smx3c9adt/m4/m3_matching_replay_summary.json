@@ -1,0 +1,10 @@
+{
+  "witnesses_verified": 310,
+  "construction_integer_Golomb_and_modular_Sidon_verified_rulers": 155,
+  "minimum_matching_over_k": {
+    "one_sided_singer": "15/31",
+    "one_sided_bose": "29/61",
+    "both_required_singer": "13/72",
+    "both_required_bose": "13/73"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "input": "PRICE_EXAMPLE_T6_m6.csv",
+  "input_sha256": "05deb3ff2f5882d6b1e4cd8c957f8e2135541358f279ed7e63b21c7e540b6768",
+  "declared_order": "synthetic T=6 ladder, not a pool price vector",
+  "length": 6,
+  "claimed_T": "6",
+  "T_fit_status": "EXACTLY_ONE_T",
+  "common_T": "6",
+  "distinct_defined_T": [
+    "6"
+  ],
+  "impossible_zero_denominator_steps": 0,
+  "unconstrained_zero_over_zero_steps": 0,
+  "squaring_residual_common_T": "NOT_APPLICABLE"
+}

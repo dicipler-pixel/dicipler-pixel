@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "rows": 32,
+  "nonSidon_rows": 30,
+  "sidon_control_rows": 2,
+  "reflection_checks": 32,
+  "collision_anatomy_checks_C2_equals_AP_plus_2P": 32,
+  "nonzero_H_triangle_rows": 32,
+  "kD_mQ_groups": 28,
+  "kD_mQ_groups_with_abs_H_variation": [
+    {
+      "k": 13,
+      "D": 106,
+      "m": 45,
+      "Q": 346,
+      "values": [
+        2154,
+        2250
+      ],
+      "atoms": [
+        {
+          "name": "k13_D106_class3",
+          "H": 2250,
+          "H_triangle": 750,
+          "C2": 5,
+          "three_AP": 1,
+          "marks": "0 1 5 17 31 37 39 50 60 79 88 103 106"
+        },
+        {
+          "name": "k13_D106_class6",
+          "H": -2250,
+          "H_triangle": -750,
+          "C2": 9,
+          "three_AP": 1,
+          "marks": "0 1 16 24 45 57 63 70 74 84 101 104 106"
+        },
+        {
+          "name": "k13_D106_class10",
+          "H": -2154,
+          "H_triangle": -708,
+          "C2": 5,
+          "three_AP": 3,
+          "marks": "0 2 9 35 43 55 61 74 77 91 101 102 106"
+        }
+      ]
+    }
+  ],
+  "kD_mQ_groups_with_abs_H_triangle_variation": [
+    {
+      "k": 13,
+      "D": 106,
+      "m": 45,
+      "Q": 346,
+      "values": [
+        708,
+        750
+      ],
+      "atoms": [
+        {
+          "name": "k13_D106_class3",
+          "H": 2250,
+          "H_triangle": 750,
+          "C2": 5,
+          "three_AP": 1,
+          "marks": "0 1 5 17 31 37 39 50 60 79 88 103 106"
+        },
+        {
+          "name": "k13_D106_class6",
+          "H": -2250,
+          "H_triangle": -750,
+          "C2": 9,
+          "three_AP": 1,
+          "marks": "0 1 16 24 45 57 63 70 74 84 101 104 106"
+        },
+        {
+          "name": "k13_D106_class10",
+          "H": -2154,
+          "H_triangle": -708,
+          "C2": 5,
+          "three_AP": 3,
+          "marks": "0 2 9 35 43 55 61 74 77 91 101 102 106"
+        }
+      ]
+    }
+  ],
+  "cross_diameter_same_k_mQ_absH_witness": [
+    {
+      "name": "k13_D105_class0",
+      "k": 13,
+      "D": 105,
+      "m": 45,
+      "Q": 346,
+      "H": -2250,
+      "H_triangle": -750,
+      "C2": 7,
+      "three_AP": 1,
+      "marks": "0 1 5 28 35 48 64 73 79 81 91 102 105"
+    },
+    {
+      "name": "k13_D106_class3",
+      "k": 13,
+      "D": 106,
+      "m": 45,
+      "Q": 346,
+      "H": 2250,
+      "H_triangle": 750,
+      "C2": 5,
+      "three_AP": 1,
+      "marks": "0 1 5 17 31 37 39 50 60 79 88 103 106"
+    }
+  ],
+  "cross_diameter_note": "Reflection of either row also equalizes the signed H and H_triangle while preserving D,m,Q.",
+  "note": "Secondary structural panel; same-k,D atoms do not estimate a diameter correlation."
+}

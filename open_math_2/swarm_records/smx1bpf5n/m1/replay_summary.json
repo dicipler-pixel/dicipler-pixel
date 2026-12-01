@@ -1,0 +1,19 @@
+{
+  "all_admissible_pairs_checked": 9185,
+  "control_bad_refused": true,
+  "dead_end_true_rejections": 10,
+  "exact_horizon_errors": 0,
+  "fft_audited_horizons": 136,
+  "fft_audits_pass": true,
+  "first_unlabelled_control_difference_z": 49,
+  "horizons_attempted": 137,
+  "horizons_refused": 1,
+  "output": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/.ultramath/smx1bpf5n/m1/ball2_ordered_light.json",
+  "rejections_checked": 3928,
+  "same_spectrum_coordinate_label_divergences": 12,
+  "same_spectrum_index_label_divergences": 11,
+  "sha256": "82fcea1acb244ff6ee6d3d12b955f97dbf793ff0d224526d4cc26cceb714295c",
+  "survivors_checked": 28,
+  "worst_fft_residual": 8.881784197001252e-16,
+  "xz_filtered_true_rejections": 5219
+}

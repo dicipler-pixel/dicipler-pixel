@@ -1,0 +1,398 @@
+{
+  "grade": "COMPUTATION: construction-conditioned random samples",
+  "distribution_warning": "Not uniform over Sidon rulers; finite-field subset/cut/endpoint ensemble",
+  "samples_per_k": 1,
+  "seed_scheme": "seed + 1000003*k",
+  "seed": 20261128,
+  "max_attempts": 200000,
+  "seconds": 2.585582733154297,
+  "rows": [
+    {
+      "k": 17,
+      "D": 269,
+      "reference_D": 199,
+      "samples": 1,
+      "attempts": 831,
+      "attempts_per_success": 831.0,
+      "families": [
+        {
+          "name": "Bose_Chowla",
+          "modulus": 288,
+          "base_size": 17,
+          "polynomial_or_CRT": [
+            3,
+            1,
+            1
+          ],
+          "primitive_polynomial_search_trials": 36
+        },
+        {
+          "name": "Ruzsa_CRT_p19",
+          "modulus": 342,
+          "base_size": 18,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "endpoint_collision_right": 358,
+        "endpoint_collision_left": 357,
+        "no_orientation_accepted": 357,
+        "base_diameter_not_below_D": 473
+      }
+    },
+    {
+      "k": 18,
+      "D": 292,
+      "reference_D": 216,
+      "samples": 1,
+      "attempts": 10,
+      "attempts_per_success": 10.0,
+      "families": [
+        {
+          "name": "Singer",
+          "modulus": 307,
+          "base_size": 18,
+          "polynomial_or_CRT": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "primitive_polynomial_search_trials": 581
+        },
+        {
+          "name": "Ruzsa_CRT_p19",
+          "modulus": 342,
+          "base_size": 18,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 5,
+        "endpoint_collision_right": 5,
+        "endpoint_collision_left": 4,
+        "no_orientation_accepted": 4
+      }
+    },
+    {
+      "k": 19,
+      "D": 333,
+      "reference_D": 246,
+      "samples": 1,
+      "attempts": 1416,
+      "attempts_per_success": 1416.0,
+      "families": [
+        {
+          "name": "Bose_Chowla",
+          "modulus": 360,
+          "base_size": 19,
+          "polynomial_or_CRT": [
+            2,
+            1,
+            1
+          ],
+          "primitive_polynomial_search_trials": 21
+        },
+        {
+          "name": "Ruzsa_CRT_p23",
+          "modulus": 506,
+          "base_size": 22,
+          "polynomial_or_CRT": "CRT with primitive root 5",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "endpoint_collision_right": 419,
+        "endpoint_collision_left": 418,
+        "no_orientation_accepted": 418,
+        "base_diameter_not_below_D": 997
+      }
+    },
+    {
+      "k": 20,
+      "D": 383,
+      "reference_D": 283,
+      "samples": 1,
+      "attempts": 9,
+      "attempts_per_success": 9.0,
+      "families": [
+        {
+          "name": "Singer",
+          "modulus": 381,
+          "base_size": 20,
+          "polynomial_or_CRT": [
+            4,
+            0,
+            4,
+            1
+          ],
+          "primitive_polynomial_search_trials": 1088
+        },
+        {
+          "name": "Ruzsa_CRT_p23",
+          "modulus": 506,
+          "base_size": 22,
+          "polynomial_or_CRT": "CRT with primitive root 5",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 3,
+        "endpoint_collision_right": 5,
+        "endpoint_collision_left": 5,
+        "no_orientation_accepted": 5
+      }
+    },
+    {
+      "k": 21,
+      "D": 450,
+      "reference_D": 333,
+      "samples": 1,
+      "attempts": 83,
+      "attempts_per_success": 83.0,
+      "families": [
+        {
+          "name": "Bose_Chowla",
+          "modulus": 528,
+          "base_size": 23,
+          "polynomial_or_CRT": [
+            5,
+            2,
+            1
+          ],
+          "primitive_polynomial_search_trials": 95
+        },
+        {
+          "name": "Ruzsa_CRT_p23",
+          "modulus": 506,
+          "base_size": 22,
+          "polynomial_or_CRT": "CRT with primitive root 5",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 65,
+        "endpoint_collision_right": 18,
+        "endpoint_collision_left": 17,
+        "no_orientation_accepted": 17
+      }
+    },
+    {
+      "k": 22,
+      "D": 481,
+      "reference_D": 356,
+      "samples": 1,
+      "attempts": 928,
+      "attempts_per_success": 928.0,
+      "families": [
+        {
+          "name": "Bose_Chowla",
+          "modulus": 528,
+          "base_size": 23,
+          "polynomial_or_CRT": [
+            5,
+            2,
+            1
+          ],
+          "primitive_polynomial_search_trials": 95
+        },
+        {
+          "name": "Ruzsa_CRT_p23",
+          "modulus": 506,
+          "base_size": 22,
+          "polynomial_or_CRT": "CRT with primitive root 5",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 399,
+        "endpoint_collision_right": 528,
+        "endpoint_collision_left": 528,
+        "no_orientation_accepted": 528
+      }
+    },
+    {
+      "k": 23,
+      "D": 503,
+      "reference_D": 372,
+      "samples": 1,
+      "attempts": 152,
+      "attempts_per_success": 152.0,
+      "families": [
+        {
+          "name": "Bose_Chowla",
+          "modulus": 528,
+          "base_size": 23,
+          "polynomial_or_CRT": [
+            5,
+            2,
+            1
+          ],
+          "primitive_polynomial_search_trials": 95
+        },
+        {
+          "name": "Ruzsa_CRT_p29",
+          "modulus": 812,
+          "base_size": 28,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 93,
+        "endpoint_collision_right": 58,
+        "endpoint_collision_left": 58,
+        "no_orientation_accepted": 58
+      }
+    },
+    {
+      "k": 24,
+      "D": 574,
+      "reference_D": 425,
+      "samples": 1,
+      "attempts": 16,
+      "attempts_per_success": 16.0,
+      "families": [
+        {
+          "name": "Singer",
+          "modulus": 553,
+          "base_size": 24,
+          "polynomial_or_CRT": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "primitive_polynomial_search_trials": 532
+        },
+        {
+          "name": "Ruzsa_CRT_p29",
+          "modulus": 812,
+          "base_size": 28,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 12,
+        "endpoint_collision_right": 3,
+        "endpoint_collision_left": 3,
+        "no_orientation_accepted": 3
+      }
+    },
+    {
+      "k": 25,
+      "D": 648,
+      "reference_D": 480,
+      "samples": 1,
+      "attempts": 7,
+      "attempts_per_success": 7.0,
+      "families": [
+        {
+          "name": "Bose_Chowla",
+          "modulus": 624,
+          "base_size": 25,
+          "polynomial_or_CRT": [
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "primitive_polynomial_search_trials": 137
+        },
+        {
+          "name": "Ruzsa_CRT_p29",
+          "modulus": 812,
+          "base_size": 28,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 2,
+        "endpoint_collision_right": 4,
+        "endpoint_collision_left": 4,
+        "no_orientation_accepted": 4
+      }
+    },
+    {
+      "k": 26,
+      "D": 665,
+      "reference_D": 492,
+      "samples": 1,
+      "attempts": 24,
+      "attempts_per_success": 24.0,
+      "families": [
+        {
+          "name": "Singer",
+          "modulus": 651,
+          "base_size": 26,
+          "polynomial_or_CRT": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "primitive_polynomial_search_trials": 3127
+        },
+        {
+          "name": "Ruzsa_CRT_p29",
+          "modulus": 812,
+          "base_size": 28,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 12,
+        "endpoint_collision_right": 11,
+        "endpoint_collision_left": 11,
+        "no_orientation_accepted": 11
+      }
+    },
+    {
+      "k": 27,
+      "D": 747,
+      "reference_D": 553,
+      "samples": 1,
+      "attempts": 23,
+      "attempts_per_success": 23.0,
+      "families": [
+        {
+          "name": "Bose_Chowla",
+          "modulus": 728,
+          "base_size": 27,
+          "polynomial_or_CRT": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "primitive_polynomial_search_trials": 245
+        },
+        {
+          "name": "Ruzsa_CRT_p29",
+          "modulus": 812,
+          "base_size": 28,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "endpoint_collision_right": 18,
+        "endpoint_collision_left": 18,
+        "no_orientation_accepted": 18,
+        "base_diameter_not_below_D": 4
+      }
+    }
+  ]
+}

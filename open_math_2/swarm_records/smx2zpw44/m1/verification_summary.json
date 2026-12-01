@@ -1,0 +1,15 @@
+{
+  "fixed_survivor_cells_matched": "9/9 rows, 144/144 cells; raw and window also 9/9",
+  "archived_pairs_field": "first-zero stage + 1 on 9/9; preserved as reference inconsistency",
+  "control": "raw/window/fixed full sequence match; both arms run 14 stages; C++ asserts OPT15 after every filter round",
+  "adaptive_fewer_pairs": 2,
+  "adaptive_more_pairs": 2,
+  "equal_pairs": 5,
+  "fewer_pairs_with_no_more_scans": 2,
+  "more_pairs_with_no_fewer_scans": 2,
+  "adaptive_more_total_scans": 6,
+  "adaptive_fewer_total_scans": 3,
+  "adaptive_equal_total_scans": 0,
+  "decision_line_verdict": "TIE",
+  "scan_note": "Total-scan direction is reported, not substituted for the frozen applied-pair decision count."
+}

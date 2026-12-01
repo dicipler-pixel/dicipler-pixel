@@ -1,0 +1,43 @@
+{
+  "grade": "COMPUTATION: explicitly scoped HiGHS binary hitting-set solves; not a formal proof",
+  "records": 54,
+  "exact_records": 54,
+  "all_exact": true,
+  "rho_histogram": {
+    "0": 1,
+    "15": 5,
+    "16": 11,
+    "17": 12,
+    "18": 5,
+    "19": 9,
+    "20": 7,
+    "21": 4
+  },
+  "minimum_nonunit_gap_rho": 15,
+  "maximum_rho": 21,
+  "maximum_rows": [
+    {
+      "gap": 158,
+      "N": 2706,
+      "rho": 21
+    },
+    {
+      "gap": 125,
+      "N": 2739,
+      "rho": 21
+    },
+    {
+      "gap": 89,
+      "N": 2775,
+      "rho": 21
+    },
+    {
+      "gap": 44,
+      "N": 2820,
+      "rho": 21
+    }
+  ],
+  "reference_rho_mismatches": [],
+  "total_elapsed_worker_seconds": 48.91689993045293,
+  "total_mip_nodes": 8699
+}

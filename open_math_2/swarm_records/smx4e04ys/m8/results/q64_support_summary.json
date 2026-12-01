@@ -1,0 +1,96 @@
+{
+  "max_occupancy_L1_through_L567": 18,
+  "max_occupancy_at_L568": 19,
+  "max_occupancy_at_L268": 13,
+  "order_19_exact_for_L1_through_L568": true,
+  "intervals": [
+    {
+      "order": "1",
+      "first_L": 1,
+      "last_L": 64,
+      "number_L": 64,
+      "bound_at_last_L": "1/4161",
+      "max_occupancy_over_interval": 7
+    },
+    {
+      "order": "3",
+      "first_L": 65,
+      "last_L": 104,
+      "number_L": 40,
+      "bound_at_last_L": "371/299592",
+      "max_occupancy_over_interval": 8
+    },
+    {
+      "order": "5",
+      "first_L": 105,
+      "last_L": 147,
+      "number_L": 43,
+      "bound_at_last_L": "143/33288",
+      "max_occupancy_over_interval": 9
+    },
+    {
+      "order": "7",
+      "first_L": 148,
+      "last_L": 197,
+      "number_L": 50,
+      "bound_at_last_L": "67/99864",
+      "max_occupancy_over_interval": 11
+    },
+    {
+      "order": "9",
+      "first_L": 198,
+      "last_L": 246,
+      "number_L": 49,
+      "bound_at_last_L": "32/37449",
+      "max_occupancy_over_interval": 13
+    },
+    {
+      "order": "11",
+      "first_L": 247,
+      "last_L": 316,
+      "number_L": 70,
+      "bound_at_last_L": "107/299592",
+      "max_occupancy_over_interval": 14
+    },
+    {
+      "order": "13",
+      "first_L": 317,
+      "last_L": 388,
+      "number_L": 72,
+      "bound_at_last_L": "1/12483",
+      "max_occupancy_over_interval": 15
+    },
+    {
+      "order": "15",
+      "first_L": 389,
+      "last_L": 479,
+      "number_L": 91,
+      "bound_at_last_L": "1/299592",
+      "max_occupancy_over_interval": 16
+    },
+    {
+      "order": "17",
+      "first_L": 480,
+      "last_L": 556,
+      "number_L": 77,
+      "bound_at_last_L": "1/299592",
+      "max_occupancy_over_interval": 18
+    },
+    {
+      "order": "19",
+      "first_L": 557,
+      "last_L": 567,
+      "number_L": 11,
+      "bound_at_last_L": "1/299592",
+      "max_occupancy_over_interval": 18
+    },
+    {
+      "order": "NONE",
+      "first_L": 568,
+      "last_L": 4161,
+      "number_L": 3594,
+      "bound_at_last_L": "NONPOSITIVE_AT_EVERY_ODD_ORDER",
+      "max_occupancy_over_interval": 65
+    }
+  ]
+}

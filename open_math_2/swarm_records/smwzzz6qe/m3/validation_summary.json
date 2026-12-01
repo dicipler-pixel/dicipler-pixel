@@ -1,0 +1,279 @@
+{
+  "status": "ALL_EXACT_STRUCTURAL_AND_MINIMIZER_CHECKS_PASS",
+  "rows": [
+    {
+      "tag": "c8",
+      "k": 8,
+      "D": 33,
+      "Q": 10000,
+      "min": 30,
+      "free_W": 10004,
+      "margin": "15/5002",
+      "margin_decimal": 0.0029988004798080768,
+      "beta": 20009,
+      "nonzero_prices": 299,
+      "quartic_costs": [],
+      "ordered_configurations": 906192,
+      "clean_minimizer_score_direct": 30,
+      "sha256_certificate": "4853c3d75d291a875b97308320d7c2bbd4399fe35cc5c14504e6419f3933a20c"
+    },
+    {
+      "tag": "b8",
+      "k": 8,
+      "D": 33,
+      "Q": 10000,
+      "min": 192,
+      "free_W": 9998,
+      "margin": "96/4999",
+      "margin_decimal": 0.01920384076815363,
+      "beta": 219342,
+      "nonzero_prices": 232,
+      "quartic_costs": [],
+      "ordered_configurations": 906192,
+      "clean_minimizer_score_direct": 192,
+      "sha256_certificate": "3fb54f42d00aab638d5c1b373c8199be96a5e2106fa3a7a7eeeac74a9d8ead08"
+    },
+    {
+      "tag": "a8",
+      "k": 8,
+      "D": 33,
+      "Q": 10000,
+      "min": 476,
+      "free_W": 9996,
+      "margin": "1/21",
+      "margin_decimal": 0.047619047619047616,
+      "beta": 119402,
+      "nonzero_prices": 54,
+      "quartic_costs": [
+        [
+          "v",
+          1,
+          1228
+        ]
+      ],
+      "ordered_configurations": 906192,
+      "clean_minimizer_score_direct": 476,
+      "sha256_certificate": "88a40d7e8bf0073e98519920c2e0e1c771ed549214fee3c22a065b061c214128"
+    },
+    {
+      "tag": "c9",
+      "k": 9,
+      "D": 43,
+      "Q": 10000,
+      "min": 15,
+      "free_W": 10004,
+      "margin": "15/10004",
+      "margin_decimal": 0.0014994002399040384,
+      "beta": 20009,
+      "nonzero_prices": 573,
+      "quartic_costs": [],
+      "ordered_configurations": 26978328,
+      "clean_minimizer_score_direct": 15,
+      "sha256_certificate": "fcfc9d2cc6438247eb4860a69295e3f890d99b60c61dc9a33d9aacf72949f180"
+    },
+    {
+      "tag": "b9",
+      "k": 9,
+      "D": 43,
+      "Q": 10000,
+      "min": 139,
+      "free_W": 10004,
+      "margin": "139/10004",
+      "margin_decimal": 0.013894442223110755,
+      "beta": 308176,
+      "nonzero_prices": 458,
+      "quartic_costs": [],
+      "ordered_configurations": 26978328,
+      "clean_minimizer_score_direct": 139,
+      "sha256_certificate": "14496650c834f6bbce687a3669393861ea9f7d9d3c9485e5dd91309fbbd5f2f6"
+    },
+    {
+      "tag": "a9",
+      "k": 9,
+      "D": 43,
+      "Q": 10000,
+      "min": 650,
+      "free_W": 10002,
+      "margin": "325/5001",
+      "margin_decimal": 0.0649870025994801,
+      "beta": 186018,
+      "nonzero_prices": 66,
+      "quartic_costs": [
+        [
+          "v",
+          1,
+          1451
+        ]
+      ],
+      "ordered_configurations": 26978328,
+      "clean_minimizer_score_direct": 650,
+      "sha256_certificate": "917b818a4e3d907c50e24c1b545e45fa766f5f45ac27a0a39a502deb1f07dfd9"
+    },
+    {
+      "tag": "c10",
+      "k": 10,
+      "D": 54,
+      "Q": 10000,
+      "min": 2,
+      "free_W": 9992,
+      "margin": "1/4996",
+      "margin_decimal": 0.00020016012810248197,
+      "beta": 19985,
+      "nonzero_prices": 805,
+      "quartic_costs": [],
+      "ordered_configurations": 886322710,
+      "clean_minimizer_score_direct": 2,
+      "sha256_certificate": "9e6ce7430f65eeace6b9d5239fce2ee0ca1af9b2cc7a6151a6de0836e7ee99f7"
+    },
+    {
+      "tag": "b10",
+      "k": 10,
+      "D": 54,
+      "Q": 10000,
+      "min": 128,
+      "free_W": 10000,
+      "margin": "8/625",
+      "margin_decimal": 0.0128,
+      "beta": 348384,
+      "nonzero_prices": 659,
+      "quartic_costs": [],
+      "ordered_configurations": 886322710,
+      "clean_minimizer_score_direct": 128,
+      "sha256_certificate": "1dfa8ea2de33e085b728e8223c21f95d86942a3b8489838dda99fa1d97096fdf"
+    },
+    {
+      "tag": "a10",
+      "k": 10,
+      "D": 54,
+      "Q": 10000,
+      "min": 644,
+      "free_W": 10001,
+      "margin": "644/10001",
+      "margin_decimal": 0.0643935606439356,
+      "beta": 283932,
+      "nonzero_prices": 86,
+      "quartic_costs": [
+        [
+          "v",
+          1,
+          1138
+        ]
+      ],
+      "ordered_configurations": 886322710,
+      "clean_minimizer_score_direct": 644,
+      "sha256_certificate": "ac8a07057fa58f48bc571fc7638d7a13c3eae78c0394e00e40f23e7e8bd843b8"
+    },
+    {
+      "tag": "a11D67",
+      "k": 11,
+      "D": 67,
+      "Q": 10000,
+      "min": 839,
+      "free_W": 10000,
+      "margin": "839/10000",
+      "margin_decimal": 0.0839,
+      "beta": 413590,
+      "nonzero_prices": 72,
+      "quartic_costs": [
+        [
+          "v",
+          1,
+          1504
+        ]
+      ],
+      "ordered_configurations": 37014131440,
+      "clean_minimizer_score_direct": 839,
+      "sha256_certificate": "6abf7871a3b6ccc6b72189a094d07efd49de59c31651b90d2ce1518d387e62a1"
+    },
+    {
+      "tag": "a11D68",
+      "k": 11,
+      "D": 68,
+      "Q": 10000,
+      "min": 552,
+      "free_W": 9999,
+      "margin": "184/3333",
+      "margin_decimal": 0.05520552055205521,
+      "beta": 375285,
+      "nonzero_prices": 116,
+      "quartic_costs": [
+        [
+          "v",
+          1,
+          1088
+        ]
+      ],
+      "ordered_configurations": 42757703560,
+      "clean_minimizer_score_direct": 552,
+      "sha256_certificate": "1692bf245ff7b63275c18a6523f398adbc69be7958859d71b4811465db02d78e"
+    },
+    {
+      "tag": "a11D69",
+      "k": 11,
+      "D": 69,
+      "Q": 10000,
+      "min": 396,
+      "free_W": 9996,
+      "margin": "33/833",
+      "margin_decimal": 0.03961584633853541,
+      "beta": 509829,
+      "nonzero_prices": 179,
+      "quartic_costs": [
+        [
+          "v",
+          1,
+          880
+        ]
+      ],
+      "ordered_configurations": 49280065120,
+      "clean_minimizer_score_direct": 396,
+      "sha256_certificate": "eceb051f0a28e785e7f8275625fcdd026910ad5a2713cad1074ce020fb00ba01"
+    },
+    {
+      "tag": "a11D70",
+      "k": 11,
+      "D": 70,
+      "Q": 10000,
+      "min": 244,
+      "free_W": 9997,
+      "margin": "244/9997",
+      "margin_decimal": 0.024407322196658997,
+      "beta": 497447,
+      "nonzero_prices": 291,
+      "quartic_costs": [
+        [
+          "v",
+          1,
+          696
+        ]
+      ],
+      "ordered_configurations": 56672074888,
+      "clean_minimizer_score_direct": 244,
+      "sha256_certificate": "7e90b37fa65bcb7c6cd009692eaafc918b05fc0f4d835cfcd9157076a3b188c5"
+    },
+    {
+      "tag": "a11D71",
+      "k": 11,
+      "D": 71,
+      "Q": 10000,
+      "min": 112,
+      "free_W": 10007,
+      "margin": "112/10007",
+      "margin_decimal": 0.011192165484161087,
+      "beta": 607581,
+      "nonzero_prices": 434,
+      "quartic_costs": [
+        [
+          "v",
+          1,
+          496
+        ]
+      ],
+      "ordered_configurations": 65033528560,
+      "clean_minimizer_score_direct": 112,
+      "sha256_certificate": "cc7fdc05db3aea609c43d442d95212e8ae31d891ae6f5e79ed03c28d7241bfa0"
+    }
+  ],
+  "scope": "Direct integer minimizer/score checks plus supplied exhaustive scans; not a second full enumeration",
+  "small_cell_independent_full_replay": "crosscheck_small.py / crosscheck_small.out"
+}

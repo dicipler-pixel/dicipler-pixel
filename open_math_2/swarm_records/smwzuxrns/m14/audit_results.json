@@ -1,0 +1,441 @@
+{
+  "grade_note": "Exact arithmetic verified here. Terminal search logs are inspected records, not independent reruns.",
+  "bose": {
+    "v": 288,
+    "marks": [
+      1,
+      5,
+      27,
+      39,
+      47,
+      50,
+      64,
+      74,
+      79,
+      80,
+      130,
+      161,
+      174,
+      222,
+      229,
+      231,
+      250
+    ],
+    "k": 17,
+    "directed_distinct": 272,
+    "sums_including_doubles_distinct": 153,
+    "chords_distinct": 136,
+    "arc_multiset_matches": true
+  },
+  "314": {
+    "v": 314,
+    "marks": [
+      0,
+      58,
+      62,
+      80,
+      81,
+      94,
+      106,
+      109,
+      147,
+      193,
+      242,
+      249,
+      269,
+      279,
+      303,
+      312
+    ],
+    "k": 16,
+    "directed_distinct": 240,
+    "sums_including_doubles_distinct": 136,
+    "chords_distinct": 120,
+    "arc_multiset_matches": true
+  },
+  "314_other_presentation": {
+    "v": 314,
+    "marks": [
+      0,
+      3,
+      41,
+      87,
+      136,
+      143,
+      163,
+      173,
+      197,
+      206,
+      208,
+      266,
+      270,
+      288,
+      289,
+      302
+    ],
+    "k": 16,
+    "directed_distinct": 240,
+    "sums_including_doubles_distinct": 136,
+    "chords_distinct": 120,
+    "arc_multiset_matches": true
+  },
+  "translation_between_presentations": 208,
+  "shared_phase": {
+    "valid_phases": [
+      120,
+      201
+    ],
+    "valid_phase_count": 82,
+    "all_valid_phases_give_same_set": true,
+    "boundaries": [
+      {
+        "between_phases": [
+          119,
+          120
+        ],
+        "transformed_source_position": 228,
+        "original_source_mark": 229,
+        "coordinate_before": 248,
+        "coordinate_after": 249
+      },
+      {
+        "between_phases": [
+          201,
+          202
+        ],
+        "transformed_source_position": 247,
+        "original_source_mark": 80,
+        "coordinate_before": 269,
+        "coordinate_after": 270
+      }
+    ]
+  },
+  "314_affine_cut": {
+    "unit_cut_rows_integer_audited": 2496,
+    "minimum_diameter": 205,
+    "multiplier": 67,
+    "marks": [
+      0,
+      18,
+      22,
+      41,
+      57,
+      72,
+      81,
+      89,
+      115,
+      118,
+      125,
+      167,
+      180,
+      194,
+      200,
+      205
+    ],
+    "integer_certificate": {
+      "diameter": 205,
+      "marks": [
+        0,
+        18,
+        22,
+        41,
+        57,
+        72,
+        81,
+        89,
+        115,
+        118,
+        125,
+        167,
+        180,
+        194,
+        200,
+        205
+      ],
+      "positive_differences_distinct": 120,
+      "sums_including_doubles_distinct": 136
+    }
+  },
+  "272_ruzsa": {
+    "v": 272,
+    "marks": [
+      5,
+      29,
+      42,
+      75,
+      132,
+      134,
+      140,
+      152,
+      159,
+      162,
+      163,
+      201,
+      206,
+      215,
+      241,
+      256
+    ],
+    "k": 16,
+    "directed_distinct": 240,
+    "sums_including_doubles_distinct": 136,
+    "chords_distinct": 120,
+    "arc_multiset_matches": true
+  },
+  "diameter_200_integer_object": {
+    "diameter": 200,
+    "marks": [
+      0,
+      24,
+      39,
+      49,
+      61,
+      69,
+      80,
+      101,
+      107,
+      124,
+      158,
+      167,
+      171,
+      172,
+      174,
+      200
+    ],
+    "positive_differences_distinct": 120,
+    "sums_including_doubles_distinct": 136
+  },
+  "counting_bounds": {
+    "272": {
+      "B_from_pair_counting": 16
+    },
+    "308": {
+      "B_from_pair_counting": 18
+    },
+    "309": {
+      "B_from_pair_counting": 18
+    },
+    "310": {
+      "B_from_pair_counting": 18
+    },
+    "311": {
+      "B_from_pair_counting": 18
+    },
+    "314": {
+      "B_from_pair_counting": 18
+    },
+    "315": {
+      "B_from_pair_counting": 18
+    },
+    "316": {
+      "B_from_pair_counting": 18
+    }
+  },
+  "C_272_exact_from_witness_and_pair_counting": 16,
+  "C_314_status": "in {16,17,18}; lower bound 16 verified, exact value not determined",
+  "template_seed_counts_rederived": {
+    "bose": 13056,
+    "ruzsa": 1024,
+    "bose255": 1024,
+    "w314": 1248,
+    "w317": 2528
+  },
+  "recorded_complete_terminal_logs": {
+    "bose": [
+      {
+        "v": 308,
+        "seeds": 13056,
+        "recorded_nodes": 685594873,
+        "terminal_complete": true
+      },
+      {
+        "v": 309,
+        "seeds": 13056,
+        "recorded_nodes": 833619413,
+        "terminal_complete": true
+      },
+      {
+        "v": 310,
+        "seeds": 13056,
+        "recorded_nodes": 712169697,
+        "terminal_complete": true
+      },
+      {
+        "v": 311,
+        "seeds": 13056,
+        "recorded_nodes": 862385100,
+        "terminal_complete": true
+      },
+      {
+        "v": 315,
+        "seeds": 13056,
+        "recorded_nodes": 944663882,
+        "terminal_complete": true
+      },
+      {
+        "v": 316,
+        "seeds": 13056,
+        "recorded_nodes": 814529757,
+        "terminal_complete": true
+      }
+    ],
+    "ruzsa": [
+      {
+        "v": 308,
+        "seeds": 1024,
+        "recorded_nodes": 45279089,
+        "terminal_complete": true
+      },
+      {
+        "v": 309,
+        "seeds": 1024,
+        "recorded_nodes": 62069297,
+        "terminal_complete": true
+      },
+      {
+        "v": 310,
+        "seeds": 1024,
+        "recorded_nodes": 47694413,
+        "terminal_complete": true
+      },
+      {
+        "v": 311,
+        "seeds": 1024,
+        "recorded_nodes": 65344659,
+        "terminal_complete": true
+      },
+      {
+        "v": 315,
+        "seeds": 1024,
+        "recorded_nodes": 71483722,
+        "terminal_complete": true
+      },
+      {
+        "v": 316,
+        "seeds": 1024,
+        "recorded_nodes": 55191647,
+        "terminal_complete": true
+      }
+    ],
+    "bose255": [
+      {
+        "v": 308,
+        "seeds": 1024,
+        "recorded_nodes": 56041491,
+        "terminal_complete": true
+      },
+      {
+        "v": 309,
+        "seeds": 1024,
+        "recorded_nodes": 71825314,
+        "terminal_complete": true
+      },
+      {
+        "v": 310,
+        "seeds": 1024,
+        "recorded_nodes": 57979794,
+        "terminal_complete": true
+      },
+      {
+        "v": 311,
+        "seeds": 1024,
+        "recorded_nodes": 75090579,
+        "terminal_complete": true
+      },
+      {
+        "v": 315,
+        "seeds": 1024,
+        "recorded_nodes": 82426933,
+        "terminal_complete": true
+      },
+      {
+        "v": 316,
+        "seeds": 1024,
+        "recorded_nodes": 66673916,
+        "terminal_complete": true
+      }
+    ],
+    "w314": [
+      {
+        "v": 308,
+        "seeds": 1248,
+        "recorded_nodes": 57948681,
+        "terminal_complete": true
+      },
+      {
+        "v": 309,
+        "seeds": 1248,
+        "recorded_nodes": 68828537,
+        "terminal_complete": true
+      },
+      {
+        "v": 310,
+        "seeds": 1248,
+        "recorded_nodes": 59034994,
+        "terminal_complete": true
+      },
+      {
+        "v": 311,
+        "seeds": 1248,
+        "recorded_nodes": 71921752,
+        "terminal_complete": true
+      },
+      {
+        "v": 315,
+        "seeds": 1248,
+        "recorded_nodes": 80320655,
+        "terminal_complete": true
+      },
+      {
+        "v": 316,
+        "seeds": 1248,
+        "recorded_nodes": 70834446,
+        "terminal_complete": true
+      }
+    ],
+    "w317": [
+      {
+        "v": 308,
+        "seeds": 2528,
+        "recorded_nodes": 113626726,
+        "terminal_complete": true
+      },
+      {
+        "v": 309,
+        "seeds": 2528,
+        "recorded_nodes": 143037966,
+        "terminal_complete": true
+      },
+      {
+        "v": 310,
+        "seeds": 2528,
+        "recorded_nodes": 116278090,
+        "terminal_complete": true
+      },
+      {
+        "v": 311,
+        "seeds": 2528,
+        "recorded_nodes": 148941828,
+        "terminal_complete": true
+      },
+      {
+        "v": 315,
+        "seeds": 2528,
+        "recorded_nodes": 161139587,
+        "terminal_complete": true
+      },
+      {
+        "v": 316,
+        "seeds": 2528,
+        "recorded_nodes": 132781734,
+        "terminal_complete": true
+      }
+    ]
+  },
+  "interrupted_311_radius_8": "UNKNOWN (empty log preserved)",
+  "source_sha256": {
+    "template_mrv.cpp": "16ea1e1deb458480cd8327d05c9eaf0a399ab6b86cb6775ebe1f1be2b678235e",
+    "template_mrv_exact.cpp": "43dffad2db4122f93f35b21e63b9a2cdd6616f433bff0898c1f32194ec2d7f68",
+    "Witness314.lean": "743b43df61c4cdf3ce07d67111237bdb6ec4c5e6a4efad8e7aff6886cbb13ca1"
+  }
+}

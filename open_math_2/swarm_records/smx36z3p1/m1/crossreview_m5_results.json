@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "input_atoms": 17633,
+  "all_supplied_atoms_non_sidon": 17633,
+  "start_residual": 15116,
+  "rounds": 49,
+  "rules_replayed": 10007,
+  "replayed_exclusions": 15116,
+  "final_residual": 0,
+  "positive_control_safe": true,
+  "receipt_sha256": "20264334a74e1e497e0248efc5d70708133be317572f41953f5c4591f37523d5",
+  "seconds": 4.276306489016861,
+  "scope": "Finite certificate only. Mathematical review: local quartic; no alpha_4 or uniform-bound escape asserted."
+}

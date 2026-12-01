@@ -1,0 +1,2667 @@
+{
+  "status": "COMPUTATION: exact integer/Fraction checks; identities separately proved in report",
+  "kill_conditions": {
+    "K1": "PASS",
+    "K2": "PASS",
+    "K3": "PASS"
+  },
+  "exhaustive_anchored_sets_D_1_through_9": 511,
+  "exhaustive_sidon_sets": 75,
+  "frontier_rows": [
+    {
+      "label": "k13_D104_class0",
+      "D": 104,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        11,
+        18,
+        39,
+        53,
+        59,
+        68,
+        72,
+        80,
+        99,
+        102,
+        104
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 0,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 341,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          39,
+          2
+        ],
+        [
+          53,
+          2
+        ],
+        [
+          59,
+          2
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          72,
+          2
+        ],
+        [
+          80,
+          4
+        ],
+        [
+          99,
+          2
+        ],
+        [
+          102,
+          0
+        ],
+        [
+          104,
+          0
+        ]
+      ],
+      "additive_energy_E2": 341,
+      "sixth_energy_E3": 24781,
+      "off_support_mass": 1856,
+      "late_echo_mass": 471
+    },
+    {
+      "label": "k13_D104_class1",
+      "D": 104,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        14,
+        22,
+        38,
+        55,
+        64,
+        70,
+        74,
+        81,
+        99,
+        101,
+        104
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 1,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 341,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          22,
+          0
+        ],
+        [
+          38,
+          4
+        ],
+        [
+          55,
+          2
+        ],
+        [
+          64,
+          4
+        ],
+        [
+          70,
+          0
+        ],
+        [
+          74,
+          0
+        ],
+        [
+          81,
+          2
+        ],
+        [
+          99,
+          0
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          104,
+          0
+        ]
+      ],
+      "additive_energy_E2": 341,
+      "sixth_energy_E3": 24877,
+      "off_support_mass": 1856,
+      "late_echo_mass": 477
+    },
+    {
+      "label": "k13_D105_class0",
+      "D": 105,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        5,
+        28,
+        35,
+        48,
+        64,
+        73,
+        79,
+        81,
+        91,
+        102,
+        105
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 7,
+      "three_AP": 1,
+      "C4_disjoint": 6,
+      "C_tail": 2,
+      "moment_defect": 28,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 353,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          28,
+          4
+        ],
+        [
+          35,
+          2
+        ],
+        [
+          48,
+          2
+        ],
+        [
+          64,
+          4
+        ],
+        [
+          73,
+          2
+        ],
+        [
+          79,
+          2
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          91,
+          3
+        ],
+        [
+          102,
+          4
+        ],
+        [
+          105,
+          0
+        ]
+      ],
+      "additive_energy_E2": 353,
+      "sixth_energy_E3": 25147,
+      "off_support_mass": 1844,
+      "late_echo_mass": 471
+    },
+    {
+      "label": "k13_D106_class0",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        3,
+        18,
+        39,
+        46,
+        59,
+        69,
+        75,
+        80,
+        94,
+        102,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 5,
+      "three_AP": 1,
+      "C4_disjoint": 4,
+      "C_tail": 1,
+      "moment_defect": 20,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 345,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          39,
+          4
+        ],
+        [
+          46,
+          2
+        ],
+        [
+          59,
+          4
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          75,
+          1
+        ],
+        [
+          80,
+          2
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          102,
+          2
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 345,
+      "sixth_energy_E3": 24499,
+      "off_support_mass": 1852,
+      "late_echo_mass": 451
+    },
+    {
+      "label": "k13_D106_class1",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        3,
+        21,
+        31,
+        50,
+        58,
+        73,
+        84,
+        90,
+        97,
+        102,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 5,
+      "three_AP": 1,
+      "C4_disjoint": 4,
+      "C_tail": 1,
+      "moment_defect": 20,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 345,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          31,
+          0
+        ],
+        [
+          50,
+          4
+        ],
+        [
+          58,
+          0
+        ],
+        [
+          73,
+          2
+        ],
+        [
+          84,
+          2
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          97,
+          1
+        ],
+        [
+          102,
+          4
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 345,
+      "sixth_energy_E3": 23935,
+      "off_support_mass": 1852,
+      "late_echo_mass": 483
+    },
+    {
+      "label": "k13_D106_class2",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        3,
+        24,
+        29,
+        39,
+        61,
+        72,
+        81,
+        88,
+        94,
+        102,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 1,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 341,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          39,
+          2
+        ],
+        [
+          61,
+          2
+        ],
+        [
+          72,
+          2
+        ],
+        [
+          81,
+          2
+        ],
+        [
+          88,
+          0
+        ],
+        [
+          94,
+          2
+        ],
+        [
+          102,
+          2
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 341,
+      "sixth_energy_E3": 23911,
+      "off_support_mass": 1856,
+      "late_echo_mass": 467
+    },
+    {
+      "label": "k13_D106_class3",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        5,
+        17,
+        31,
+        37,
+        39,
+        50,
+        60,
+        79,
+        88,
+        103,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 5,
+      "three_AP": 1,
+      "C4_disjoint": 4,
+      "C_tail": 0,
+      "moment_defect": 20,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 345,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          37,
+          0
+        ],
+        [
+          39,
+          2
+        ],
+        [
+          50,
+          4
+        ],
+        [
+          60,
+          4
+        ],
+        [
+          79,
+          2
+        ],
+        [
+          88,
+          2
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 345,
+      "sixth_energy_E3": 24991,
+      "off_support_mass": 1852,
+      "late_echo_mass": 383
+    },
+    {
+      "label": "k13_D106_class4",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        8,
+        21,
+        35,
+        37,
+        61,
+        73,
+        78,
+        84,
+        88,
+        103,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 4,
+      "three_AP": 2,
+      "C4_disjoint": 2,
+      "C_tail": 0,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 341,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          35,
+          2
+        ],
+        [
+          37,
+          2
+        ],
+        [
+          61,
+          2
+        ],
+        [
+          73,
+          2
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          84,
+          0
+        ],
+        [
+          88,
+          4
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 341,
+      "sixth_energy_E3": 24373,
+      "off_support_mass": 1856,
+      "late_echo_mass": 450
+    },
+    {
+      "label": "k13_D106_class5",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        12,
+        15,
+        43,
+        50,
+        60,
+        73,
+        79,
+        81,
+        97,
+        101,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 1,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 341,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          43,
+          4
+        ],
+        [
+          50,
+          2
+        ],
+        [
+          60,
+          0
+        ],
+        [
+          73,
+          2
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          81,
+          2
+        ],
+        [
+          97,
+          0
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 341,
+      "sixth_energy_E3": 24439,
+      "off_support_mass": 1856,
+      "late_echo_mass": 469
+    },
+    {
+      "label": "k13_D106_class6",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        1,
+        16,
+        24,
+        45,
+        57,
+        63,
+        70,
+        74,
+        84,
+        101,
+        104,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 9,
+      "three_AP": 1,
+      "C4_disjoint": 8,
+      "C_tail": 1,
+      "moment_defect": 36,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 361,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          45,
+          6
+        ],
+        [
+          57,
+          6
+        ],
+        [
+          63,
+          4
+        ],
+        [
+          70,
+          0
+        ],
+        [
+          74,
+          3
+        ],
+        [
+          84,
+          4
+        ],
+        [
+          101,
+          4
+        ],
+        [
+          104,
+          2
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 361,
+      "sixth_energy_E3": 25723,
+      "off_support_mass": 1836,
+      "late_echo_mass": 478
+    },
+    {
+      "label": "k13_D106_class7",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        2,
+        3,
+        20,
+        26,
+        36,
+        60,
+        65,
+        74,
+        87,
+        95,
+        102,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 2,
+      "three_AP": 0,
+      "C4_disjoint": 2,
+      "C_tail": 0,
+      "moment_defect": 8,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 333,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          36,
+          2
+        ],
+        [
+          60,
+          2
+        ],
+        [
+          65,
+          0
+        ],
+        [
+          74,
+          0
+        ],
+        [
+          87,
+          0
+        ],
+        [
+          95,
+          0
+        ],
+        [
+          102,
+          0
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 333,
+      "sixth_energy_E3": 23605,
+      "off_support_mass": 1864,
+      "late_echo_mass": 447
+    },
+    {
+      "label": "k13_D106_class8",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        2,
+        3,
+        24,
+        31,
+        44,
+        58,
+        74,
+        83,
+        91,
+        95,
+        101,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 1,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 341,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          24,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          44,
+          0
+        ],
+        [
+          58,
+          2
+        ],
+        [
+          74,
+          4
+        ],
+        [
+          83,
+          0
+        ],
+        [
+          91,
+          0
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 341,
+      "sixth_energy_E3": 23857,
+      "off_support_mass": 1856,
+      "late_echo_mass": 475
+    },
+    {
+      "label": "k13_D106_class9",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        2,
+        5,
+        25,
+        37,
+        43,
+        59,
+        70,
+        85,
+        89,
+        98,
+        99,
+        106
+      ],
+      "sidon": true,
+      "U": 0,
+      "C2": 0,
+      "three_AP": 0,
+      "C4_disjoint": 0,
+      "C_tail": 0,
+      "moment_defect": 0,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 325,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          25,
+          0
+        ],
+        [
+          37,
+          0
+        ],
+        [
+          43,
+          0
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          70,
+          0
+        ],
+        [
+          85,
+          0
+        ],
+        [
+          89,
+          0
+        ],
+        [
+          98,
+          0
+        ],
+        [
+          99,
+          0
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 325,
+      "sixth_energy_E3": 23365,
+      "off_support_mass": 1872,
+      "late_echo_mass": 474
+    },
+    {
+      "label": "k13_D106_class10",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        2,
+        9,
+        35,
+        43,
+        55,
+        61,
+        74,
+        77,
+        91,
+        101,
+        102,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 5,
+      "three_AP": 3,
+      "C4_disjoint": 2,
+      "C_tail": 1,
+      "moment_defect": 20,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 345,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          35,
+          2
+        ],
+        [
+          43,
+          4
+        ],
+        [
+          55,
+          2
+        ],
+        [
+          61,
+          3
+        ],
+        [
+          74,
+          0
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          91,
+          0
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          102,
+          2
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 345,
+      "sixth_energy_E3": 24787,
+      "off_support_mass": 1852,
+      "late_echo_mass": 494
+    },
+    {
+      "label": "k13_D106_class11",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        2,
+        11,
+        23,
+        47,
+        48,
+        62,
+        66,
+        72,
+        79,
+        98,
+        101,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 7,
+      "three_AP": 1,
+      "C4_disjoint": 6,
+      "C_tail": 0,
+      "moment_defect": 28,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 353,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          47,
+          6
+        ],
+        [
+          48,
+          2
+        ],
+        [
+          62,
+          4
+        ],
+        [
+          66,
+          2
+        ],
+        [
+          72,
+          2
+        ],
+        [
+          79,
+          2
+        ],
+        [
+          98,
+          4
+        ],
+        [
+          101,
+          1
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 353,
+      "sixth_energy_E3": 25549,
+      "off_support_mass": 1844,
+      "late_echo_mass": 451
+    },
+    {
+      "label": "k13_D106_class12",
+      "D": 106,
+      "k": 13,
+      "marks": [
+        0,
+        3,
+        5,
+        32,
+        41,
+        58,
+        59,
+        71,
+        81,
+        87,
+        95,
+        102,
+        106
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 5,
+      "three_AP": 1,
+      "C4_disjoint": 4,
+      "C_tail": 2,
+      "moment_defect": 20,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 345,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          41,
+          2
+        ],
+        [
+          58,
+          2
+        ],
+        [
+          59,
+          3
+        ],
+        [
+          71,
+          0
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          87,
+          2
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          102,
+          0
+        ],
+        [
+          106,
+          0
+        ]
+      ],
+      "additive_energy_E2": 345,
+      "sixth_energy_E3": 24775,
+      "off_support_mass": 1852,
+      "late_echo_mass": 480
+    },
+    {
+      "label": "D126_counterexample",
+      "D": 126,
+      "k": 14,
+      "marks": [
+        0,
+        1,
+        3,
+        22,
+        29,
+        37,
+        65,
+        76,
+        81,
+        85,
+        95,
+        108,
+        120,
+        126
+      ],
+      "sidon": false,
+      "U": 0,
+      "C2": 7,
+      "three_AP": 1,
+      "C4_disjoint": 6,
+      "C_tail": 1,
+      "moment_defect": 28,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 406,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          37,
+          4
+        ],
+        [
+          65,
+          4
+        ],
+        [
+          76,
+          4
+        ],
+        [
+          81,
+          2
+        ],
+        [
+          85,
+          0
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          108,
+          1
+        ],
+        [
+          120,
+          2
+        ],
+        [
+          126,
+          0
+        ]
+      ],
+      "additive_energy_E2": 406,
+      "sixth_energy_E3": 32774,
+      "off_support_mass": 2338,
+      "late_echo_mass": 525
+    },
+    {
+      "label": "D127_optimal_control",
+      "D": 127,
+      "k": 14,
+      "marks": [
+        0,
+        4,
+        6,
+        20,
+        35,
+        52,
+        59,
+        77,
+        78,
+        86,
+        89,
+        99,
+        122,
+        127
+      ],
+      "sidon": true,
+      "U": 0,
+      "C2": 0,
+      "three_AP": 0,
+      "C4_disjoint": 0,
+      "C_tail": 0,
+      "moment_defect": 0,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 378,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          59,
+          0
+        ],
+        [
+          77,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          86,
+          0
+        ],
+        [
+          89,
+          0
+        ],
+        [
+          99,
+          0
+        ],
+        [
+          122,
+          0
+        ],
+        [
+          127,
+          0
+        ]
+      ],
+      "additive_energy_E2": 378,
+      "sixth_energy_E3": 32468,
+      "off_support_mass": 2366,
+      "late_echo_mass": 498
+    },
+    {
+      "label": "k11_D71_law_atom0_mult1",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        3,
+        22,
+        32,
+        40,
+        46,
+        55,
+        59,
+        66,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 2,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 247,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          32,
+          2
+        ],
+        [
+          40,
+          4
+        ],
+        [
+          46,
+          0
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          59,
+          2
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 247,
+      "sixth_energy_E3": 13385,
+      "off_support_mass": 1084,
+      "late_echo_mass": 275,
+      "multiplicity": 1
+    },
+    {
+      "label": "k11_D71_law_atom1_mult23",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        5,
+        14,
+        30,
+        42,
+        45,
+        52,
+        63,
+        69,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 2,
+      "three_AP": 0,
+      "C4_disjoint": 2,
+      "C_tail": 1,
+      "moment_defect": 8,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 239,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          30,
+          2
+        ],
+        [
+          42,
+          2
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          63,
+          0
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 239,
+      "sixth_energy_E3": 12833,
+      "off_support_mass": 1092,
+      "late_echo_mass": 281,
+      "multiplicity": 23
+    },
+    {
+      "label": "k11_D71_law_atom2_mult16",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        6,
+        18,
+        27,
+        29,
+        37,
+        51,
+        64,
+        67,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 2,
+      "three_AP": 0,
+      "C4_disjoint": 2,
+      "C_tail": 1,
+      "moment_defect": 8,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 239,
+      "collision_output_profile": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          29,
+          0
+        ],
+        [
+          37,
+          2
+        ],
+        [
+          51,
+          0
+        ],
+        [
+          64,
+          2
+        ],
+        [
+          67,
+          0
+        ],
+        [
+          71,
+          0
+        ]
+      ],
+      "additive_energy_E2": 239,
+      "sixth_energy_E3": 13025,
+      "off_support_mass": 1092,
+      "late_echo_mass": 258,
+      "multiplicity": 16
+    },
+    {
+      "label": "k11_D71_law_atom3_mult12",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        9,
+        14,
+        29,
+        43,
+        46,
+        53,
+        65,
+        69,
+        71
+      ],
+      "sidon": false,
+      "U": 4,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 1,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 247,
+      "collision_output_profile": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          43,
+          4
+        ],
+        [
+          46,
+          0
+        ],
+        [
+          53,
+          0
+        ],
+        [
+          65,
+          0
+        ],
+        [
+          69,
+          0
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 247,
+      "sixth_energy_E3": 13181,
+      "off_support_mass": 1084,
+      "late_echo_mass": 286,
+      "multiplicity": 12
+    },
+    {
+      "label": "k11_D71_law_atom4_mult18",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        9,
+        15,
+        30,
+        42,
+        49,
+        53,
+        66,
+        69,
+        71
+      ],
+      "sidon": false,
+      "U": 3,
+      "C2": 4,
+      "three_AP": 2,
+      "C4_disjoint": 2,
+      "C_tail": 1,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 247,
+      "collision_output_profile": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          30,
+          3
+        ],
+        [
+          42,
+          4
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          53,
+          0
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          69,
+          1
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 247,
+      "sixth_energy_E3": 13133,
+      "off_support_mass": 1084,
+      "late_echo_mass": 289,
+      "multiplicity": 18
+    },
+    {
+      "label": "k11_D71_law_atom5_mult2",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        9,
+        28,
+        33,
+        39,
+        49,
+        51,
+        64,
+        68,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 2,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 247,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          28,
+          2
+        ],
+        [
+          33,
+          2
+        ],
+        [
+          39,
+          2
+        ],
+        [
+          49,
+          2
+        ],
+        [
+          51,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          68,
+          2
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 247,
+      "sixth_energy_E3": 13577,
+      "off_support_mass": 1084,
+      "late_echo_mass": 284,
+      "multiplicity": 2
+    },
+    {
+      "label": "k11_D71_law_atom6_mult31",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        10,
+        15,
+        27,
+        40,
+        46,
+        48,
+        64,
+        68,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 2,
+      "three_AP": 0,
+      "C4_disjoint": 2,
+      "C_tail": 0,
+      "moment_defect": 8,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 239,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          27,
+          0
+        ],
+        [
+          40,
+          2
+        ],
+        [
+          46,
+          2
+        ],
+        [
+          48,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 239,
+      "sixth_energy_E3": 13073,
+      "off_support_mass": 1092,
+      "late_echo_mass": 273,
+      "multiplicity": 31
+    },
+    {
+      "label": "k11_D71_law_atom7_mult12",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        11,
+        20,
+        26,
+        33,
+        50,
+        54,
+        66,
+        68,
+        71
+      ],
+      "sidon": false,
+      "U": 3,
+      "C2": 3,
+      "three_AP": 1,
+      "C4_disjoint": 2,
+      "C_tail": 0,
+      "moment_defect": 12,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 243,
+      "collision_output_profile": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          33,
+          4
+        ],
+        [
+          50,
+          2
+        ],
+        [
+          54,
+          2
+        ],
+        [
+          66,
+          1
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 243,
+      "sixth_energy_E3": 13103,
+      "off_support_mass": 1088,
+      "late_echo_mass": 283,
+      "multiplicity": 12
+    },
+    {
+      "label": "k11_D71_law_atom8_mult10",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        1,
+        12,
+        18,
+        22,
+        31,
+        38,
+        46,
+        66,
+        69,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 4,
+      "three_AP": 0,
+      "C4_disjoint": 4,
+      "C_tail": 1,
+      "moment_defect": 16,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 247,
+      "collision_output_profile": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          22,
+          0
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          38,
+          4
+        ],
+        [
+          46,
+          2
+        ],
+        [
+          66,
+          2
+        ],
+        [
+          69,
+          2
+        ],
+        [
+          71,
+          0
+        ]
+      ],
+      "additive_energy_E2": 247,
+      "sixth_energy_E3": 13391,
+      "off_support_mass": 1084,
+      "late_echo_mass": 255,
+      "multiplicity": 10
+    },
+    {
+      "label": "k11_D71_law_atom9_mult3",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        2,
+        10,
+        17,
+        35,
+        41,
+        46,
+        55,
+        67,
+        68,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 3,
+      "three_AP": 1,
+      "C4_disjoint": 2,
+      "C_tail": 1,
+      "moment_defect": 12,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 243,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          35,
+          4
+        ],
+        [
+          41,
+          0
+        ],
+        [
+          46,
+          2
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          67,
+          0
+        ],
+        [
+          68,
+          1
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 243,
+      "sixth_energy_E3": 13097,
+      "off_support_mass": 1088,
+      "late_echo_mass": 292,
+      "multiplicity": 3
+    },
+    {
+      "label": "k11_D71_law_atom10_mult2",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        2,
+        12,
+        26,
+        32,
+        33,
+        51,
+        55,
+        60,
+        68,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 2,
+      "three_AP": 0,
+      "C4_disjoint": 2,
+      "C_tail": 1,
+      "moment_defect": 8,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 239,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          32,
+          2
+        ],
+        [
+          33,
+          0
+        ],
+        [
+          51,
+          2
+        ],
+        [
+          55,
+          0
+        ],
+        [
+          60,
+          0
+        ],
+        [
+          68,
+          0
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 239,
+      "sixth_energy_E3": 13301,
+      "off_support_mass": 1092,
+      "late_echo_mass": 279,
+      "multiplicity": 2
+    },
+    {
+      "label": "k11_D71_law_atom11_mult11",
+      "D": 71,
+      "k": 11,
+      "marks": [
+        0,
+        2,
+        13,
+        16,
+        36,
+        37,
+        44,
+        56,
+        62,
+        66,
+        71
+      ],
+      "sidon": false,
+      "U": 2,
+      "C2": 3,
+      "three_AP": 1,
+      "C4_disjoint": 2,
+      "C_tail": 0,
+      "moment_defect": 12,
+      "defect_minus_4C2": 0,
+      "on_support_third_echo": 243,
+      "collision_output_profile": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          36,
+          4
+        ],
+        [
+          37,
+          2
+        ],
+        [
+          44,
+          0
+        ],
+        [
+          56,
+          1
+        ],
+        [
+          62,
+          0
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          71,
+          2
+        ]
+      ],
+      "additive_energy_E2": 243,
+      "sixth_energy_E3": 13445,
+      "off_support_mass": 1088,
+      "late_echo_mass": 276,
+      "multiplicity": 11
+    }
+  ],
+  "k11_law_denominator": 141,
+  "k11_law_expectations": {
+    "U": "112/47",
+    "C2": "394/141",
+    "moment_defect": "1576/141",
+    "off_support_mass": "153524/141"
+  },
+  "gap_order_moment_control": [
+    {
+      "gaps": [
+        1,
+        2,
+        3
+      ],
+      "marks": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "C2": 1,
+      "sidon": false,
+      "moments": {
+        "-6": "47449/46656",
+        "-5": "8051/7776",
+        "-4": "1393/1296",
+        "-3": "251/216",
+        "-2": "49/36",
+        "-1": "11/6",
+        "0": "3",
+        "1": "6",
+        "2": "14",
+        "3": "36",
+        "4": "98",
+        "5": "276",
+        "6": "794"
+      }
+    },
+    {
+      "gaps": [
+        1,
+        3,
+        2
+      ],
+      "marks": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "C2": 0,
+      "sidon": true,
+      "moments": {
+        "-6": "47449/46656",
+        "-5": "8051/7776",
+        "-4": "1393/1296",
+        "-3": "251/216",
+        "-2": "49/36",
+        "-1": "11/6",
+        "0": "3",
+        "1": "6",
+        "2": "14",
+        "3": "36",
+        "4": "98",
+        "5": "276",
+        "6": "794"
+      }
+    }
+  ],
+  "real_escape_summary": {
+    "source_marks": [
+      0,
+      1,
+      3,
+      22,
+      29,
+      37,
+      65,
+      76,
+      81,
+      85,
+      95,
+      108,
+      120,
+      126
+    ],
+    "scale_M": 1000,
+    "delta_gaps": [
+      0,
+      3,
+      5,
+      -1,
+      3,
+      5,
+      -1,
+      -1,
+      -3,
+      -3,
+      -2,
+      -2,
+      -3
+    ],
+    "attempt": 1,
+    "rational_gaps": [
+      "1",
+      "2003/1000",
+      "3801/200",
+      "6999/1000",
+      "8003/1000",
+      "5601/200",
+      "10999/1000",
+      "4999/1000",
+      "3997/1000",
+      "9997/1000",
+      "6499/500",
+      "5999/500",
+      "5997/1000"
+    ],
+    "rational_marks": [
+      "0",
+      "1",
+      "3003/1000",
+      "2751/125",
+      "29007/1000",
+      "3701/100",
+      "13003/200",
+      "38007/500",
+      "81013/1000",
+      "8501/100",
+      "95007/1000",
+      "21601/200",
+      "120003/1000",
+      "126"
+    ],
+    "fixed_diameter": 126,
+    "positive_span_count": 91,
+    "distinct_positive_span_count": 91,
+    "original_doubled_distances": 7,
+    "original_C2": 7,
+    "all_span_pair_comparisons_transformed_nonzero": 4095,
+    "integer_denominator_lift_diameter": 126000,
+    "max_absolute_gap_numerator_shift": 5
+  }
+}

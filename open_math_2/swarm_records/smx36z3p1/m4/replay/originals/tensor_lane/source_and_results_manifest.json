@@ -1,0 +1,73 @@
+{
+  "openai_pin": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "files": {
+    "nonmonomial_witness_verified.json": {
+      "bytes": 13880,
+      "sha256": "a008303bff27cc73e55bbb3eee7924029dd5ee1925faf5a861ffa4193d306c02"
+    },
+    "CONTENTS.md": {
+      "bytes": 648673,
+      "sha256": "f40f3bc552db4ecd4da4ba92efd4d772d769d96078bd4506124518d59d5fbf14"
+    },
+    "tensor_transfer_findings.md": {
+      "bytes": 14785,
+      "sha256": "116b40502cc0518380a1a67f962c22e4c6f90c5e6289d21cc42bbcb809af541f"
+    },
+    "graded_transfer_check.json": {
+      "bytes": 2011,
+      "sha256": "8d95bf1d244a3ad71f4993e0724c010336e35abd47bda5b6f613b55544189950"
+    },
+    "lower_intro.tex": {
+      "bytes": 14044,
+      "sha256": "7b984370e3b767229b237fb659fff8ea2bde04be1c5888d0853b3ce2441d8d47"
+    },
+    "graded_transfer_check.py": {
+      "bytes": 1980,
+      "sha256": "0de52b411a1c6b9c307a1ac56fd616f9dbaa70c0df21b6e4a08a7db235f8fd7b"
+    },
+    "lower_list.tex": {
+      "bytes": 10334,
+      "sha256": "13d2762cb72c0c5ef0c987b902b40028de8a3f7d3df2fa8d76f31026891d654d"
+    },
+    "upper_paper.tex": {
+      "bytes": 43061,
+      "sha256": "006d1c2c8d9581cdaab682b45ee707dbf3ed934afd6769bc25caa602bc69c086"
+    },
+    "geometry_intro.tex": {
+      "bytes": 17498,
+      "sha256": "6ac829c83130dd8b6f484e51a07853a002e043eb81b0e327bfeb9ecce2b06800"
+    },
+    "tensor_relaxation_probe.json": {
+      "bytes": 137277,
+      "sha256": "b263b1559595d10be399f8ce5c6782c00705e9c407c8dd0e3f19f4de7eec3f8b"
+    },
+    "lower_obstruction.tex": {
+      "bytes": 9353,
+      "sha256": "c36076cffaf63d8d727a72741f7e77afd37911bc7aa442498d53a3aae2256cef"
+    },
+    "geometry_width.tex": {
+      "bytes": 24561,
+      "sha256": "ac80506274d6db55d3ae18226d7b458fba7f8190590972a5ba0c8e924f3a2610"
+    },
+    "geometry_prices.tex": {
+      "bytes": 31659,
+      "sha256": "46a1abf2986c72353b12d2d1dd821b3d2237cdb192c318a786f4fa819bbcf3f3"
+    },
+    "tensor_relaxation_probe.py": {
+      "bytes": 1920,
+      "sha256": "4d7e25c9343d31c7beadd972d4ce10c30698182decd05216aba789e176438b10"
+    },
+    "lower_prices.tex": {
+      "bytes": 19420,
+      "sha256": "b402136a9803aacb118f7dfa4ad77a5e4606824424ba3d727a374d36840f166c"
+    },
+    "verify_nonmonomial_witness.py": {
+      "bytes": 2697,
+      "sha256": "8e2596f7ababa9f34a20e435500df27c5bd3e42dfe237bb1432aa782d08ce19c"
+    },
+    "geometry_diagonal.tex": {
+      "bytes": 17535,
+      "sha256": "9432b0f269ea2bbd846cefbf85a83bcb60b8217e386f5db09cda601c0e3d2f25"
+    }
+  }
+}

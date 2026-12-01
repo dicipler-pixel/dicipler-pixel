@@ -1,0 +1,101 @@
+{
+  "protocol": {
+    "widths": {
+      "D4": "4d<D",
+      "D2": "2d<D",
+      "natural": "d^2<k^3",
+      "D": "d<D",
+      "all": "d<=D"
+    },
+    "seeds": [
+      202611281483,
+      202611281489
+    ],
+    "ks": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "n_per_cell": 1000,
+    "q_rungs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "normalized_rung": "Nq=S_q/(m D^q); correlations use ranks only",
+    "partial": "average ranks; residualize rank(stat),rank(D) on rank(m) [and rank(Q) where named]",
+    "fixed_m": "global average ranks demeaned within exact-m strata"
+  },
+  "verification": {
+    "dense_bitset_cases": 2545,
+    "full_Q_identity_cases": 23,
+    "fresh_rulers_during_selftest": 44,
+    "census_rows": 66457,
+    "fresh_rows": 18000,
+    "fresh_nonempty_groups": 18,
+    "rulers01_rows": 61,
+    "homometric_classes": 31,
+    "fresh_sha256": "382fa2450258d805854167774e78a370d91672c1bbf8c1082b5f3693f93b2154"
+  },
+  "input_sha256": {
+    "census": "51b5ebd96087fa43296fc6ab6659d5e4ffe6bf674040f279906f857adbc830c9",
+    "rulers01": "8671a78bec2a6fa8a389f1becb5143ca7a4477ab0df93ba0a359ac4d8135da89"
+  },
+  "homometric_summary": {
+    "ambiguous_multiset_classes": 31,
+    "rulers_in_those_classes": 62,
+    "class_size_histogram": {
+      "2": 31
+    },
+    "classes_with_natural_Q_difference": 19,
+    "classes_with_natural_Qdiag_difference": 17,
+    "classes_with_natural_Qoff_difference": 13,
+    "witness": {
+      "marks": [
+        [
+          0,
+          1,
+          3,
+          8,
+          14,
+          18
+        ],
+        [
+          0,
+          1,
+          5,
+          7,
+          15,
+          18
+        ]
+      ],
+      "D": 18,
+      "size": 2,
+      "natural_Q": [
+        86,
+        52
+      ],
+      "natural_Qdiag": [
+        34,
+        28
+      ],
+      "natural_Qoff": [
+        52,
+        24
+      ],
+      "Dcut_Q": [
+        128,
+        128
+      ]
+    }
+  }
+}

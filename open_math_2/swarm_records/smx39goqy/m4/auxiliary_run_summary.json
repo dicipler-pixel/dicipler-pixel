@@ -1,0 +1,12 @@
+{
+  "all_T_and_ones_cover_same_live_set": true,
+  "all_auxiliary_rungs_exactly_rechecked": true,
+  "final_residual_by_pool": {
+    "A": 0,
+    "B": 0,
+    "calibration_6_17": 8
+  },
+  "genuine_calibration_rulers_deleted": 0,
+  "lp_optimum_computed_here": false,
+  "scope": "F_1/3 linear + separate full auxiliary G; m2 input CSVs, m4 exact replay"
+}

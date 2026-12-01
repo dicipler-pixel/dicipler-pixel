@@ -1,0 +1,133 @@
+{
+  "status": "ALL_EXACT_BRIDGE_AUDIT_CHECKS_PASS",
+  "ruler_worders_and_witnesses_rechecked": 61,
+  "frontier_rows": 7,
+  "finite_h_values": [
+    {
+      "N": 11,
+      "h_N": 4,
+      "reason": "G(4)=6<=N-1<G(5)=11"
+    },
+    {
+      "N": 12,
+      "h_N": 5,
+      "reason": "G(5)=11<=N-1<G(6)=17"
+    },
+    {
+      "N": 17,
+      "h_N": 5,
+      "reason": "G(5)=11<=N-1<G(6)=17"
+    },
+    {
+      "N": 18,
+      "h_N": 6,
+      "reason": "G(6)=17<=N-1<G(7)=25"
+    },
+    {
+      "N": 25,
+      "h_N": 6,
+      "reason": "G(6)=17<=N-1<G(7)=25"
+    },
+    {
+      "N": 26,
+      "h_N": 7,
+      "reason": "G(7)=25<=N-1<G(8)=34"
+    },
+    {
+      "N": 34,
+      "h_N": 7,
+      "reason": "G(7)=25<=N-1<G(8)=34"
+    },
+    {
+      "N": 35,
+      "h_N": 8,
+      "reason": "G(8)=34<=N-1<G(9)=44"
+    },
+    {
+      "N": 44,
+      "h_N": 8,
+      "reason": "G(8)=34<=N-1<G(9)=44"
+    },
+    {
+      "N": 45,
+      "h_N": 9,
+      "reason": "G(9)=44<=N-1<G(10)=55"
+    },
+    {
+      "N": 55,
+      "h_N": 9,
+      "reason": "G(9)=44<=N-1<G(10)=55"
+    },
+    {
+      "N": 56,
+      "h_N": 10,
+      "reason": "G(10)=55<=N-1<G(11)=72"
+    },
+    {
+      "N": 72,
+      "h_N": 10,
+      "reason": "G(10)=55<=N-1<G(11)=72"
+    },
+    {
+      "N": 73,
+      "h_N": 11,
+      "reason": "G(11)=72<=N-1<G(12)=85"
+    }
+  ],
+  "margin_cells_reconstructed": 23,
+  "two_mark_capacity_rows": 71,
+  "scaled_capacity_rows": 42,
+  "critical_full_window_archived_summary": {
+    "rows": 180,
+    "count_only": false,
+    "optimal_alpha3": 180,
+    "optimal_alpha4": 180,
+    "skipped": 0,
+    "max_q": 12,
+    "elapsed_seconds": 28.390684366226196
+  },
+  "exact_small_cyclic_deficits_independently_exhausted": 24,
+  "archived_exact_cyclic_deficits_through_90": 89,
+  "cyclic_key_rows": [
+    {
+      "v": 272,
+      "B": 16,
+      "C_lower": 16,
+      "C_upper": 16,
+      "delta_lower": 0,
+      "delta_upper": 0,
+      "exact_C": 16,
+      "witness_checked_independently": true
+    },
+    {
+      "v": 314,
+      "B": 18,
+      "C_lower": 16,
+      "C_upper": 18,
+      "delta_lower": 0,
+      "delta_upper": 2,
+      "exact_C": "",
+      "witness_checked_independently": true
+    },
+    {
+      "v": 307,
+      "B": 18,
+      "C_lower": 18,
+      "C_upper": 18,
+      "delta_lower": 0,
+      "delta_upper": 0,
+      "exact_C": 18,
+      "witness_checked_independently": true
+    }
+  ],
+  "cyclic_to_integer_projection_exhaustion": {
+    "subsets": 32766,
+    "cyclic_sets": 1384
+  },
+  "not_rerun": [
+    "M4 exhaustive exclusions at k=11,D=67..71",
+    "alpha3/alpha4 optimizations",
+    "exhaustive C(v) computations beyond v=25",
+    "global universal delta(v)<=2 (no proof found)"
+  ]
+}

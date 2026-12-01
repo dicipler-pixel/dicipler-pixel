@@ -1,0 +1,16 @@
+{
+  "two_mark_direct_D": [
+    2,
+    80
+  ],
+  "brute_alpha3_D": [
+    2,
+    20
+  ],
+  "exact_duals": 59,
+  "behrend_rows": 71,
+  "full_window_rows": 180,
+  "scaled_rows": 42,
+  "all_positive_difference_replays": "PASS",
+  "elapsed_seconds": 17.588244676589966
+}

@@ -1,0 +1,313 @@
+{
+  "n": 72,
+  "RULERS_01_n": 61,
+  "extended_optimal_n": 11,
+  "input_sha256": {
+    "results/meeting01/RULERS_01.txt": "8671a78bec2a6fa8a389f1becb5143ca7a4477ab0df93ba0a359ac4d8135da89",
+    ".ultramath/smwzp2jg5/m3/rulers_optimal.json": "d53af9a6443677973f8ef4ff221beaebf73e97e9522868703293f3efc3a7024e"
+  },
+  "deep_directed_T3_checks": 72,
+  "by_family": {
+    "bose": {
+      "n": 15,
+      "spearman": {
+        "eta": {
+          "rho2_exact": "58081/78400",
+          "sign": 1,
+          "rho_display": "0.860714286",
+          "covariance_numerator": "14460",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "gamma2": {
+          "rho2_exact": "121/4900",
+          "sign": -1,
+          "rho_display": "-0.157142857",
+          "covariance_numerator": "-2640",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "a": {
+          "rho2_exact": "1156/1225",
+          "sign": 1,
+          "rho_display": "0.971428571",
+          "covariance_numerator": "16320",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "v": {
+          "rho2_exact": "1156/1225",
+          "sign": 1,
+          "rho_display": "0.971428571",
+          "covariance_numerator": "16320",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        }
+      },
+      "auc": {},
+      "medians": {
+        "eta": "4967906380/9663597",
+        "gamma2": "100973219368898/8672953609089435",
+        "a": "29/31",
+        "v": "11699984/117045"
+      },
+      "target": "D/k^2",
+      "ks": [
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61
+      ]
+    },
+    "cyclic16": {
+      "n": 3,
+      "spearman": {
+        "eta": {
+          "rho2_exact": "1",
+          "sign": -1,
+          "rho_display": "-1.000000000",
+          "covariance_numerator": "-24",
+          "variance_x_numerator": "24",
+          "variance_y_numerator": "24"
+        },
+        "gamma2": {
+          "rho2_exact": "1",
+          "sign": -1,
+          "rho_display": "-1.000000000",
+          "covariance_numerator": "-24",
+          "variance_x_numerator": "24",
+          "variance_y_numerator": "24"
+        },
+        "a": {
+          "rho": null,
+          "reason": "zero rank variance"
+        },
+        "v": {
+          "rho2_exact": "1",
+          "sign": -1,
+          "rho_display": "-1.000000000",
+          "covariance_numerator": "-24",
+          "variance_x_numerator": "24",
+          "variance_y_numerator": "24"
+        }
+      },
+      "auc": {},
+      "medians": {
+        "eta": "562284288/8615125",
+        "gamma2": "79411917612/13192771087189",
+        "a": "7/8",
+        "v": "1134192/42025"
+      },
+      "target": "D/k^2",
+      "ks": [
+        16
+      ]
+    },
+    "golomb_optimal": {
+      "n": 24,
+      "spearman": {
+        "eta": {
+          "rho2_exact": "145924/330625",
+          "sign": 1,
+          "rho_display": "0.664347826",
+          "covariance_numerator": "73344",
+          "variance_x_numerator": "110400",
+          "variance_y_numerator": "110400"
+        },
+        "gamma2": {
+          "rho2_exact": "1849/13225",
+          "sign": -1,
+          "rho_display": "-0.373913043",
+          "covariance_numerator": "-41280",
+          "variance_x_numerator": "110400",
+          "variance_y_numerator": "110400"
+        },
+        "a": {
+          "rho2_exact": "1238769/1322500",
+          "sign": 1,
+          "rho_display": "0.967826087",
+          "covariance_numerator": "106848",
+          "variance_x_numerator": "110400",
+          "variance_y_numerator": "110400"
+        },
+        "v": {
+          "rho2_exact": "48841/52900",
+          "sign": 1,
+          "rho_display": "0.960869565",
+          "covariance_numerator": "106080",
+          "variance_x_numerator": "110400",
+          "variance_y_numerator": "110400"
+        }
+      },
+      "auc": {},
+      "medians": {
+        "eta": "3956204881778/75846535875",
+        "gamma2": "416648435443704854336938190737209948189/31993105763060072787141970212119799790393",
+        "a": "209/240",
+        "v": "25712258259/902942401"
+      },
+      "target": "D/k^2",
+      "ks": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    "ruzsa": {
+      "n": 15,
+      "spearman": {
+        "eta": {
+          "rho2_exact": "2025/3136",
+          "sign": 1,
+          "rho_display": "0.803571429",
+          "covariance_numerator": "13500",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "gamma2": {
+          "rho2_exact": "3249/78400",
+          "sign": -1,
+          "rho_display": "-0.203571429",
+          "covariance_numerator": "-3420",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "a": {
+          "rho2_exact": "16129/19600",
+          "sign": 1,
+          "rho_display": "0.907142857",
+          "covariance_numerator": "15240",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "v": {
+          "rho2_exact": "62001/78400",
+          "sign": 1,
+          "rho_display": "0.889285714",
+          "covariance_numerator": "14940",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        }
+      },
+      "auc": {},
+      "medians": {
+        "eta": "9226760544/18609625",
+        "gamma2": "5621400576/350394609497",
+        "a": "14/15",
+        "v": "45656025/543169"
+      },
+      "target": "D/k^2",
+      "ks": [
+        6,
+        10,
+        12,
+        16,
+        18,
+        22,
+        28,
+        30,
+        36,
+        40,
+        42,
+        46,
+        52,
+        58,
+        60
+      ]
+    },
+    "singer": {
+      "n": 15,
+      "spearman": {
+        "eta": {
+          "rho2_exact": "2209/3136",
+          "sign": 1,
+          "rho_display": "0.839285714",
+          "covariance_numerator": "14100",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "gamma2": {
+          "rho2_exact": "16129/78400",
+          "sign": 1,
+          "rho_display": "0.453571429",
+          "covariance_numerator": "7620",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "a": {
+          "rho2_exact": "3025/3136",
+          "sign": 1,
+          "rho_display": "0.982142857",
+          "covariance_numerator": "16500",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        },
+        "v": {
+          "rho2_exact": "3025/3136",
+          "sign": 1,
+          "rho_display": "0.982142857",
+          "covariance_numerator": "16500",
+          "variance_x_numerator": "16800",
+          "variance_y_numerator": "16800"
+        }
+      },
+      "auc": {},
+      "medians": {
+        "eta": "8646990048/22665187",
+        "gamma2": "352184901078643191235044/83498828007837198854192203",
+        "a": "15/16",
+        "v": "5296/49"
+      },
+      "target": "D/k^2",
+      "ks": [
+        8,
+        12,
+        14,
+        18,
+        20,
+        24,
+        30,
+        32,
+        38,
+        42,
+        44,
+        48,
+        54,
+        60,
+        62
+      ]
+    }
+  }
+}

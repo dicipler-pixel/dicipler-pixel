@@ -1,0 +1,257 @@
+{
+  "status": "PASS",
+  "width_primary": "d^2 < k^3 (exact real k^(3/2)); floor sensitivity d < isqrt(k^3)",
+  "census_candidates_regenerated": 329108,
+  "census_rulers": 66457,
+  "reflection_identity_checks": 66518,
+  "census_correlations": {
+    "real_width_abs_H_within_mQ": {
+      "status": "ok",
+      "rho": -0.09381908712793288,
+      "rho_squared_exact": "6292456270086225366570306331757191094092907357393539929956180178904912313784000/714887659526452600989662940299924321609343235778366460402339332231471069065418671",
+      "cov_scaled_exact": "-1508691044662800/1847",
+      "var_x_scaled_exact": "673786672503725354372915118096064393599757997906094684639339615675279047187011/11746366653144228318485414561474706648592641492245085276367377000",
+      "var_y_scaled_exact": "2440801492260000/1847",
+      "n": 66457,
+      "strata": 39,
+      "rows_in_nonstrata_singletons": 66457,
+      "singleton_rows": 0,
+      "strata_definition": "m+Q",
+      "x": "D",
+      "y": "abs_H"
+    },
+    "real_width_abs_H_partial_mQ": {
+      "status": "ok",
+      "rho": 0.08569127803859325,
+      "rho_squared_exact": "1071034932998934124941118542056678864371663551619563200041878116241138987061445809/145858047535383262181107344961270842067888255040425721822440745489334950203515099484",
+      "cov_scaled_exact": "32726670056682120755461153376130214159303/5840048777334061659755753735",
+      "var_x_scaled_exact": "434248284961665910423834437164379030342098/5840048777334061659755753735",
+      "var_y_scaled_exact": "335886294975831988605590595378047799276158/5840048777334061659755753735",
+      "n": 66457,
+      "controls": [
+        "m",
+        "Q"
+      ],
+      "x": "D",
+      "y": "abs_H"
+    },
+    "real_width_abs_H_triangle_within_mQ": {
+      "status": "undefined_zero_variance",
+      "n": 66457,
+      "strata": 39,
+      "rows_in_nonstrata_singletons": 66457,
+      "singleton_rows": 0,
+      "strata_definition": "m+Q",
+      "x": "D",
+      "y": "abs_H_triangle"
+    },
+    "real_width_abs_H_triangle_partial_mQ": {
+      "status": "ok",
+      "rho": -0.05812270297104512,
+      "rho_squared_exact": "8497378741937441781832872324435323174129344066878429037134760979534707336154361/2515320731658553044132806716400970146836928379554850271562995160688907296362352296",
+      "cov_scaled_exact": "-2915026370710467823542897794805461916981/5840048777334061659755753735",
+      "var_x_scaled_exact": "434248284961665910423834437164379030342098/5840048777334061659755753735",
+      "var_y_scaled_exact": "5792356167579562793939086581683976038452/5840048777334061659755753735",
+      "n": 66457,
+      "controls": [
+        "m",
+        "Q"
+      ],
+      "x": "D",
+      "y": "abs_H_triangle"
+    },
+    "floor_width_abs_H_within_mQ": {
+      "status": "ok",
+      "rho": -0.11314669362212951,
+      "rho_squared_exact": "213995363685602782329300074720920879414202857942664641845270712138250439750/16715548393970550466732007880810579818664691741932986660536321452907564837183",
+      "cov_scaled_exact": "-1631385476180175/1814",
+      "var_x_scaled_exact": "36102696315271167314755956546027170234696958405902778964441299034357591441/597213679075369140044095108711968185148768470266022403592140",
+      "var_y_scaled_exact": "1895755278047325/1814",
+      "n": 66457,
+      "strata": 39,
+      "rows_in_nonstrata_singletons": 66457,
+      "singleton_rows": 0,
+      "strata_definition": "m+Q",
+      "x": "D",
+      "y": "abs_H"
+    },
+    "floor_width_abs_H_partial_mQ": {
+      "status": "ok",
+      "rho": 0.0785813708496099,
+      "rho_squared_exact": "756687574954807760459081759333392629156999335036236026681430155583285125582898849/122539866027742466899881377602653288668048376002263441158289298506286802360438522344",
+      "cov_scaled_exact": "27507954757757032498006966624050020085457/5291490980778156420883975487",
+      "var_x_scaled_exact": "395844381518252410401663957295642240006316/5291490980778156420883975487",
+      "var_y_scaled_exact": "309565758032849951257836911875217488961134/5291490980778156420883975487",
+      "n": 66457,
+      "controls": [
+        "m",
+        "Q"
+      ],
+      "x": "D",
+      "y": "abs_H"
+    },
+    "floor_width_abs_H_triangle_within_mQ": {
+      "status": "undefined_zero_variance",
+      "n": 66457,
+      "strata": 39,
+      "rows_in_nonstrata_singletons": 66457,
+      "singleton_rows": 0,
+      "strata_definition": "m+Q",
+      "x": "D",
+      "y": "abs_H_triangle"
+    },
+    "floor_width_abs_H_triangle_partial_mQ": {
+      "status": "ok",
+      "rho": -0.03613696963988552,
+      "rho_squared_exact": "60831478535460139958354614486496818757329234550807681689108700547023162481316/46582727173898829533765187241241472787196828812654894436530938016435156796182407",
+      "cov_scaled_exact": "-986561532073576361240213221110367979416/5291490980778156420883975487",
+      "var_x_scaled_exact": "395844381518252410401663957295642240006316/5291490980778156420883975487",
+      "var_y_scaled_exact": "1882870313641206376052994358182941902932/5291490980778156420883975487",
+      "n": 66457,
+      "controls": [
+        "m",
+        "Q"
+      ],
+      "x": "D",
+      "y": "abs_H_triangle"
+    }
+  },
+  "homometric": {
+    "distinct_distance_multisets": 66426,
+    "homometric_multisets_with_multiple_configurations": 31,
+    "configurations_in_those_multisets": 62,
+    "maximum_configurations_per_multiset": 2,
+    "same_multiset_same_Q_unordered_pairs": 12,
+    "same_multiset_same_Q_different_abs_H_witness": null,
+    "same_multiset_same_Q_different_abs_H_triangle_witness": null,
+    "same_multiset_different_Q_witness": [
+      {
+        "marks": "0 1 3 8 14 18",
+        "D": 18,
+        "m": 12,
+        "Q": 86,
+        "H": 168,
+        "H_triangle": 12,
+        "abs_H": 168,
+        "abs_H_triangle": 12
+      },
+      {
+        "marks": "0 1 5 7 15 18",
+        "D": 18,
+        "m": 12,
+        "Q": 52,
+        "H": 0,
+        "H_triangle": 0,
+        "abs_H": 0,
+        "abs_H_triangle": 0
+      }
+    ]
+  },
+  "rulers01_rows": 61,
+  "seed_family_correlations_descriptive": {
+    "optimal_abs_H_partial_k_m_Q": {
+      "status": "undefined_zero_variance",
+      "n": 13,
+      "controls": [
+        "k",
+        "m",
+        "Q"
+      ],
+      "control_column_rank": 2,
+      "projection": "exact_control_span",
+      "x": "D",
+      "y": "abs_H"
+    },
+    "optimal_abs_H_triangle_partial_k_m_Q": {
+      "status": "undefined_zero_variance",
+      "n": 13,
+      "controls": [
+        "k",
+        "m",
+        "Q"
+      ],
+      "control_column_rank": 2,
+      "projection": "exact_control_span",
+      "x": "D",
+      "y": "abs_H_triangle"
+    },
+    "Singer_abs_H_partial_k_m_Q": {
+      "status": "undefined_zero_variance",
+      "n": 15,
+      "controls": [
+        "k",
+        "m",
+        "Q"
+      ],
+      "control_column_rank": 2,
+      "projection": "exact_control_span",
+      "x": "D",
+      "y": "abs_H"
+    },
+    "Singer_abs_H_triangle_partial_k_m_Q": {
+      "status": "undefined_zero_variance",
+      "n": 15,
+      "controls": [
+        "k",
+        "m",
+        "Q"
+      ],
+      "control_column_rank": 2,
+      "projection": "exact_control_span",
+      "x": "D",
+      "y": "abs_H_triangle"
+    },
+    "Bose_abs_H_partial_k_m_Q": {
+      "status": "undefined_zero_variance",
+      "n": 15,
+      "controls": [
+        "k",
+        "m",
+        "Q"
+      ],
+      "control_column_rank": 2,
+      "projection": "exact_control_span",
+      "x": "D",
+      "y": "abs_H"
+    },
+    "Bose_abs_H_triangle_partial_k_m_Q": {
+      "status": "undefined_zero_variance",
+      "n": 15,
+      "controls": [
+        "k",
+        "m",
+        "Q"
+      ],
+      "control_column_rank": 2,
+      "projection": "exact_control_span",
+      "x": "D",
+      "y": "abs_H_triangle"
+    },
+    "Ruzsa_abs_H_partial_k_m_Q": {
+      "status": "undefined_zero_variance",
+      "n": 15,
+      "controls": [
+        "k",
+        "m",
+        "Q"
+      ],
+      "control_column_rank": 2,
+      "projection": "exact_control_span",
+      "x": "D",
+      "y": "abs_H"
+    },
+    "Ruzsa_abs_H_triangle_partial_k_m_Q": {
+      "status": "undefined_zero_variance",
+      "n": 15,
+      "controls": [
+        "k",
+        "m",
+        "Q"
+      ],
+      "control_column_rank": 2,
+      "projection": "exact_control_span",
+      "x": "D",
+      "y": "abs_H_triangle"
+    }
+  }
+}

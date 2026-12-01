@@ -1,0 +1,46 @@
+{
+  "grade": "COMPUTATION: construction-conditioned random samples",
+  "distribution_warning": "Not uniform over Sidon rulers; finite-field subset/cut/endpoint ensemble",
+  "samples_per_k": 20,
+  "seed_scheme": "seed + 1000003*k",
+  "seed": 7712026,
+  "max_attempts": 200000,
+  "seconds": 0.8634464740753174,
+  "rows": [
+    {
+      "k": 17,
+      "D": 269,
+      "reference_D": 199,
+      "samples": 20,
+      "attempts": 13210,
+      "attempts_per_success": 660.5,
+      "families": [
+        {
+          "name": "Bose_Chowla",
+          "modulus": 288,
+          "base_size": 17,
+          "polynomial_or_CRT": [
+            3,
+            1,
+            1
+          ],
+          "primitive_polynomial_search_trials": 36
+        },
+        {
+          "name": "Ruzsa_CRT_p19",
+          "modulus": 342,
+          "base_size": 18,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 7663,
+        "endpoint_collision_right": 5529,
+        "endpoint_collision_left": 5510,
+        "no_orientation_accepted": 5527,
+        "duplicate_final_ruler": 25
+      }
+    }
+  ]
+}

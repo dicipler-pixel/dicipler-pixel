@@ -1,0 +1,7 @@
+REPAIR: The initial structural scan used only the prompt's one-sided union rule and therefore did not reproduce the archived 29-edge Singer q19 headline. I added a separate `both_required` constructor; it gives exactly 29 (19 triples and 10 unique rank-four edges), while `one_sided` gives 140. No values from the two series are merged.
+
+REPAIR: The first independent distance-loop verifier skipped a large distance d>N/2 when N-d was absent. This incorrectly dropped one-sided pair edges. The repaired loop processes such a class once and processes a two-sided class only from its smaller label; all 40 staged convention/ruler rows then agreed with the first constructor.
+
+REPAIR: Early matching notes discussed the literal one-sided object without anticipating the legacy divergence. They are now explicitly scoped one-sided, and the CSV has a `convention` field on every row. Legacy matching witnesses were computed separately rather than transferring the pair-graph recurrence.
+
+REPAIR: Exact CP-SAT set packing became `FEASIBLE` rather than `OPTIMAL` on larger Singer q73 dilation2, and the first larger replay aborted without accepting that case. Since only lower certificates are required, the larger legacy path now uses 17 deterministic greedy maximal packings and selects the largest directly verified witness. No larger legacy matching is called maximum; this also reduced the full 155-ruler replay to seconds.

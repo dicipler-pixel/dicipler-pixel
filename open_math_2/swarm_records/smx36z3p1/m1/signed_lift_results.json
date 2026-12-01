@@ -1,0 +1,192 @@
+{
+  "scope": "Exact finite certificate/relaxation test; no ruler-realizability or h(N) claim.",
+  "toy_signed_row": {
+    "R": "-1",
+    "lambda": "-1",
+    "q": "1",
+    "feasible_w": "1",
+    "feasible_s": "1",
+    "lambda_times_s": "-1",
+    "q_only_would_falsely_exclude": true
+  },
+  "S9_majority": {
+    "H": 3,
+    "k": 4,
+    "D": 8,
+    "rad": 2,
+    "labels": "LGGG",
+    "K_G": [
+      "1/2",
+      "0",
+      "1/2"
+    ],
+    "K_L": [
+      "1/4",
+      "1/2",
+      "1/4"
+    ],
+    "c_G": "1/2",
+    "c_L": "3/8",
+    "distances": {
+      "0": 4,
+      "1": 5,
+      "2": 6,
+      "3": 1,
+      "4": 2,
+      "5": 3
+    },
+    "quotas": {
+      "GG": 3,
+      "GL": 3,
+      "LG": 0,
+      "LL": 0
+    },
+    "short_pairs": 2,
+    "incident_slack": 0,
+    "energy": "19/8",
+    "B_fix": "17/8",
+    "V_minus_B_fix": "1/4",
+    "majority_hypotheses_hold": true,
+    "lifted_note": "Adding nonnegative slacks changes no n-variable, hence this remains feasible."
+  },
+  "forced_slacks": {
+    "forced_tight_distance_rows": [],
+    "per_distance_avoidance_witnesses": {
+      "1": {
+        "avoiding_allocation": {
+          "0": 3,
+          "1": 4,
+          "2": 5,
+          "3": 6,
+          "4": 7,
+          "5": 8
+        },
+        "incident_slack": 2
+      },
+      "2": {
+        "avoiding_allocation": {
+          "0": 3,
+          "1": 4,
+          "2": 5,
+          "3": 6,
+          "4": 7,
+          "5": 8
+        },
+        "incident_slack": 2
+      },
+      "3": {
+        "avoiding_allocation": {
+          "0": 1,
+          "1": 4,
+          "2": 5,
+          "3": 6,
+          "4": 7,
+          "5": 8
+        },
+        "incident_slack": 1
+      },
+      "4": {
+        "avoiding_allocation": {
+          "0": 3,
+          "1": 1,
+          "2": 5,
+          "3": 6,
+          "4": 7,
+          "5": 8
+        },
+        "incident_slack": 1
+      },
+      "5": {
+        "avoiding_allocation": {
+          "0": 3,
+          "1": 4,
+          "2": 1,
+          "3": 6,
+          "4": 7,
+          "5": 8
+        },
+        "incident_slack": 1
+      },
+      "6": {
+        "avoiding_allocation": {
+          "0": 3,
+          "1": 4,
+          "2": 5,
+          "3": 1,
+          "4": 7,
+          "5": 8
+        },
+        "incident_slack": 1
+      },
+      "7": {
+        "avoiding_allocation": {
+          "0": 3,
+          "1": 4,
+          "2": 5,
+          "3": 6,
+          "4": 1,
+          "5": 8
+        },
+        "incident_slack": 1
+      },
+      "8": {
+        "avoiding_allocation": {
+          "0": 3,
+          "1": 4,
+          "2": 5,
+          "3": 6,
+          "4": 7,
+          "5": 1
+        },
+        "incident_slack": 1
+      }
+    },
+    "incident_row_forced_tight": false,
+    "incident_avoidance_witness": {
+      "distances": {
+        "0": 3,
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "4": 7,
+        "5": 8
+      },
+      "quotas": {
+        "GG": 3,
+        "GL": 3,
+        "LG": 0,
+        "LL": 0
+      },
+      "short_pairs": 0,
+      "incident_slack": 2,
+      "energy": "15/8"
+    }
+  },
+  "endpoint_guard": {
+    "definition": "G(s)=-s_D=-(1-z_D)",
+    "nonnegative_on_all_21_diameter_sets": true,
+    "Sidon_parameter_control": [
+      0,
+      1,
+      5,
+      8
+    ],
+    "guard_on_original_adversary": -1,
+    "repaired_distances": {
+      "0": 4,
+      "1": 5,
+      "2": 8,
+      "3": 1,
+      "4": 2,
+      "5": 3
+    },
+    "repaired_energy": "19/8",
+    "repaired_endpoint_guard": 0,
+    "energy_reduction": "0"
+  },
+  "predeclared_kill_conditions": {
+    "K1_same_cone_signed_gain": "FIRED: signed q-only toy is unsound; majority point has V=19/8 > B_fix=17/8 and survives lifting.",
+    "K2_free_signs_from_forced_slacks": "FIRED: no per-distance or incident inequality slack is forced tight.",
+    "K3_endpoint_only_guard": "FIRED: use endpoint edge at D=8 without changing V."
+  }
+}

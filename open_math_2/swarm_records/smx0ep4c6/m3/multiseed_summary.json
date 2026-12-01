@@ -1,0 +1,879 @@
+{
+  "width": 6,
+  "definitions": {
+    "common": "max |S| with A+S and B+S separately Sidon",
+    "chain": "cap(union) <= cap_common <= min(cap(A),cap(B))"
+  },
+  "non_amalgamation_control": {
+    "A": [
+      0,
+      2
+    ],
+    "B": [
+      1,
+      3
+    ],
+    "S": [
+      8
+    ]
+  },
+  "rulers_01": {
+    "counts": {
+      "pairs": 122,
+      "candidate_strict": 22,
+      "union_lt_common": 22,
+      "common_lt_min_individual": 4,
+      "both_strict": 4,
+      "nested_equality_failures": 0
+    },
+    "maxima": {
+      "cap_A": 3,
+      "cap_B": 2,
+      "cap_common": 2,
+      "cap_union": 2,
+      "extra_sites": 5
+    },
+    "dfs_nodes": 1224,
+    "examples": {
+      "first_union_lt_common": {
+        "family": "golomb_optimal_k4",
+        "pattern": "prefix|suffix",
+        "R": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "A": [
+          0,
+          1
+        ],
+        "B": [
+          4,
+          6
+        ],
+        "U": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "w": 6,
+        "sites_A": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sites_B": [
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sites_common": [
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sites_union": [],
+        "cap_A": 3,
+        "cap_B": 2,
+        "cap_common": 2,
+        "cap_union": 0,
+        "witness_A": [
+          7,
+          9,
+          12
+        ],
+        "witness_B": [
+          7,
+          11
+        ],
+        "witness_common": [
+          7,
+          11
+        ],
+        "witness_union": [],
+        "extra_common_sites": [
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "cross_collisions": [
+          [
+            7,
+            0,
+            1,
+            6
+          ],
+          [
+            9,
+            1,
+            4,
+            6
+          ],
+          [
+            10,
+            0,
+            4,
+            6
+          ],
+          [
+            11,
+            1,
+            6,
+            6
+          ],
+          [
+            12,
+            0,
+            6,
+            6
+          ]
+        ],
+        "dfs_nodes": 21
+      },
+      "first_candidate_strict": {
+        "family": "golomb_optimal_k4",
+        "pattern": "prefix|suffix",
+        "R": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "A": [
+          0,
+          1
+        ],
+        "B": [
+          4,
+          6
+        ],
+        "U": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "w": 6,
+        "sites_A": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sites_B": [
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sites_common": [
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "sites_union": [],
+        "cap_A": 3,
+        "cap_B": 2,
+        "cap_common": 2,
+        "cap_union": 0,
+        "witness_A": [
+          7,
+          9,
+          12
+        ],
+        "witness_B": [
+          7,
+          11
+        ],
+        "witness_common": [
+          7,
+          11
+        ],
+        "witness_union": [],
+        "extra_common_sites": [
+          7,
+          9,
+          10,
+          11,
+          12
+        ],
+        "cross_collisions": [
+          [
+            7,
+            0,
+            1,
+            6
+          ],
+          [
+            9,
+            1,
+            4,
+            6
+          ],
+          [
+            10,
+            0,
+            4,
+            6
+          ],
+          [
+            11,
+            1,
+            6,
+            6
+          ],
+          [
+            12,
+            0,
+            6,
+            6
+          ]
+        ],
+        "dfs_nodes": 21
+      },
+      "first_common_lt_min": {
+        "family": "golomb_optimal_k6",
+        "pattern": "prefix|suffix",
+        "R": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "A": [
+          0,
+          1,
+          4
+        ],
+        "B": [
+          10,
+          12,
+          17
+        ],
+        "U": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "w": 6,
+        "sites_A": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "sites_B": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_common": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_union": [],
+        "cap_A": 2,
+        "cap_B": 2,
+        "cap_common": 1,
+        "cap_union": 0,
+        "witness_A": [
+          18,
+          20
+        ],
+        "witness_B": [
+          18,
+          21
+        ],
+        "witness_common": [
+          18
+        ],
+        "witness_union": [],
+        "extra_common_sites": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "cross_collisions": [
+          [
+            18,
+            0,
+            1,
+            17
+          ],
+          [
+            20,
+            0,
+            10,
+            10
+          ],
+          [
+            21,
+            0,
+            4,
+            17
+          ],
+          [
+            23,
+            1,
+            12,
+            12
+          ]
+        ],
+        "dfs_nodes": 18
+      },
+      "first_both_strict": {
+        "family": "golomb_optimal_k6",
+        "pattern": "prefix|suffix",
+        "R": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "A": [
+          0,
+          1,
+          4
+        ],
+        "B": [
+          10,
+          12,
+          17
+        ],
+        "U": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "w": 6,
+        "sites_A": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "sites_B": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_common": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_union": [],
+        "cap_A": 2,
+        "cap_B": 2,
+        "cap_common": 1,
+        "cap_union": 0,
+        "witness_A": [
+          18,
+          20
+        ],
+        "witness_B": [
+          18,
+          21
+        ],
+        "witness_common": [
+          18
+        ],
+        "witness_union": [],
+        "extra_common_sites": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "cross_collisions": [
+          [
+            18,
+            0,
+            1,
+            17
+          ],
+          [
+            20,
+            0,
+            10,
+            10
+          ],
+          [
+            21,
+            0,
+            4,
+            17
+          ],
+          [
+            23,
+            1,
+            12,
+            12
+          ]
+        ],
+        "dfs_nodes": 18
+      }
+    }
+  },
+  "census": {
+    "rulers": 66457,
+    "counts": {
+      "pairs": 664570,
+      "candidate_strict": 663885,
+      "union_lt_common": 639667,
+      "common_lt_min_individual": 105325,
+      "both_strict": 95047,
+      "nested_equality_failures": 0
+    },
+    "maxima": {
+      "cap_A": 3,
+      "cap_B": 3,
+      "cap_common": 3,
+      "cap_union": 2,
+      "extra_sites": 6
+    },
+    "dfs_nodes": 17792722,
+    "examples": {
+      "first_union_lt_common": {
+        "family": "census_D17",
+        "pattern": "012|345",
+        "R": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "A": [
+          0,
+          1,
+          4
+        ],
+        "B": [
+          10,
+          12,
+          17
+        ],
+        "U": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "w": 6,
+        "sites_A": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "sites_B": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_common": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_union": [],
+        "cap_A": 2,
+        "cap_B": 2,
+        "cap_common": 1,
+        "cap_union": 0,
+        "witness_A": [
+          18,
+          20
+        ],
+        "witness_B": [
+          18,
+          21
+        ],
+        "witness_common": [
+          18
+        ],
+        "witness_union": [],
+        "extra_common_sites": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "cross_collisions": [
+          [
+            18,
+            0,
+            1,
+            17
+          ],
+          [
+            20,
+            0,
+            10,
+            10
+          ],
+          [
+            21,
+            0,
+            4,
+            17
+          ],
+          [
+            23,
+            1,
+            12,
+            12
+          ]
+        ],
+        "dfs_nodes": 18
+      },
+      "first_common_lt_min": {
+        "family": "census_D17",
+        "pattern": "012|345",
+        "R": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "A": [
+          0,
+          1,
+          4
+        ],
+        "B": [
+          10,
+          12,
+          17
+        ],
+        "U": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "w": 6,
+        "sites_A": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "sites_B": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_common": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_union": [],
+        "cap_A": 2,
+        "cap_B": 2,
+        "cap_common": 1,
+        "cap_union": 0,
+        "witness_A": [
+          18,
+          20
+        ],
+        "witness_B": [
+          18,
+          21
+        ],
+        "witness_common": [
+          18
+        ],
+        "witness_union": [],
+        "extra_common_sites": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "cross_collisions": [
+          [
+            18,
+            0,
+            1,
+            17
+          ],
+          [
+            20,
+            0,
+            10,
+            10
+          ],
+          [
+            21,
+            0,
+            4,
+            17
+          ],
+          [
+            23,
+            1,
+            12,
+            12
+          ]
+        ],
+        "dfs_nodes": 18
+      },
+      "first_both_strict": {
+        "family": "census_D17",
+        "pattern": "012|345",
+        "R": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "A": [
+          0,
+          1,
+          4
+        ],
+        "B": [
+          10,
+          12,
+          17
+        ],
+        "U": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "w": 6,
+        "sites_A": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "sites_B": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_common": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_union": [],
+        "cap_A": 2,
+        "cap_B": 2,
+        "cap_common": 1,
+        "cap_union": 0,
+        "witness_A": [
+          18,
+          20
+        ],
+        "witness_B": [
+          18,
+          21
+        ],
+        "witness_common": [
+          18
+        ],
+        "witness_union": [],
+        "extra_common_sites": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "cross_collisions": [
+          [
+            18,
+            0,
+            1,
+            17
+          ],
+          [
+            20,
+            0,
+            10,
+            10
+          ],
+          [
+            21,
+            0,
+            4,
+            17
+          ],
+          [
+            23,
+            1,
+            12,
+            12
+          ]
+        ],
+        "dfs_nodes": 18
+      },
+      "first_candidate_strict": {
+        "family": "census_D17",
+        "pattern": "012|345",
+        "R": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "A": [
+          0,
+          1,
+          4
+        ],
+        "B": [
+          10,
+          12,
+          17
+        ],
+        "U": [
+          0,
+          1,
+          4,
+          10,
+          12,
+          17
+        ],
+        "w": 6,
+        "sites_A": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "sites_B": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_common": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "sites_union": [],
+        "cap_A": 2,
+        "cap_B": 2,
+        "cap_common": 1,
+        "cap_union": 0,
+        "witness_A": [
+          18,
+          20
+        ],
+        "witness_B": [
+          18,
+          21
+        ],
+        "witness_common": [
+          18
+        ],
+        "witness_union": [],
+        "extra_common_sites": [
+          18,
+          20,
+          21,
+          23
+        ],
+        "cross_collisions": [
+          [
+            18,
+            0,
+            1,
+            17
+          ],
+          [
+            20,
+            0,
+            10,
+            10
+          ],
+          [
+            21,
+            0,
+            4,
+            17
+          ],
+          [
+            23,
+            1,
+            12,
+            12
+          ]
+        ],
+        "dfs_nodes": 18
+      }
+    }
+  }
+}

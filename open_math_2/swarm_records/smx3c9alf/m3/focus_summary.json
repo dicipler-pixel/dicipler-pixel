@@ -1,0 +1,322 @@
+{
+  "conventions": {
+    "indices": "zero-based sorted marks; all and only i<j; no zero or negative distances",
+    "endpoints": "all pairs included, including (0,k-1,D) and all endpoint-incident pairs",
+    "levels": "cumulative d<=m, integer 0<=m<=D; level 0 is empty",
+    "equality": "exact labelled set equality; no reflection quotient; lexicographic order only for output",
+    "empty_ruler_set": "UNDEFINED by directive, overriding the otherwise vacuous minimum"
+  },
+  "pools": {
+    "6_17": {
+      "atoms": 1820,
+      "genuine_rulers": 8,
+      "mstar_distribution": {
+        "1": 1490,
+        "2": 246,
+        "3": 52,
+        "4": 20,
+        "5": 4,
+        "INF": 8
+      },
+      "least_repeat_distribution": {
+        "1": 665,
+        "2": 445,
+        "3": 361,
+        "4": 181,
+        "5": 112,
+        "6": 16,
+        "7": 26,
+        "8": 6,
+        "INF": 8
+      },
+      "differ_count": 1035,
+      "differ_fraction": "207/364",
+      "per_atom_stream_sha256": "9c17498b99a7d1d1c23653f0b9f060f5e0ca0395ee484138b39b8d9e313b7dcd",
+      "stream_format": "lexicographic atom: comma-marks|mstar|least_repeat newline; UNDEFINED for empty ruler set",
+      "multiset_fibers": {
+        "k": 6,
+        "D": 17,
+        "atoms": 1820,
+        "distinct_difference_multisets": 923,
+        "duplicate_fibers": 895,
+        "atoms_in_duplicate_fibers": 1792,
+        "largest_fiber": 4,
+        "split_fibers_with_multiple_mstar": 0,
+        "atoms_in_split_fibers": 0,
+        "genuine_atoms_in_duplicate_fibers": 8,
+        "pool_restricted_mstar_factors_through_integer_difference_multiset": true
+      }
+    },
+    "7_26": {
+      "atoms": 53130,
+      "genuine_rulers": 14,
+      "mstar_distribution": {
+        "1": 37626,
+        "2": 12592,
+        "3": 2462,
+        "4": 296,
+        "5": 88,
+        "6": 44,
+        "7": 8,
+        "INF": 14
+      },
+      "least_repeat_distribution": {
+        "1": 18246,
+        "10": 86,
+        "11": 64,
+        "12": 24,
+        "13": 32,
+        "2": 12381,
+        "3": 9696,
+        "4": 5623,
+        "5": 3708,
+        "6": 1786,
+        "7": 954,
+        "8": 336,
+        "9": 180,
+        "INF": 14
+      },
+      "differ_count": 30026,
+      "differ_fraction": "15013/26565",
+      "per_atom_stream_sha256": "37235f000cc74bf2c583da344b57df7a5b7646e42eb31e57281ffc71f4c3319d",
+      "stream_format": "lexicographic atom: comma-marks|mstar|least_repeat newline; UNDEFINED for empty ruler set",
+      "multiset_fibers": {
+        "k": 7,
+        "D": 26,
+        "atoms": 53130,
+        "distinct_difference_multisets": 26594,
+        "duplicate_fibers": 26528,
+        "atoms_in_duplicate_fibers": 53064,
+        "largest_fiber": 4,
+        "split_fibers_with_multiple_mstar": 0,
+        "atoms_in_split_fibers": 0,
+        "genuine_atoms_in_duplicate_fibers": 14,
+        "pool_restricted_mstar_factors_through_integer_difference_multiset": true
+      }
+    },
+    "7_24": {
+      "atoms": 33649,
+      "genuine_rulers": 0,
+      "mstar_distribution": {
+        "UNDEFINED": 33649
+      },
+      "least_repeat_distribution": {
+        "1": 13181,
+        "10": 16,
+        "11": 8,
+        "2": 8456,
+        "3": 6111,
+        "4": 3151,
+        "5": 1746,
+        "6": 556,
+        "7": 308,
+        "8": 80,
+        "9": 36
+      },
+      "differ_count": "NOT_APPLICABLE",
+      "differ_fraction": "NOT_APPLICABLE",
+      "per_atom_stream_sha256": "42026660334bb6c71bef29f02e96c2c6451ca5f8c3b5d96549cfc631c5ee1fae",
+      "stream_format": "lexicographic atom: comma-marks|mstar|least_repeat newline; UNDEFINED for empty ruler set"
+    },
+    "8_33": {
+      "atoms": 906192,
+      "genuine_rulers": 0,
+      "mstar_distribution": {
+        "UNDEFINED": 906192
+      },
+      "least_repeat_distribution": {
+        "1": 357182,
+        "10": 424,
+        "11": 206,
+        "12": 62,
+        "13": 24,
+        "14": 8,
+        "15": 2,
+        "16": 2,
+        "2": 226282,
+        "3": 157017,
+        "4": 84113,
+        "5": 48316,
+        "6": 19750,
+        "7": 8682,
+        "8": 2934,
+        "9": 1188
+      },
+      "differ_count": "NOT_APPLICABLE",
+      "differ_fraction": "NOT_APPLICABLE",
+      "per_atom_stream_sha256": "8995b8e1be01a4000728afe8015d9e7837d46120cd1a709247665cfbab0d12ad",
+      "stream_format": "lexicographic atom: comma-marks|mstar|least_repeat newline; UNDEFINED for empty ruler set"
+    }
+  },
+  "counterexample_7_25": {
+    "k": 7,
+    "D": 25,
+    "atoms": 42504,
+    "rulers": 10,
+    "quartet": [
+      {
+        "marks": [
+          0,
+          3,
+          7,
+          10,
+          15,
+          16,
+          25
+        ],
+        "mstar": 2,
+        "least_repeat": 3
+      },
+      {
+        "marks": [
+          0,
+          3,
+          9,
+          10,
+          13,
+          18,
+          25
+        ],
+        "mstar": 1,
+        "least_repeat": 3
+      },
+      {
+        "marks": [
+          0,
+          7,
+          12,
+          15,
+          16,
+          22,
+          25
+        ],
+        "mstar": 1,
+        "least_repeat": 3
+      },
+      {
+        "marks": [
+          0,
+          9,
+          10,
+          15,
+          18,
+          22,
+          25
+        ],
+        "mstar": 2,
+        "least_repeat": 3
+      }
+    ],
+    "common_multiplicity_vector": {
+      "1": 1,
+      "3": 2,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 2,
+      "8": 1,
+      "9": 2,
+      "10": 2,
+      "12": 1,
+      "13": 1,
+      "15": 2,
+      "16": 1,
+      "18": 1,
+      "22": 1,
+      "25": 1
+    }
+  },
+  "n24": {
+    "rulers_at_6_19": 40,
+    "rows": [
+      {
+        "atom": "A_rho_1",
+        "marks": "0,1,4,12,17,19",
+        "N": 24,
+        "k": 6,
+        "D": 19,
+        "genuine_rulers_at_k_D": 40,
+        "mstar_literal": "INF",
+        "mstar_other_ruler_repair": "5",
+        "repair_last_match_level": 4,
+        "repair_last_matching_rulers": "0,1,4,11,17,19",
+        "rho": 1,
+        "rho_deletion_witness": "12",
+        "H_24_edges": "0,12;0,12,17,19;1,4,12,17",
+        "integer_distances": "1,2,3,4,5,7,8,11,12,13,15,16,17,18,19",
+        "modular_difference_vector": "0,1,1,1,1,2,1,2,2,1,0,2,2,2,0,1,2,2,1,2,1,1,1,1"
+      },
+      {
+        "atom": "B_rho_2",
+        "marks": "0,2,3,8,15,19",
+        "N": 24,
+        "k": 6,
+        "D": 19,
+        "genuine_rulers_at_k_D": 40,
+        "mstar_literal": "INF",
+        "mstar_other_ruler_repair": "5",
+        "repair_last_match_level": 4,
+        "repair_last_matching_rulers": "0,2,3,10,15,19",
+        "rho": 2,
+        "rho_deletion_witness": "0,15",
+        "H_24_edges": "0,3,8,19;2,8,15,19;3,15",
+        "integer_distances": "1,2,3,4,5,6,7,8,11,12,13,15,16,17,19",
+        "modular_difference_vector": "0,1,1,1,1,2,1,2,2,1,0,2,2,2,0,1,2,2,1,2,1,1,1,1"
+      }
+    ],
+    "ordinary_integer_multisets_equal": false,
+    "modular_directed_difference_vectors_equal": true
+  },
+  "hypergraph_empty_witnesses": [
+    {
+      "k": 7,
+      "D": 26,
+      "N": 24,
+      "marks": "0,3,6,9,17,20,26",
+      "wrap_pairs": "NONE",
+      "H_N": "EMPTY",
+      "mstar": "1",
+      "least_repeat": "3"
+    },
+    {
+      "k": 7,
+      "D": 26,
+      "N": 24,
+      "marks": "0,1,4,8,11,19,26",
+      "wrap_pairs": "NONE",
+      "H_N": "EMPTY",
+      "mstar": "2",
+      "least_repeat": "3"
+    },
+    {
+      "k": 6,
+      "D": 17,
+      "N": 35,
+      "marks": "0,1,2,3,4,17",
+      "wrap_pairs": "NONE",
+      "H_N": "EMPTY",
+      "mstar": "1",
+      "least_repeat": "1"
+    },
+    {
+      "k": 6,
+      "D": 17,
+      "N": 35,
+      "marks": "0,1,3,5,7,17",
+      "wrap_pairs": "NONE",
+      "H_N": "EMPTY",
+      "mstar": "2",
+      "least_repeat": "2"
+    }
+  ],
+  "certificate_check": {
+    "false_certificate_rejected": true,
+    "actual_mstar": 1,
+    "corrected_control_accepted": true,
+    "log": [
+      "EXPECTED_REJECTION: claimed mstar=2 but direct record computation gives 1",
+      "CORRECTED_CONTROL_ACCEPTED: mstar=1",
+      "LEVEL_CONTROLS_PASS: some ruler matches at level 0; none at level 1"
+    ]
+  }
+}

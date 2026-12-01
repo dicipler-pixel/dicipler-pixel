@@ -1,0 +1,128 @@
+{
+  "deliberately_false_certificate": {
+    "actual_m_star_for_audit_only": 5,
+    "atom": [
+      0,
+      1,
+      4,
+      9,
+      11,
+      17
+    ],
+    "claimed_m_star": 4,
+    "claimed_statement": "no genuine ruler has the same record at claimed_m_star",
+    "warning": "DELIBERATELY FALSE: must be rejected by check_certificates.py"
+  },
+  "exhaustive_theorem_checks": {
+    "atoms_checked": 1820,
+    "finite_genuine_rulers": 0,
+    "infinite_nonrulers": 0,
+    "mstar_greater_than_least_repeated_distance_violations": 0
+  },
+  "finite_equal_example_count_for_witness_search_only": 777,
+  "largest_strict_gap": 7,
+  "least_repeated_distance_relation": {
+    "agreeing_count": 785,
+    "agreeing_fraction": "157/364",
+    "differing_count": 1035,
+    "differing_fraction": "207/364",
+    "finite_equal_count": 777,
+    "infinite_equal_count": 8,
+    "strict_count": 1035
+  },
+  "max_finite_mstar": 5,
+  "pool": {
+    "D": 17,
+    "atom_count": 1820,
+    "k": 6,
+    "ruler_count": 8
+  },
+  "ruler_class_counts_by_level": [
+    1,
+    2,
+    4,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "ruler_universal_resolution_level": 3,
+  "rulers_lexicographic": [
+    [
+      0,
+      1,
+      4,
+      10,
+      12,
+      17
+    ],
+    [
+      0,
+      1,
+      4,
+      10,
+      15,
+      17
+    ],
+    [
+      0,
+      1,
+      8,
+      11,
+      13,
+      17
+    ],
+    [
+      0,
+      1,
+      8,
+      12,
+      14,
+      17
+    ],
+    [
+      0,
+      2,
+      7,
+      13,
+      16,
+      17
+    ],
+    [
+      0,
+      3,
+      5,
+      9,
+      16,
+      17
+    ],
+    [
+      0,
+      4,
+      6,
+      9,
+      16,
+      17
+    ],
+    [
+      0,
+      5,
+      7,
+      13,
+      16,
+      17
+    ]
+  ],
+  "strict_example_count_for_witness_search_only": 1035
+}

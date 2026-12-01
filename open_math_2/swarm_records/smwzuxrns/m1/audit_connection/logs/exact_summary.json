@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "arithmetic": "Fraction and exact a+b*sqrt(5) only; no floating-point certificates",
+  "table_rows": 197,
+  "target_A_paper_moments_D1": [
+    1,
+    1,
+    2,
+    4,
+    8
+  ],
+  "target_A_paper_moments_D2": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "target_A_endpoint_moments_channel1": [
+    "2",
+    "0",
+    "98",
+    "0",
+    "4802"
+  ],
+  "target_A_endpoint_moments_channel2": [
+    "2",
+    "0",
+    "98",
+    "-4704",
+    "230594"
+  ],
+  "target_A_endpoint_kernel_real_imag": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-48/25"
+    ]
+  ],
+  "target_B_c3_n_checked": 12,
+  "target_B_boundary_n_checked": "1..12 at each c=\u00b12",
+  "target_B_zero_positive_indices_checked": "1..12, all totalized convergents zero",
+  "target_B_c1_denominator_nonzero_for_all_n": false,
+  "pdf": {
+    "bytes": 3830208,
+    "md5": "50727776f82817bc5e49baf5415eb222",
+    "sha256": "ef551a910ec431359f918cd5f8c6ad3c0252694e482294a34606e442add32436"
+  }
+}

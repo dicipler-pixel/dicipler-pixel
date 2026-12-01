@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "clean_olean_rebuild": true,
+  "target_A_modules_built": [
+    "TargetACore",
+    "TargetAAnalytic",
+    "TargetABlock",
+    "TargetACriticFinCorollary",
+    "TargetACriticEndpoint",
+    "TargetACriticPaperExample",
+    "TargetA",
+    "AuditAllA"
+  ],
+  "target_B_modules_built": [
+    "TargetB",
+    "TargetBZero",
+    "ChebyshevCritic"
+  ],
+  "axiom_policy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_report_counts": {
+    "TargetACriticFinCorollary_build.log": 1,
+    "TargetACriticEndpoint_build.log": 9,
+    "TargetACriticPaperExample_build.log": 12,
+    "TargetA_build.log": 20,
+    "AuditAllA_build.log": 52,
+    "TargetB_build.log": 61,
+    "TargetBZero_build.log": 4
+  },
+  "target_A_expected_failures": [
+    "TargetAControlQ1",
+    "TargetAControlQMinus1",
+    "TargetAControlWrongDirection"
+  ],
+  "target_B_expected_failures": [
+    "WrongBoundaryError",
+    "WrongChebyshevFactor",
+    "WrongInsideDirection",
+    "WrongOutsideDirection",
+    "critical_error_off_by_one",
+    "nonvanishing_inside_denominator",
+    "wrong_inside_direction",
+    "wrong_outside_direction"
+  ],
+  "lint_warnings_not_proof_errors": 34,
+  "source_sha256": {
+    "targetA/TargetACore.lean": "107501466091558a4a94459a094d75f922bfaca89534e69718f7c63422f0e162",
+    "targetA/TargetAAnalytic.lean": "a1e1d5eb427960bfe9f080e27f54015df69923f530dd8c2df5e7af85f1770114",
+    "targetA/TargetABlock.lean": "45c0f3fceb4b9a4fed30bff25a40665e0594c71db3b9572bc59a30c3f2d9da84",
+    "targetA/TargetACriticFinCorollary.lean": "71447b61512dd30cfdcf13ef48ca31edcea86e5986d4616a46012f8e18f65b11",
+    "targetA/TargetACriticEndpoint.lean": "cadda5edea55284cd057b046b4af44c292149b038d6c31a612ec9d2f6437fa35",
+    "targetA/TargetACriticPaperExample.lean": "e23083a2b2c3053403ada64985985693a331668639ee931e5957904296ec6dc8",
+    "targetA/TargetA.lean": "852586069c2fce122cab21da74b78f551ce0c671298db3e2e533bf3802a9395c",
+    "targetA/AuditAllA.lean": "fedd9cee3ee40a918cdc2a28507d41887291e106b450595cb0b395a9d7827deb",
+    "targetB/TargetB.lean": "9ab999371adde4e0aac10333f396ead01810232e7589a0e89de478d3aae4c38b",
+    "targetB/TargetBZero.lean": "b6e9cd5bbd325984a8df74851443c77d6715570ea5a331cea88a14331e48de86",
+    "targetB/ChebyshevCritic.lean": "3db1675fed755ce36c07eb61e269d876673999bd3992d8fdd64bc6d7ea1c3513"
+  },
+  "exact_arithmetic": {
+    "status": "PASS",
+    "arithmetic": "Fraction and exact a+b*sqrt(5) only; no floating-point certificates",
+    "table_rows": 197,
+    "target_A_paper_moments_D1": [
+      1,
+      1,
+      2,
+      4,
+      8
+    ],
+    "target_A_paper_moments_D2": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "target_A_endpoint_moments_channel1": [
+      "2",
+      "0",
+      "98",
+      "0",
+      "4802"
+    ],
+    "target_A_endpoint_moments_channel2": [
+      "2",
+      "0",
+      "98",
+      "-4704",
+      "230594"
+    ],
+    "target_A_endpoint_kernel_real_imag": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-48/25"
+      ]
+    ],
+    "target_B_c3_n_checked": 12,
+    "target_B_boundary_n_checked": "1..12 at each c=±2",
+    "target_B_zero_positive_indices_checked": "1..12, all totalized convergents zero",
+    "target_B_c1_denominator_nonzero_for_all_n": false,
+    "pdf": {
+      "bytes": 3830208,
+      "md5": "50727776f82817bc5e49baf5415eb222",
+      "sha256": "ef551a910ec431359f918cd5f8c6ad3c0252694e482294a34606e442add32436"
+    }
+  }
+}

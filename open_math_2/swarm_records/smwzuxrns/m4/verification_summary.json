@@ -1,0 +1,126 @@
+{
+  "thresholds": {
+    "5": 11,
+    "6": 17,
+    "7": 25,
+    "8": 34,
+    "9": 44
+  },
+  "certificates": [
+    {
+      "k": 5,
+      "D": 9,
+      "model": "ordinary",
+      "configurations": 56,
+      "minimum": 2142,
+      "total_price": 10000,
+      "argmin": "0 1 3 8 9",
+      "certificate": "ordinary_cert_5_9_q10000.txt",
+      "iterative_verifier": "PASS"
+    },
+    {
+      "k": 5,
+      "D": 10,
+      "model": "pair-slot",
+      "configurations": 84,
+      "minimum": 978,
+      "total_price": 9998,
+      "argmin": "0 1 2 7 10",
+      "certificate": "quadratic_cert_5_10_q10000.txt",
+      "iterative_verifier": "PASS"
+    },
+    {
+      "k": 6,
+      "D": 15,
+      "model": "ordinary",
+      "configurations": 1001,
+      "minimum": 960,
+      "total_price": 9999,
+      "argmin": "0 1 3 9 12 15",
+      "certificate": "ordinary_cert_6_15_q10000.txt",
+      "iterative_verifier": "PASS"
+    },
+    {
+      "k": 6,
+      "D": 16,
+      "model": "pair-slot",
+      "configurations": 1365,
+      "minimum": 531,
+      "total_price": 9998,
+      "argmin": "0 1 5 10 14 16",
+      "certificate": "quadratic_cert_6_16_q10000.txt",
+      "iterative_verifier": "PASS"
+    },
+    {
+      "k": 7,
+      "D": 23,
+      "model": "ordinary",
+      "configurations": 26334,
+      "minimum": 251,
+      "total_price": 10000,
+      "argmin": "0 1 3 10 14 21 23",
+      "certificate": "ordinary_cert_7_23_q10000.txt",
+      "iterative_verifier": "PASS"
+    },
+    {
+      "k": 7,
+      "D": 24,
+      "model": "pair-slot",
+      "configurations": 33649,
+      "minimum": 195,
+      "total_price": 10007,
+      "argmin": "0 1 2 4 6 7 24",
+      "certificate": "quadratic_cert_7_24_q10000.txt",
+      "iterative_verifier": "PASS"
+    },
+    {
+      "k": 8,
+      "D": 32,
+      "model": "ordinary",
+      "configurations": 736281,
+      "minimum": 29,
+      "total_price": 94579,
+      "argmin": "0 1 4 12 18 23 29 32",
+      "certificate": "ordinary_cert_8_32_replay.txt",
+      "iterative_verifier": "PASS"
+    },
+    {
+      "k": 8,
+      "D": 33,
+      "model": "pair-slot",
+      "configurations": 906192,
+      "minimum": 94,
+      "total_price": 10002,
+      "argmin": "0 1 3 15 21 26 29 33",
+      "certificate": "quadratic_cert_8_33_q10000.txt",
+      "iterative_verifier": "PASS",
+      "dfs_verifier": "PASS"
+    },
+    {
+      "k": 9,
+      "D": 42,
+      "model": "ordinary",
+      "configurations": 22481940,
+      "minimum": 30,
+      "total_price": 10000,
+      "argmin": "0 1 4 11 20 24 33 40 42",
+      "certificate": "ordinary_cert_9_42_q10000.txt",
+      "iterative_verifier": "PASS",
+      "dfs_verifier": "PASS"
+    },
+    {
+      "k": 9,
+      "D": 43,
+      "model": "pair-slot",
+      "configurations": 26978328,
+      "minimum": 803,
+      "total_price": 100006,
+      "argmin": "0 1 4 9 31 34 36 42 43",
+      "certificate": "quadratic_cert_9_43_q100000.txt",
+      "iterative_verifier": "PASS",
+      "dfs_verifier": "PASS"
+    }
+  ],
+  "upper_rulers": "PASS",
+  "untested_pair_slot_cells": "all k>=10 and all endpoints/objectives other than minimum D"
+}

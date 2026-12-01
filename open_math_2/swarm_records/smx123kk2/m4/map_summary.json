@@ -1,0 +1,74 @@
+{
+  "source": "OEIS A260999 b-file and witness file; values above 100 are external unless in exact table",
+  "published_witnesses_checked": 294,
+  "directed_difference_valid": 294,
+  "all_295_source_rows_sums_including_doubles_valid": 295,
+  "maximum_source_deficit": 2,
+  "exact_computation_range": "101..156",
+  "exact_moduli": 56,
+  "complete_DFS_exclusions": 49,
+  "witness_only_ceiling_cases": 7,
+  "total_DFS_nodes": 343594675657,
+  "deficit_runs": 25,
+  "parity_exclusions_in_source": 14,
+  "ranges": {
+    "1..100": {
+      "moduli": 100,
+      "deficit_positive": 33,
+      "fraction": "33/100",
+      "deficit_histogram": {
+        "0": 67,
+        "1": 33
+      }
+    },
+    "101..156": {
+      "moduli": 56,
+      "deficit_positive": 49,
+      "fraction": "7/8",
+      "deficit_histogram": {
+        "0": 7,
+        "1": 48,
+        "2": 1
+      }
+    },
+    "101..200": {
+      "moduli": 100,
+      "deficit_positive": 91,
+      "fraction": "91/100",
+      "deficit_histogram": {
+        "0": 9,
+        "1": 79,
+        "2": 12
+      }
+    },
+    "201..295": {
+      "moduli": 95,
+      "deficit_positive": 91,
+      "fraction": "91/95",
+      "deficit_histogram": {
+        "0": 4,
+        "1": 31,
+        "2": 60
+      }
+    },
+    "7..100": {
+      "moduli": 94,
+      "deficit_positive": 33,
+      "fraction": "33/94",
+      "deficit_histogram": {
+        "0": 61,
+        "1": 33
+      }
+    },
+    "1..295": {
+      "moduli": 295,
+      "deficit_positive": 215,
+      "fraction": "43/59",
+      "deficit_histogram": {
+        "0": 80,
+        "1": 143,
+        "2": 72
+      }
+    }
+  }
+}

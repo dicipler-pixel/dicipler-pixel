@@ -1,0 +1,3291 @@
+{
+  "marks": [
+    0,
+    14,
+    54,
+    96,
+    118,
+    149,
+    193,
+    227,
+    230,
+    240,
+    248,
+    259,
+    260,
+    265,
+    310,
+    317
+  ],
+  "modulus": 319,
+  "status": "COMPUTATION: exact integer/rational enumeration; decimals are display only",
+  "directed_difference_count": 238,
+  "directed_difference_total": 240,
+  "directed_repetitions": {
+    "54": [
+      [
+        0,
+        54
+      ],
+      [
+        265,
+        0
+      ]
+    ],
+    "265": [
+      [
+        0,
+        265
+      ],
+      [
+        54,
+        0
+      ]
+    ]
+  },
+  "interval_positive_difference_count": 120,
+  "interval_positive_difference_total": 120,
+  "metric_convention": {
+    "reciprocal_map": "R(g)_i=N/(g_i*sum_j(1/g_j)) on sum(g)=N",
+    "walls": "w.g=0 <-> H_w(R(g))=sum_i(w_i/R(g)_i)=0",
+    "original_distance": "|w.g|/||P_1perp w||",
+    "reciprocal_distance": "|H_w(p)|/||P_1perp grad H_w(p)|| (local tangent only)",
+    "warning": "Raw C/g is not fixed-sum; its Euclidean clearance scales with C. Normalise before comparing. Curved-wall tangent clearance is not a global nonlinear distance."
+  },
+  "hilbert_isometry_exact_probe_pairs": 64,
+  "circular": {
+    "chart": "circular",
+    "gap_count": 16,
+    "tangent_dimension": 15,
+    "fixed_sum": 319,
+    "gaps": [
+      14,
+      40,
+      42,
+      22,
+      31,
+      44,
+      34,
+      3,
+      10,
+      8,
+      11,
+      1,
+      5,
+      45,
+      7,
+      2
+    ],
+    "reciprocal_gaps": [
+      "16643187/2019187",
+      "116502309/40383740",
+      "5547729/2019187",
+      "10591119/2019187",
+      "7516278/2019187",
+      "10591119/4038374",
+      "6853077/2019187",
+      "77668206/2019187",
+      "116502309/10095935",
+      "116502309/8076748",
+      "21182238/2019187",
+      "233004618/2019187",
+      "233004618/10095935",
+      "25889402/10095935",
+      "33286374/2019187",
+      "116502309/2019187"
+    ],
+    "reciprocal_gaps_decimal": [
+      8.242518894981,
+      2.88488161324335,
+      2.747506298327,
+      5.245239296806091,
+      3.722427888055935,
+      2.6226196484030453,
+      3.393978368521588,
+      38.465088176578,
+      11.5395264529734,
+      14.424408066216749,
+      10.490478593612181,
+      115.39526452973399,
+      23.0790529059468,
+      2.5643392117718666,
+      16.485037789962,
+      57.697632264866996
+    ],
+    "arc_count": 240,
+    "oriented_arc_pair_comparisons": 28680,
+    "distinct_collision_walls_up_to_sign": 9304,
+    "active_collision_walls": 1,
+    "active_walls": [
+      {
+        "w": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        "dot_g": 0,
+        "active": true,
+        "original_tangent_distance_squared": "0",
+        "original_tangent_distance": 0.0,
+        "reciprocal_wall_value": "0",
+        "reciprocal_tangent_distance_squared": "0",
+        "reciprocal_tangent_distance": 0.0,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              2
+            ],
+            "b": [
+              13,
+              3
+            ],
+            "a_label": "g[0:2] (0 -> 54, oriented distance 54)",
+            "b_label": "g[13:16] (265 -> 0, oriented distance 54)"
+          },
+          {
+            "a": [
+              0,
+              13
+            ],
+            "b": [
+              2,
+              14
+            ],
+            "a_label": "g[0:13] (0 -> 265, oriented distance 265)",
+            "b_label": "g[2:16] (54 -> 0, oriented distance 265)"
+          }
+        ],
+        "original_unit_tangent_normal": [
+          0.47816235789356015,
+          0.47816235789356015,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          0.0281271975231506,
+          -0.42190796284725895,
+          -0.42190796284725895,
+          -0.42190796284725895
+        ],
+        "reciprocal_unit_tangent_normal_grad_H": [
+          -0.08255217809437411,
+          -0.6251069261084233,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          -0.0068109169756037195,
+          0.7757199695831212,
+          0.01212439830408888,
+          -0.005265176952771671
+        ],
+        "reciprocal_minus_gradient_projected_norm_squared": "445259542736956058373833196656911/11790116745998937259743475433815104"
+      }
+    ],
+    "original_nearest_nonactive": [
+      {
+        "w": [
+          1,
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "1/13",
+        "original_tangent_distance": 0.2773500981126146,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "868658432149214784/844767272724969840095",
+        "reciprocal_tangent_distance": 0.03206682632582371,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              2,
+              6
+            ],
+            "b": [
+              9,
+              10
+            ],
+            "a_label": "g[2:8] (54 -> 230, oriented distance 176)",
+            "b_label": "g[9:19] (240 -> 96, oriented distance 175)"
+          },
+          {
+            "a": [
+              2,
+              7
+            ],
+            "b": [
+              8,
+              11
+            ],
+            "a_label": "g[2:9] (54 -> 240, oriented distance 186)",
+            "b_label": "g[8:19] (230 -> 96, oriented distance 185)"
+          },
+          {
+            "a": [
+              3,
+              5
+            ],
+            "b": [
+              9,
+              9
+            ],
+            "a_label": "g[3:8] (96 -> 230, oriented distance 134)",
+            "b_label": "g[9:18] (240 -> 54, oriented distance 133)"
+          },
+          {
+            "a": [
+              3,
+              6
+            ],
+            "b": [
+              8,
+              10
+            ],
+            "a_label": "g[3:9] (96 -> 240, oriented distance 144)",
+            "b_label": "g[8:18] (230 -> 54, oriented distance 143)"
+          }
+        ],
+        "original_unit_tangent_normal": [
+          0.20801257358446093,
+          0.20801257358446093,
+          -0.06933752452815364,
+          -0.34668762264076824,
+          -0.34668762264076824,
+          -0.34668762264076824,
+          -0.34668762264076824,
+          -0.34668762264076824,
+          -0.06933752452815364,
+          0.20801257358446093,
+          0.20801257358446093,
+          0.20801257358446093,
+          0.20801257358446093,
+          0.20801257358446093,
+          0.20801257358446093,
+          0.20801257358446093
+        ],
+        "reciprocal_unit_tangent_normal_grad_H": [
+          -0.06247243699949825,
+          -0.45262557148844146,
+          -0.008006614805885095,
+          0.12649061959058822,
+          0.2590426460515753,
+          0.5299823227800082,
+          0.31323058139726184,
+          -0.005505633174545715,
+          -0.008006614805885095,
+          -0.025791373073187348,
+          -0.04163092340500343,
+          -0.008284501653811692,
+          -0.014953786004050038,
+          -0.5707274818572455,
+          -0.02162307035428838,
+          -0.009118162197591486
+        ],
+        "reciprocal_minus_gradient_projected_norm_squared": "3444214282989335803335039408352055/47160466983995749038973901735260416"
+      },
+      {
+        "w": [
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "16/191",
+        "original_tangent_distance": 0.28942984211696865,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "41364687245200704/41635293944419956643",
+        "reciprocal_tangent_distance": 0.031519843677987804,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              5
+            ],
+            "b": [
+              6,
+              12
+            ],
+            "a_label": "g[1:6] (14 -> 193, oriented distance 179)",
+            "b_label": "g[6:18] (193 -> 54, oriented distance 180)"
+          },
+          {
+            "a": [
+              2,
+              4
+            ],
+            "b": [
+              6,
+              11
+            ],
+            "a_label": "g[2:6] (54 -> 193, oriented distance 139)",
+            "b_label": "g[6:17] (193 -> 14, oriented distance 140)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "1/11",
+        "original_tangent_distance": 0.30151134457776363,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "17032518277435584/14571894408836932861",
+        "reciprocal_tangent_distance": 0.03418860841813206,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              4
+            ],
+            "b": [
+              6,
+              8
+            ],
+            "a_label": "g[0:4] (0 -> 118, oriented distance 118)",
+            "b_label": "g[6:14] (193 -> 310, oriented distance 117)"
+          },
+          {
+            "a": [
+              0,
+              6
+            ],
+            "b": [
+              4,
+              10
+            ],
+            "a_label": "g[0:6] (0 -> 193, oriented distance 193)",
+            "b_label": "g[4:14] (118 -> 310, oriented distance 192)"
+          },
+          {
+            "a": [
+              4,
+              12
+            ],
+            "b": [
+              14,
+              8
+            ],
+            "a_label": "g[4:16] (118 -> 0, oriented distance 201)",
+            "b_label": "g[14:22] (310 -> 193, oriented distance 202)"
+          },
+          {
+            "a": [
+              6,
+              10
+            ],
+            "b": [
+              14,
+              6
+            ],
+            "a_label": "g[6:16] (193 -> 0, oriented distance 126)",
+            "b_label": "g[14:20] (310 -> 118, oriented distance 127)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "4/39",
+        "original_tangent_distance": 0.32025630761017426,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "78968948377201344/59167553843401493621",
+        "reciprocal_tangent_distance": 0.036533086904082,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              3
+            ],
+            "b": [
+              8,
+              9
+            ],
+            "a_label": "g[1:4] (14 -> 118, oriented distance 104)",
+            "b_label": "g[8:17] (230 -> 14, oriented distance 103)"
+          },
+          {
+            "a": [
+              1,
+              7
+            ],
+            "b": [
+              4,
+              13
+            ],
+            "a_label": "g[1:8] (14 -> 230, oriented distance 216)",
+            "b_label": "g[4:17] (118 -> 14, oriented distance 215)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "4/39",
+        "original_tangent_distance": 0.32025630761017426,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "868658432149214784/356456062911269256151",
+        "reciprocal_tangent_distance": 0.049365270021567854,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              11
+            ],
+            "b": [
+              13,
+              9
+            ],
+            "a_label": "g[1:12] (14 -> 260, oriented distance 246)",
+            "b_label": "g[13:22] (265 -> 193, oriented distance 247)"
+          },
+          {
+            "a": [
+              1,
+              12
+            ],
+            "b": [
+              12,
+              10
+            ],
+            "a_label": "g[1:13] (14 -> 265, oriented distance 251)",
+            "b_label": "g[12:22] (260 -> 193, oriented distance 252)"
+          },
+          {
+            "a": [
+              6,
+              6
+            ],
+            "b": [
+              13,
+              4
+            ],
+            "a_label": "g[6:12] (193 -> 260, oriented distance 67)",
+            "b_label": "g[13:17] (265 -> 14, oriented distance 68)"
+          },
+          {
+            "a": [
+              6,
+              7
+            ],
+            "b": [
+              12,
+              5
+            ],
+            "a_label": "g[6:13] (193 -> 265, oriented distance 72)",
+            "b_label": "g[12:17] (260 -> 14, oriented distance 73)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "4/39",
+        "original_tangent_distance": 0.32025630761017426,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "868658432149214784/829021645890122328607",
+        "reciprocal_tangent_distance": 0.03236991692166139,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              2,
+              6
+            ],
+            "b": [
+              12,
+              8
+            ],
+            "a_label": "g[2:8] (54 -> 230, oriented distance 176)",
+            "b_label": "g[12:20] (260 -> 118, oriented distance 177)"
+          },
+          {
+            "a": [
+              2,
+              10
+            ],
+            "b": [
+              8,
+              12
+            ],
+            "a_label": "g[2:12] (54 -> 260, oriented distance 206)",
+            "b_label": "g[8:20] (230 -> 118, oriented distance 207)"
+          },
+          {
+            "a": [
+              4,
+              4
+            ],
+            "b": [
+              12,
+              6
+            ],
+            "a_label": "g[4:8] (118 -> 230, oriented distance 112)",
+            "b_label": "g[12:18] (260 -> 54, oriented distance 113)"
+          },
+          {
+            "a": [
+              4,
+              8
+            ],
+            "b": [
+              8,
+              10
+            ],
+            "a_label": "g[4:12] (118 -> 260, oriented distance 142)",
+            "b_label": "g[8:18] (230 -> 54, oriented distance 143)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "16/143",
+        "original_tangent_distance": 0.3344968040028363,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "1969747011676224/1598029748568940519",
+        "reciprocal_tangent_distance": 0.0351085420762725,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              3,
+              7
+            ],
+            "b": [
+              15,
+              6
+            ],
+            "a_label": "g[3:10] (96 -> 248, oriented distance 152)",
+            "b_label": "g[15:21] (317 -> 149, oriented distance 151)"
+          },
+          {
+            "a": [
+              3,
+              12
+            ],
+            "b": [
+              10,
+              11
+            ],
+            "a_label": "g[3:15] (96 -> 317, oriented distance 221)",
+            "b_label": "g[10:21] (248 -> 149, oriented distance 220)"
+          },
+          {
+            "a": [
+              5,
+              5
+            ],
+            "b": [
+              15,
+              4
+            ],
+            "a_label": "g[5:10] (149 -> 248, oriented distance 99)",
+            "b_label": "g[15:19] (317 -> 96, oriented distance 98)"
+          },
+          {
+            "a": [
+              5,
+              10
+            ],
+            "b": [
+              10,
+              9
+            ],
+            "a_label": "g[5:15] (149 -> 317, oriented distance 168)",
+            "b_label": "g[10:19] (248 -> 96, oriented distance 167)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "16/135",
+        "original_tangent_distance": 0.34426518632954817,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "124094061735602112/85530203119371611497",
+        "reciprocal_tangent_distance": 0.038090418840042654,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              5,
+              3
+            ],
+            "b": [
+              8,
+              6
+            ],
+            "a_label": "g[5:8] (149 -> 230, oriented distance 81)",
+            "b_label": "g[8:14] (230 -> 310, oriented distance 80)"
+          },
+          {
+            "a": [
+              8,
+              13
+            ],
+            "b": [
+              14,
+              10
+            ],
+            "a_label": "g[8:21] (230 -> 149, oriented distance 238)",
+            "b_label": "g[14:24] (310 -> 230, oriented distance 239)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "1/8",
+        "original_tangent_distance": 0.3535533905932738,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "289552810716404928/145910841713776316533",
+        "reciprocal_tangent_distance": 0.04454716915982394,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              2,
+              12
+            ],
+            "b": [
+              14,
+              12
+            ],
+            "a_label": "g[2:14] (54 -> 310, oriented distance 256)",
+            "b_label": "g[14:26] (310 -> 248, oriented distance 257)"
+          },
+          {
+            "a": [
+              10,
+              4
+            ],
+            "b": [
+              14,
+              4
+            ],
+            "a_label": "g[10:14] (248 -> 310, oriented distance 62)",
+            "b_label": "g[14:18] (310 -> 54, oriented distance 63)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "4/31",
+        "original_tangent_distance": 0.3592106040535498,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "41364687245200704/39473965752698598115",
+        "reciprocal_tangent_distance": 0.032371251693172634,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              2,
+              5
+            ],
+            "b": [
+              13,
+              7
+            ],
+            "a_label": "g[2:7] (54 -> 227, oriented distance 173)",
+            "b_label": "g[13:20] (265 -> 118, oriented distance 172)"
+          },
+          {
+            "a": [
+              2,
+              11
+            ],
+            "b": [
+              7,
+              13
+            ],
+            "a_label": "g[2:13] (54 -> 265, oriented distance 211)",
+            "b_label": "g[7:20] (227 -> 118, oriented distance 210)"
+          },
+          {
+            "a": [
+              4,
+              3
+            ],
+            "b": [
+              13,
+              5
+            ],
+            "a_label": "g[4:7] (118 -> 227, oriented distance 109)",
+            "b_label": "g[13:18] (265 -> 54, oriented distance 108)"
+          },
+          {
+            "a": [
+              4,
+              9
+            ],
+            "b": [
+              7,
+              11
+            ],
+            "a_label": "g[4:13] (118 -> 265, oriented distance 147)",
+            "b_label": "g[7:18] (227 -> 54, oriented distance 146)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "16/119",
+        "original_tangent_distance": 0.36667939881128453,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "868658432149214784/597968538657787600927",
+        "reciprocal_tangent_distance": 0.038114072215131155,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              7
+            ],
+            "b": [
+              9,
+              12
+            ],
+            "a_label": "g[0:7] (0 -> 227, oriented distance 227)",
+            "b_label": "g[9:21] (240 -> 149, oriented distance 228)"
+          },
+          {
+            "a": [
+              0,
+              9
+            ],
+            "b": [
+              7,
+              14
+            ],
+            "a_label": "g[0:9] (0 -> 240, oriented distance 240)",
+            "b_label": "g[7:21] (227 -> 149, oriented distance 241)"
+          },
+          {
+            "a": [
+              5,
+              2
+            ],
+            "b": [
+              9,
+              7
+            ],
+            "a_label": "g[5:7] (149 -> 227, oriented distance 78)",
+            "b_label": "g[9:16] (240 -> 0, oriented distance 79)"
+          },
+          {
+            "a": [
+              5,
+              4
+            ],
+            "b": [
+              7,
+              9
+            ],
+            "a_label": "g[5:9] (149 -> 240, oriented distance 91)",
+            "b_label": "g[7:16] (227 -> 0, oriented distance 92)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "16/119",
+        "original_tangent_distance": 0.36667939881128453,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "124094061735602112/90739061467215350393",
+        "reciprocal_tangent_distance": 0.03698097510901281,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              7,
+              7
+            ],
+            "a_label": "g[1:3] (14 -> 96, oriented distance 82)",
+            "b_label": "g[7:14] (227 -> 310, oriented distance 83)"
+          },
+          {
+            "a": [
+              1,
+              6
+            ],
+            "b": [
+              3,
+              11
+            ],
+            "a_label": "g[1:7] (14 -> 227, oriented distance 213)",
+            "b_label": "g[3:14] (96 -> 310, oriented distance 214)"
+          },
+          {
+            "a": [
+              3,
+              14
+            ],
+            "b": [
+              14,
+              9
+            ],
+            "a_label": "g[3:17] (96 -> 14, oriented distance 237)",
+            "b_label": "g[14:23] (310 -> 227, oriented distance 236)"
+          },
+          {
+            "a": [
+              7,
+              10
+            ],
+            "b": [
+              14,
+              5
+            ],
+            "a_label": "g[7:17] (227 -> 14, oriented distance 106)",
+            "b_label": "g[14:19] (310 -> 96, oriented distance 105)"
+          }
+        ]
+      }
+    ],
+    "reciprocal_nearest_nonactive": [
+      {
+        "w": [
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "16/191",
+        "original_tangent_distance": 0.28942984211696865,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "41364687245200704/41635293944419956643",
+        "reciprocal_tangent_distance": 0.031519843677987804,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              5
+            ],
+            "b": [
+              6,
+              12
+            ],
+            "a_label": "g[1:6] (14 -> 193, oriented distance 179)",
+            "b_label": "g[6:18] (193 -> 54, oriented distance 180)"
+          },
+          {
+            "a": [
+              2,
+              4
+            ],
+            "b": [
+              6,
+              11
+            ],
+            "a_label": "g[2:6] (54 -> 193, oriented distance 139)",
+            "b_label": "g[6:17] (193 -> 14, oriented distance 140)"
+          }
+        ],
+        "original_unit_tangent_normal": [
+          0.16280428619079487,
+          -0.12662555592617378,
+          -0.41605539804314245,
+          -0.41605539804314245,
+          -0.41605539804314245,
+          -0.41605539804314245,
+          0.16280428619079487,
+          0.16280428619079487,
+          0.16280428619079487,
+          0.16280428619079487,
+          0.16280428619079487,
+          0.16280428619079487,
+          0.16280428619079487,
+          0.16280428619079487,
+          0.16280428619079487,
+          0.16280428619079487
+        ],
+        "reciprocal_unit_tangent_normal_grad_H": [
+          -0.07735175068003067,
+          -0.023814983932607104,
+          0.45801591679420495,
+          0.10838805232123477,
+          0.23867906119124008,
+          0.5049971610827604,
+          -0.3395726490347583,
+          -0.026273304854682676,
+          -0.051129660844557896,
+          -0.041296377156255615,
+          -0.056865742996067566,
+          -0.02408813070172661,
+          -0.0306436531605948,
+          -0.5769371913996109,
+          -0.037199175619462996,
+          -0.024907571009085135
+        ],
+        "reciprocal_minus_gradient_projected_norm_squared": "169751928974783467999418456007067/2245736523047416620903519130250496"
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "1/13",
+        "original_tangent_distance": 0.2773500981126146,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "868658432149214784/844767272724969840095",
+        "reciprocal_tangent_distance": 0.03206682632582371,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              2,
+              6
+            ],
+            "b": [
+              9,
+              10
+            ],
+            "a_label": "g[2:8] (54 -> 230, oriented distance 176)",
+            "b_label": "g[9:19] (240 -> 96, oriented distance 175)"
+          },
+          {
+            "a": [
+              2,
+              7
+            ],
+            "b": [
+              8,
+              11
+            ],
+            "a_label": "g[2:9] (54 -> 240, oriented distance 186)",
+            "b_label": "g[8:19] (230 -> 96, oriented distance 185)"
+          },
+          {
+            "a": [
+              3,
+              5
+            ],
+            "b": [
+              9,
+              9
+            ],
+            "a_label": "g[3:8] (96 -> 230, oriented distance 134)",
+            "b_label": "g[9:18] (240 -> 54, oriented distance 133)"
+          },
+          {
+            "a": [
+              3,
+              6
+            ],
+            "b": [
+              8,
+              10
+            ],
+            "a_label": "g[3:9] (96 -> 240, oriented distance 144)",
+            "b_label": "g[8:18] (230 -> 54, oriented distance 143)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "4/39",
+        "original_tangent_distance": 0.32025630761017426,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "868658432149214784/829021645890122328607",
+        "reciprocal_tangent_distance": 0.03236991692166139,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              2,
+              6
+            ],
+            "b": [
+              12,
+              8
+            ],
+            "a_label": "g[2:8] (54 -> 230, oriented distance 176)",
+            "b_label": "g[12:20] (260 -> 118, oriented distance 177)"
+          },
+          {
+            "a": [
+              2,
+              10
+            ],
+            "b": [
+              8,
+              12
+            ],
+            "a_label": "g[2:12] (54 -> 260, oriented distance 206)",
+            "b_label": "g[8:20] (230 -> 118, oriented distance 207)"
+          },
+          {
+            "a": [
+              4,
+              4
+            ],
+            "b": [
+              12,
+              6
+            ],
+            "a_label": "g[4:8] (118 -> 230, oriented distance 112)",
+            "b_label": "g[12:18] (260 -> 54, oriented distance 113)"
+          },
+          {
+            "a": [
+              4,
+              8
+            ],
+            "b": [
+              8,
+              10
+            ],
+            "a_label": "g[4:12] (118 -> 260, oriented distance 142)",
+            "b_label": "g[8:18] (230 -> 54, oriented distance 143)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "4/31",
+        "original_tangent_distance": 0.3592106040535498,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "41364687245200704/39473965752698598115",
+        "reciprocal_tangent_distance": 0.032371251693172634,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              2,
+              5
+            ],
+            "b": [
+              13,
+              7
+            ],
+            "a_label": "g[2:7] (54 -> 227, oriented distance 173)",
+            "b_label": "g[13:20] (265 -> 118, oriented distance 172)"
+          },
+          {
+            "a": [
+              2,
+              11
+            ],
+            "b": [
+              7,
+              13
+            ],
+            "a_label": "g[2:13] (54 -> 265, oriented distance 211)",
+            "b_label": "g[7:20] (227 -> 118, oriented distance 210)"
+          },
+          {
+            "a": [
+              4,
+              3
+            ],
+            "b": [
+              13,
+              5
+            ],
+            "a_label": "g[4:7] (118 -> 227, oriented distance 109)",
+            "b_label": "g[13:18] (265 -> 54, oriented distance 108)"
+          },
+          {
+            "a": [
+              4,
+              9
+            ],
+            "b": [
+              7,
+              11
+            ],
+            "a_label": "g[4:13] (118 -> 265, oriented distance 147)",
+            "b_label": "g[7:18] (227 -> 54, oriented distance 146)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "1/11",
+        "original_tangent_distance": 0.30151134457776363,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "17032518277435584/14571894408836932861",
+        "reciprocal_tangent_distance": 0.03418860841813206,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              4
+            ],
+            "b": [
+              6,
+              8
+            ],
+            "a_label": "g[0:4] (0 -> 118, oriented distance 118)",
+            "b_label": "g[6:14] (193 -> 310, oriented distance 117)"
+          },
+          {
+            "a": [
+              0,
+              6
+            ],
+            "b": [
+              4,
+              10
+            ],
+            "a_label": "g[0:6] (0 -> 193, oriented distance 193)",
+            "b_label": "g[4:14] (118 -> 310, oriented distance 192)"
+          },
+          {
+            "a": [
+              4,
+              12
+            ],
+            "b": [
+              14,
+              8
+            ],
+            "a_label": "g[4:16] (118 -> 0, oriented distance 201)",
+            "b_label": "g[14:22] (310 -> 193, oriented distance 202)"
+          },
+          {
+            "a": [
+              6,
+              10
+            ],
+            "b": [
+              14,
+              6
+            ],
+            "a_label": "g[6:16] (193 -> 0, oriented distance 126)",
+            "b_label": "g[14:20] (310 -> 118, oriented distance 127)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "16/143",
+        "original_tangent_distance": 0.3344968040028363,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "1969747011676224/1598029748568940519",
+        "reciprocal_tangent_distance": 0.0351085420762725,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              3,
+              7
+            ],
+            "b": [
+              15,
+              6
+            ],
+            "a_label": "g[3:10] (96 -> 248, oriented distance 152)",
+            "b_label": "g[15:21] (317 -> 149, oriented distance 151)"
+          },
+          {
+            "a": [
+              3,
+              12
+            ],
+            "b": [
+              10,
+              11
+            ],
+            "a_label": "g[3:15] (96 -> 317, oriented distance 221)",
+            "b_label": "g[10:21] (248 -> 149, oriented distance 220)"
+          },
+          {
+            "a": [
+              5,
+              5
+            ],
+            "b": [
+              15,
+              4
+            ],
+            "a_label": "g[5:10] (149 -> 248, oriented distance 99)",
+            "b_label": "g[15:19] (317 -> 96, oriented distance 98)"
+          },
+          {
+            "a": [
+              5,
+              10
+            ],
+            "b": [
+              10,
+              9
+            ],
+            "a_label": "g[5:15] (149 -> 317, oriented distance 168)",
+            "b_label": "g[10:19] (248 -> 96, oriented distance 167)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "16/79",
+        "original_tangent_distance": 0.4500351603704096,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "29953739039628096/24185758731938680675",
+        "reciprocal_tangent_distance": 0.03519213887839799,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              5,
+              3
+            ],
+            "a_label": "g[1:3] (14 -> 96, oriented distance 82)",
+            "b_label": "g[5:8] (149 -> 230, oriented distance 81)"
+          },
+          {
+            "a": [
+              1,
+              4
+            ],
+            "b": [
+              3,
+              5
+            ],
+            "a_label": "g[1:5] (14 -> 149, oriented distance 135)",
+            "b_label": "g[3:8] (96 -> 230, oriented distance 134)"
+          },
+          {
+            "a": [
+              3,
+              14
+            ],
+            "b": [
+              8,
+              13
+            ],
+            "a_label": "g[3:17] (96 -> 14, oriented distance 237)",
+            "b_label": "g[8:21] (230 -> 149, oriented distance 238)"
+          },
+          {
+            "a": [
+              5,
+              12
+            ],
+            "b": [
+              8,
+              11
+            ],
+            "a_label": "g[5:17] (149 -> 14, oriented distance 184)",
+            "b_label": "g[8:19] (230 -> 96, oriented distance 185)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "1/6",
+        "original_tangent_distance": 0.408248290463863,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "868658432149214784/692391025854283843711",
+        "reciprocal_tangent_distance": 0.03542002021531033,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              3
+            ],
+            "b": [
+              3,
+              3
+            ],
+            "a_label": "g[0:3] (0 -> 96, oriented distance 96)",
+            "b_label": "g[3:6] (96 -> 193, oriented distance 97)"
+          },
+          {
+            "a": [
+              3,
+              13
+            ],
+            "b": [
+              6,
+              13
+            ],
+            "a_label": "g[3:16] (96 -> 0, oriented distance 223)",
+            "b_label": "g[6:19] (193 -> 96, oriented distance 222)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "16/111",
+        "original_tangent_distance": 0.3796631983009996,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "41364687245200704/32970769806278276603",
+        "reciprocal_tangent_distance": 0.03542014452328865,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              3,
+              3
+            ],
+            "b": [
+              15,
+              4
+            ],
+            "a_label": "g[3:6] (96 -> 193, oriented distance 97)",
+            "b_label": "g[15:19] (317 -> 96, oriented distance 98)"
+          },
+          {
+            "a": [
+              3,
+              12
+            ],
+            "b": [
+              6,
+              13
+            ],
+            "a_label": "g[3:15] (96 -> 317, oriented distance 221)",
+            "b_label": "g[6:19] (193 -> 96, oriented distance 222)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "4/39",
+        "original_tangent_distance": 0.32025630761017426,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "78968948377201344/59167553843401493621",
+        "reciprocal_tangent_distance": 0.036533086904082,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              3
+            ],
+            "b": [
+              8,
+              9
+            ],
+            "a_label": "g[1:4] (14 -> 118, oriented distance 104)",
+            "b_label": "g[8:17] (230 -> 14, oriented distance 103)"
+          },
+          {
+            "a": [
+              1,
+              7
+            ],
+            "b": [
+              4,
+              13
+            ],
+            "a_label": "g[1:8] (14 -> 230, oriented distance 216)",
+            "b_label": "g[4:17] (118 -> 14, oriented distance 215)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "16/119",
+        "original_tangent_distance": 0.36667939881128453,
+        "reciprocal_wall_value": "-2019187/233004618",
+        "reciprocal_tangent_distance_squared": "124094061735602112/90739061467215350393",
+        "reciprocal_tangent_distance": 0.03698097510901281,
+        "witness_count": 4,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              7,
+              7
+            ],
+            "a_label": "g[1:3] (14 -> 96, oriented distance 82)",
+            "b_label": "g[7:14] (227 -> 310, oriented distance 83)"
+          },
+          {
+            "a": [
+              1,
+              6
+            ],
+            "b": [
+              3,
+              11
+            ],
+            "a_label": "g[1:7] (14 -> 227, oriented distance 213)",
+            "b_label": "g[3:14] (96 -> 310, oriented distance 214)"
+          },
+          {
+            "a": [
+              3,
+              14
+            ],
+            "b": [
+              14,
+              9
+            ],
+            "a_label": "g[3:17] (96 -> 14, oriented distance 237)",
+            "b_label": "g[14:23] (310 -> 227, oriented distance 236)"
+          },
+          {
+            "a": [
+              7,
+              10
+            ],
+            "b": [
+              14,
+              5
+            ],
+            "a_label": "g[7:17] (227 -> 14, oriented distance 106)",
+            "b_label": "g[14:19] (310 -> 96, oriented distance 105)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "16/135",
+        "original_tangent_distance": 0.34426518632954817,
+        "reciprocal_wall_value": "2019187/233004618",
+        "reciprocal_tangent_distance_squared": "124094061735602112/85530203119371611497",
+        "reciprocal_tangent_distance": 0.038090418840042654,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              5,
+              3
+            ],
+            "b": [
+              8,
+              6
+            ],
+            "a_label": "g[5:8] (149 -> 230, oriented distance 81)",
+            "b_label": "g[8:14] (230 -> 310, oriented distance 80)"
+          },
+          {
+            "a": [
+              8,
+              13
+            ],
+            "b": [
+              14,
+              10
+            ],
+            "a_label": "g[8:21] (230 -> 149, oriented distance 238)",
+            "b_label": "g[14:24] (310 -> 230, oriented distance 239)"
+          }
+        ]
+      }
+    ],
+    "original_nearest_coordinate_wall_distance": 1.0327955589886444,
+    "reciprocal_nearest_coordinate_wall_distance": 2.648438149658425,
+    "original_minimum_including_coordinate_walls": 0.2773500981126146,
+    "reciprocal_minimum_including_coordinate_walls": 0.031519843677987804
+  },
+  "internal_ignoring_wrap": {
+    "chart": "internal",
+    "gap_count": 15,
+    "tangent_dimension": 14,
+    "fixed_sum": 317,
+    "gaps": [
+      14,
+      40,
+      42,
+      22,
+      31,
+      44,
+      34,
+      3,
+      10,
+      8,
+      11,
+      1,
+      5,
+      45,
+      7
+    ],
+    "reciprocal_gaps": [
+      "16538841/1653976",
+      "115771887/33079520",
+      "5512947/1653976",
+      "10524717/1653976",
+      "3734577/826988",
+      "10524717/3307952",
+      "6810111/1653976",
+      "38590629/826988",
+      "115771887/8269880",
+      "115771887/6615904",
+      "10524717/826988",
+      "115771887/826988",
+      "115771887/4134940",
+      "12863543/4134940",
+      "16538841/826988"
+    ],
+    "reciprocal_gaps_decimal": [
+      9.999444369204873,
+      3.499805529221706,
+      3.333148123068291,
+      6.363282780403101,
+      4.5158781022215555,
+      3.1816413902015506,
+      4.117418269672595,
+      46.664073722956076,
+      13.999222116886823,
+      17.49902764610853,
+      12.726565560806202,
+      139.99222116886824,
+      27.998444233773647,
+      3.1109382481970718,
+      19.998888738409747
+    ],
+    "arc_count": 120,
+    "oriented_arc_pair_comparisons": 7140,
+    "distinct_collision_walls_up_to_sign": 4319,
+    "active_collision_walls": 0,
+    "active_walls": [],
+    "original_nearest_nonactive": [
+      {
+        "w": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "15/164",
+        "original_tangent_distance": 0.3024291894545669,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "2482061077692735/1442683103536595104",
+        "reciprocal_tangent_distance": 0.041478281950372946,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              4
+            ],
+            "b": [
+              6,
+              8
+            ],
+            "a_label": "g[0:4] (0 -> 118, oriented distance 118)",
+            "b_label": "g[6:14] (193 -> 310, oriented distance 117)"
+          },
+          {
+            "a": [
+              0,
+              6
+            ],
+            "b": [
+              4,
+              10
+            ],
+            "a_label": "g[0:6] (0 -> 193, oriented distance 193)",
+            "b_label": "g[4:14] (118 -> 310, oriented distance 192)"
+          }
+        ],
+        "original_unit_tangent_normal": [
+          0.3830769733091181,
+          0.3830769733091181,
+          0.3830769733091181,
+          0.3830769733091181,
+          0.08064778385455118,
+          0.08064778385455118,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          0.08064778385455118
+        ],
+        "reciprocal_unit_tangent_normal_grad_H": [
+          -0.04734712686410034,
+          -0.4633381538803511,
+          -0.5119296983466368,
+          -0.13267861958538255,
+          0.01072569457121673,
+          0.01072569457121673,
+          0.35323682507747445,
+          0.013392303718756798,
+          0.04035468509943972,
+          0.029688248509279445,
+          0.046576773110366544,
+          0.011021984476498959,
+          0.018132942203272474,
+          0.6107127527677323,
+          0.01072569457121673
+        ],
+        "reciprocal_minus_gradient_projected_norm_squared": "986664178152187325453261502976/33267386844344993885087787613215"
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "5/42",
+        "original_tangent_distance": 0.3450327796711771,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "13403129819540769/6275198850769141984",
+        "reciprocal_tangent_distance": 0.04621568195296397,
+        "witness_count": 1,
+        "witnesses": [
+          {
+            "a": [
+              5,
+              3
+            ],
+            "b": [
+              8,
+              6
+            ],
+            "a_label": "g[5:8] (149 -> 230, oriented distance 81)",
+            "b_label": "g[8:14] (230 -> 310, oriented distance 80)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "3/22",
+        "original_tangent_distance": 0.3692744729379982,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "6485385396551985/3220729266736826336",
+        "reciprocal_tangent_distance": 0.0448735868192492,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              7,
+              7
+            ],
+            "a_label": "g[1:3] (14 -> 96, oriented distance 82)",
+            "b_label": "g[7:14] (227 -> 310, oriented distance 83)"
+          },
+          {
+            "a": [
+              1,
+              6
+            ],
+            "b": [
+              3,
+              11
+            ],
+            "a_label": "g[1:7] (14 -> 227, oriented distance 213)",
+            "b_label": "g[3:14] (96 -> 310, oriented distance 214)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "15/104",
+        "original_tangent_distance": 0.37977726265637496,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "67015649097703845/31334680669782995168",
+        "reciprocal_tangent_distance": 0.046246138726235425,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              5,
+              2
+            ],
+            "b": [
+              9,
+              6
+            ],
+            "a_label": "g[5:7] (149 -> 227, oriented distance 78)",
+            "b_label": "g[9:15] (240 -> 317, oriented distance 77)"
+          },
+          {
+            "a": [
+              5,
+              4
+            ],
+            "b": [
+              7,
+              8
+            ],
+            "a_label": "g[5:9] (149 -> 240, oriented distance 91)",
+            "b_label": "g[7:15] (227 -> 317, oriented distance 90)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "1/6",
+        "original_tangent_distance": 0.408248290463863,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "28720992470444505/15554803767815354528",
+        "reciprocal_tangent_distance": 0.042970207736137835,
+        "witness_count": 1,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              3
+            ],
+            "b": [
+              3,
+              3
+            ],
+            "a_label": "g[0:3] (0 -> 96, oriented distance 96)",
+            "b_label": "g[3:6] (96 -> 193, oriented distance 97)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "15/86",
+        "original_tangent_distance": 0.4176345347922784,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "201046947293111535/40361477200920873824",
+        "reciprocal_tangent_distance": 0.07057732847275541,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              2
+            ],
+            "b": [
+              6,
+              4
+            ],
+            "a_label": "g[0:2] (0 -> 54, oriented distance 54)",
+            "b_label": "g[6:10] (193 -> 248, oriented distance 55)"
+          },
+          {
+            "a": [
+              0,
+              6
+            ],
+            "b": [
+              2,
+              8
+            ],
+            "a_label": "g[0:6] (0 -> 193, oriented distance 193)",
+            "b_label": "g[2:10] (54 -> 248, oriented distance 194)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "15/74",
+        "original_tangent_distance": 0.45022516889074815,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "201046947293111535/301026716771094464",
+        "reciprocal_tangent_distance": 0.817233612388401,
+        "witness_count": 1,
+        "witnesses": [
+          {
+            "a": [
+              8,
+              2
+            ],
+            "b": [
+              10,
+              3
+            ],
+            "a_label": "g[8:10] (230 -> 248, oriented distance 18)",
+            "b_label": "g[10:13] (248 -> 265, oriented distance 17)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "15/74",
+        "original_tangent_distance": 0.45022516889074815,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "67015649097703845/4499211254116864192",
+        "reciprocal_tangent_distance": 0.12204498027790907,
+        "witness_count": 1,
+        "witnesses": [
+          {
+            "a": [
+              6,
+              1
+            ],
+            "b": [
+              7,
+              5
+            ],
+            "a_label": "g[6:7] (193 -> 227, oriented distance 34)",
+            "b_label": "g[7:12] (227 -> 260, oriented distance 33)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "15/74",
+        "original_tangent_distance": 0.45022516889074815,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "40209389458622307/2704376489049802048",
+        "reciprocal_tangent_distance": 0.12193550003321728,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              6,
+              1
+            ],
+            "b": [
+              8,
+              5
+            ],
+            "a_label": "g[6:7] (193 -> 227, oriented distance 34)",
+            "b_label": "g[8:13] (230 -> 265, oriented distance 35)"
+          },
+          {
+            "a": [
+              6,
+              2
+            ],
+            "b": [
+              7,
+              6
+            ],
+            "a_label": "g[6:8] (193 -> 230, oriented distance 37)",
+            "b_label": "g[7:13] (227 -> 265, oriented distance 38)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "15/74",
+        "original_tangent_distance": 0.45022516889074815,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "926483628078855/508279914055116512",
+        "reciprocal_tangent_distance": 0.04269405455886695,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              5,
+              3
+            ],
+            "a_label": "g[1:3] (14 -> 96, oriented distance 82)",
+            "b_label": "g[5:8] (149 -> 230, oriented distance 81)"
+          },
+          {
+            "a": [
+              1,
+              4
+            ],
+            "b": [
+              3,
+              5
+            ],
+            "a_label": "g[1:5] (14 -> 149, oriented distance 135)",
+            "b_label": "g[3:8] (96 -> 230, oriented distance 134)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "5/22",
+        "original_tangent_distance": 0.4767312946227962,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "201046947293111535/9465436711866780224",
+        "reciprocal_tangent_distance": 0.1457398819981003,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              4,
+              1
+            ],
+            "b": [
+              7,
+              4
+            ],
+            "a_label": "g[4:5] (118 -> 149, oriented distance 31)",
+            "b_label": "g[7:11] (227 -> 259, oriented distance 32)"
+          },
+          {
+            "a": [
+              4,
+              3
+            ],
+            "b": [
+              5,
+              6
+            ],
+            "a_label": "g[4:7] (118 -> 227, oriented distance 109)",
+            "b_label": "g[5:11] (149 -> 259, oriented distance 110)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "5/22",
+        "original_tangent_distance": 0.4767312946227962,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "13403129819540769/630484904815119296",
+        "reciprocal_tangent_distance": 0.14580276684462892,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              4,
+              1
+            ],
+            "b": [
+              8,
+              4
+            ],
+            "a_label": "g[4:5] (118 -> 149, oriented distance 31)",
+            "b_label": "g[8:12] (230 -> 260, oriented distance 30)"
+          },
+          {
+            "a": [
+              4,
+              4
+            ],
+            "b": [
+              5,
+              7
+            ],
+            "a_label": "g[4:8] (118 -> 230, oriented distance 112)",
+            "b_label": "g[5:12] (149 -> 260, oriented distance 111)"
+          }
+        ]
+      }
+    ],
+    "reciprocal_nearest_nonactive": [
+      {
+        "w": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "15/164",
+        "original_tangent_distance": 0.3024291894545669,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "2482061077692735/1442683103536595104",
+        "reciprocal_tangent_distance": 0.041478281950372946,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              4
+            ],
+            "b": [
+              6,
+              8
+            ],
+            "a_label": "g[0:4] (0 -> 118, oriented distance 118)",
+            "b_label": "g[6:14] (193 -> 310, oriented distance 117)"
+          },
+          {
+            "a": [
+              0,
+              6
+            ],
+            "b": [
+              4,
+              10
+            ],
+            "a_label": "g[0:6] (0 -> 193, oriented distance 193)",
+            "b_label": "g[4:14] (118 -> 310, oriented distance 192)"
+          }
+        ],
+        "original_unit_tangent_normal": [
+          0.3830769733091181,
+          0.3830769733091181,
+          0.3830769733091181,
+          0.3830769733091181,
+          0.08064778385455118,
+          0.08064778385455118,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          -0.22178140560001577,
+          0.08064778385455118
+        ],
+        "reciprocal_unit_tangent_normal_grad_H": [
+          -0.04734712686410034,
+          -0.4633381538803511,
+          -0.5119296983466368,
+          -0.13267861958538255,
+          0.01072569457121673,
+          0.01072569457121673,
+          0.35323682507747445,
+          0.013392303718756798,
+          0.04035468509943972,
+          0.029688248509279445,
+          0.046576773110366544,
+          0.011021984476498959,
+          0.018132942203272474,
+          0.6107127527677323,
+          0.01072569457121673
+        ],
+        "reciprocal_minus_gradient_projected_norm_squared": "986664178152187325453261502976/33267386844344993885087787613215"
+      },
+      {
+        "w": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "15/74",
+        "original_tangent_distance": 0.45022516889074815,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "926483628078855/508279914055116512",
+        "reciprocal_tangent_distance": 0.04269405455886695,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              5,
+              3
+            ],
+            "a_label": "g[1:3] (14 -> 96, oriented distance 82)",
+            "b_label": "g[5:8] (149 -> 230, oriented distance 81)"
+          },
+          {
+            "a": [
+              1,
+              4
+            ],
+            "b": [
+              3,
+              5
+            ],
+            "a_label": "g[1:5] (14 -> 149, oriented distance 135)",
+            "b_label": "g[3:8] (96 -> 230, oriented distance 134)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "1/6",
+        "original_tangent_distance": 0.408248290463863,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "28720992470444505/15554803767815354528",
+        "reciprocal_tangent_distance": 0.042970207736137835,
+        "witness_count": 1,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              3
+            ],
+            "b": [
+              3,
+              3
+            ],
+            "a_label": "g[0:3] (0 -> 96, oriented distance 96)",
+            "b_label": "g[3:6] (96 -> 193, oriented distance 97)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "3/22",
+        "original_tangent_distance": 0.3692744729379982,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "6485385396551985/3220729266736826336",
+        "reciprocal_tangent_distance": 0.0448735868192492,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              7,
+              7
+            ],
+            "a_label": "g[1:3] (14 -> 96, oriented distance 82)",
+            "b_label": "g[7:14] (227 -> 310, oriented distance 83)"
+          },
+          {
+            "a": [
+              1,
+              6
+            ],
+            "b": [
+              3,
+              11
+            ],
+            "a_label": "g[1:7] (14 -> 227, oriented distance 213)",
+            "b_label": "g[3:14] (96 -> 310, oriented distance 214)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "5/42",
+        "original_tangent_distance": 0.3450327796711771,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "13403129819540769/6275198850769141984",
+        "reciprocal_tangent_distance": 0.04621568195296397,
+        "witness_count": 1,
+        "witnesses": [
+          {
+            "a": [
+              5,
+              3
+            ],
+            "b": [
+              8,
+              6
+            ],
+            "a_label": "g[5:8] (149 -> 230, oriented distance 81)",
+            "b_label": "g[8:14] (230 -> 310, oriented distance 80)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "15/104",
+        "original_tangent_distance": 0.37977726265637496,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "67015649097703845/31334680669782995168",
+        "reciprocal_tangent_distance": 0.046246138726235425,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              5,
+              2
+            ],
+            "b": [
+              9,
+              6
+            ],
+            "a_label": "g[5:7] (149 -> 227, oriented distance 78)",
+            "b_label": "g[9:15] (240 -> 317, oriented distance 77)"
+          },
+          {
+            "a": [
+              5,
+              4
+            ],
+            "b": [
+              7,
+              8
+            ],
+            "a_label": "g[5:9] (149 -> 240, oriented distance 91)",
+            "b_label": "g[7:15] (227 -> 317, oriented distance 90)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "1/2",
+        "original_tangent_distance": 0.7071067811865476,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "201046947293111535/80511764623477984736",
+        "reciprocal_tangent_distance": 0.04997111832964656,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              5,
+              1
+            ],
+            "b": [
+              13,
+              1
+            ],
+            "a_label": "g[5:6] (149 -> 193, oriented distance 44)",
+            "b_label": "g[13:14] (265 -> 310, oriented distance 45)"
+          },
+          {
+            "a": [
+              5,
+              8
+            ],
+            "b": [
+              6,
+              8
+            ],
+            "a_label": "g[5:13] (149 -> 265, oriented distance 116)",
+            "b_label": "g[6:14] (193 -> 310, oriented distance 117)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "1/4",
+        "original_tangent_distance": 0.5,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "11826291017241855/3158711017002104128",
+        "reciprocal_tangent_distance": 0.061188433281164564,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              3,
+              2
+            ],
+            "b": [
+              13,
+              2
+            ],
+            "a_label": "g[3:5] (96 -> 149, oriented distance 53)",
+            "b_label": "g[13:15] (265 -> 317, oriented distance 52)"
+          },
+          {
+            "a": [
+              3,
+              10
+            ],
+            "b": [
+              5,
+              10
+            ],
+            "a_label": "g[3:13] (96 -> 265, oriented distance 169)",
+            "b_label": "g[5:15] (149 -> 317, oriented distance 168)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": -1,
+        "active": false,
+        "original_tangent_distance_squared": "15/86",
+        "original_tangent_distance": 0.4176345347922784,
+        "reciprocal_wall_value": "-826988/115771887",
+        "reciprocal_tangent_distance_squared": "201046947293111535/40361477200920873824",
+        "reciprocal_tangent_distance": 0.07057732847275541,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              2
+            ],
+            "b": [
+              6,
+              4
+            ],
+            "a_label": "g[0:2] (0 -> 54, oriented distance 54)",
+            "b_label": "g[6:10] (193 -> 248, oriented distance 55)"
+          },
+          {
+            "a": [
+              0,
+              6
+            ],
+            "b": [
+              2,
+              8
+            ],
+            "a_label": "g[0:6] (0 -> 193, oriented distance 193)",
+            "b_label": "g[2:10] (54 -> 248, oriented distance 194)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dot_g": 1,
+        "active": false,
+        "original_tangent_distance_squared": "1/4",
+        "original_tangent_distance": 0.5,
+        "reciprocal_wall_value": "826988/115771887",
+        "reciprocal_tangent_distance_squared": "67015649097703845/12816387752445041312",
+        "reciprocal_tangent_distance": 0.07231115444342745,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              2
+            ],
+            "b": [
+              3,
+              2
+            ],
+            "a_label": "g[0:2] (0 -> 54, oriented distance 54)",
+            "b_label": "g[3:5] (96 -> 149, oriented distance 53)"
+          },
+          {
+            "a": [
+              0,
+              3
+            ],
+            "b": [
+              2,
+              3
+            ],
+            "a_label": "g[0:3] (0 -> 96, oriented distance 96)",
+            "b_label": "g[2:5] (54 -> 149, oriented distance 95)"
+          }
+        ]
+      },
+      {
+        "w": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "dot_g": 2,
+        "active": false,
+        "original_tangent_distance_squared": "15/41",
+        "original_tangent_distance": 0.6048583789091339,
+        "reciprocal_wall_value": "1653976/115771887",
+        "reciprocal_tangent_distance_squared": "201046947293111535/28292336111109040496",
+        "reciprocal_tangent_distance": 0.08429743054127065,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              0,
+              4
+            ],
+            "b": [
+              5,
+              8
+            ],
+            "a_label": "g[0:4] (0 -> 118, oriented distance 118)",
+            "b_label": "g[5:13] (149 -> 265, oriented distance 116)"
+          },
+          {
+            "a": [
+              0,
+              5
+            ],
+            "b": [
+              4,
+              9
+            ],
+            "a_label": "g[0:5] (0 -> 149, oriented distance 149)",
+            "b_label": "g[4:13] (118 -> 265, oriented distance 147)"
+          }
+        ]
+      },
+      {
+        "w": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "dot_g": 2,
+        "active": false,
+        "original_tangent_distance_squared": "15/26",
+        "original_tangent_distance": 0.7595545253127499,
+        "reciprocal_wall_value": "1653976/115771887",
+        "reciprocal_tangent_distance_squared": "201046947293111535/24957294165227953136",
+        "reciprocal_tangent_distance": 0.08975321054375983,
+        "witness_count": 2,
+        "witnesses": [
+          {
+            "a": [
+              1,
+              2
+            ],
+            "b": [
+              8,
+              6
+            ],
+            "a_label": "g[1:3] (14 -> 96, oriented distance 82)",
+            "b_label": "g[8:14] (230 -> 310, oriented distance 80)"
+          },
+          {
+            "a": [
+              1,
+              7
+            ],
+            "b": [
+              3,
+              11
+            ],
+            "a_label": "g[1:8] (14 -> 230, oriented distance 216)",
+            "b_label": "g[3:14] (96 -> 310, oriented distance 214)"
+          }
+        ]
+      }
+    ],
+    "original_nearest_coordinate_wall_distance": 1.0350983390135313,
+    "reciprocal_nearest_coordinate_wall_distance": 3.220127013482454,
+    "original_minimum_including_coordinate_walls": 0.3024291894545669,
+    "reciprocal_minimum_including_coordinate_walls": 0.041478281950372946
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "csv_rows_reconstructed": 40,
+  "explicit_disjoint_edge_matching_witnesses": 40,
+  "witnesses_per_convention": 20,
+  "exhaustive_small_N_through": 20,
+  "exhaustive_counters": {
+    "golomb_rulers": 2342,
+    "with_rank4": 32,
+    "rank4_edges": 32
+  },
+  "deliberate_false_certificate": "REJECTED"
+}

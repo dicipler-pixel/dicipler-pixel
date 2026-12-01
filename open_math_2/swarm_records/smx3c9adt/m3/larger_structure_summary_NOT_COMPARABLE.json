@@ -1,0 +1,9 @@
+{
+  "status": "PASS_STRUCTURAL_REPLAY",
+  "comparability": "NOT_COMPARABLE",
+  "rulers": 155,
+  "convention_rows": 310,
+  "distinct_q_per_family": 10,
+  "false_coordinate_calibrations": 20,
+  "matching_witnesses": 310
+}

@@ -1,0 +1,122 @@
+{
+  "label": "COMPUTATION: independent audit of m2 results; source metrics remain saved-Q computations",
+  "rulers_checked": 546,
+  "profiles_checked": 546,
+  "family_profile_counts": {
+    "homometric_62": 62,
+    "controls_5": 5,
+    "algebraic_ruzsa_468": 468,
+    "optimal_17_27": 11
+  },
+  "width_entries_checked": 380143,
+  "all_rulers_reverified_Sidon_and_lengths": true,
+  "all_width_rows_exact_Q_floor_Xprime_identity": true,
+  "corrected_floor_nonnegative_failures": [],
+  "Sidon_narrow_floor_bound_failures": [],
+  "T_monotonicity_failures": [],
+  "endpoint_formula_failures": [],
+  "maximum_not_unique_at_D_plus_1_failures": [],
+  "all_summary_natural_Dhalf_full_samples_exactly_match_profile": true,
+  "homometric_62_all_max_Xprime_equal_140": true,
+  "raw_fit_points_independently_regressed": 6,
+  "response_fits_recomputed": 12,
+  "maximum_absolute_fit_statistic_error": 0.0,
+  "fit_checks": [
+    {
+      "family": "algebraic_ruzsa_468",
+      "measure": "floor_D_over_2",
+      "response": "Xprime_exact",
+      "points": 8,
+      "recomputed_exponent": 3.712596067245715,
+      "saved_exponent": 3.712596067245715
+    },
+    {
+      "family": "algebraic_ruzsa_468",
+      "measure": "floor_D_over_2",
+      "response": "floor_exact",
+      "points": 8,
+      "recomputed_exponent": 3.0595084378121395,
+      "saved_exponent": 3.0595084378121395
+    },
+    {
+      "family": "algebraic_ruzsa_468",
+      "measure": "max_w",
+      "response": "Xprime_exact",
+      "points": 8,
+      "recomputed_exponent": 4.1857414640660835,
+      "saved_exponent": 4.1857414640660835
+    },
+    {
+      "family": "algebraic_ruzsa_468",
+      "measure": "max_w",
+      "response": "floor_exact",
+      "points": 8,
+      "recomputed_exponent": 3.0126546513139916,
+      "saved_exponent": 3.0126546513139916
+    },
+    {
+      "family": "algebraic_ruzsa_468",
+      "measure": "natural_floor_k_3_over_2",
+      "response": "Xprime_exact",
+      "points": 8,
+      "recomputed_exponent": 2.4565856382030247,
+      "saved_exponent": 2.4565856382030247
+    },
+    {
+      "family": "algebraic_ruzsa_468",
+      "measure": "natural_floor_k_3_over_2",
+      "response": "floor_exact",
+      "points": 8,
+      "recomputed_exponent": 1.4933926005536318,
+      "saved_exponent": 1.4933926005536318
+    },
+    {
+      "family": "optimal_17_27",
+      "measure": "floor_D_over_2",
+      "response": "Xprime_exact",
+      "points": 11,
+      "recomputed_exponent": 4.377622096347285,
+      "saved_exponent": 4.377622096347285
+    },
+    {
+      "family": "optimal_17_27",
+      "measure": "floor_D_over_2",
+      "response": "floor_exact",
+      "points": 11,
+      "recomputed_exponent": 3.4189404298512844,
+      "saved_exponent": 3.4189404298512844
+    },
+    {
+      "family": "optimal_17_27",
+      "measure": "max_w",
+      "response": "Xprime_exact",
+      "points": 11,
+      "recomputed_exponent": 4.107892379541694,
+      "saved_exponent": 4.107892379541694
+    },
+    {
+      "family": "optimal_17_27",
+      "measure": "max_w",
+      "response": "floor_exact",
+      "points": 11,
+      "recomputed_exponent": 3.00444906815316,
+      "saved_exponent": 3.00444906815316
+    },
+    {
+      "family": "optimal_17_27",
+      "measure": "natural_floor_k_3_over_2",
+      "response": "Xprime_exact",
+      "points": 11,
+      "recomputed_exponent": 1.9412743972769033,
+      "saved_exponent": 1.9412743972769033
+    },
+    {
+      "family": "optimal_17_27",
+      "measure": "natural_floor_k_3_over_2",
+      "response": "floor_exact",
+      "points": 11,
+      "recomputed_exponent": 0.82821531370143,
+      "saved_exponent": 0.82821531370143
+    }
+  ]
+}

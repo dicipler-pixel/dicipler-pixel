@@ -1,0 +1,157 @@
+{
+  "scope": "all prime powers 2<=q<=50 constructed; all proper projections for composite v; all units",
+  "prime_powers_constructed": 23,
+  "prime_powers_with_prime_v_or_no_proper_divisor": [
+    2,
+    3,
+    5,
+    8,
+    17,
+    27,
+    41
+  ],
+  "appendix_E_rows_compared": 16,
+  "printed_rows_matching": 16,
+  "printed_descriptive_ratio_decimals_matching_q16_q47": true,
+  "proper_projection_rows": 48,
+  "unit_projections_replayed": 3608,
+  "projected_support_points_sorted_with_multiplicity": 125976,
+  "all_T_ge_phi_at_dstar": true,
+  "all_dstar_unique_global_maximizers": true,
+  "uniqueness": {
+    "4": {
+      "global_M": 3,
+      "maximizing_proper_divisors": [
+        7
+      ],
+      "dstar": 7,
+      "dstar_unique": true
+    },
+    "7": {
+      "global_M": 8,
+      "maximizing_proper_divisors": [
+        19
+      ],
+      "dstar": 19,
+      "dstar_unique": true
+    },
+    "9": {
+      "global_M": 5,
+      "maximizing_proper_divisors": [
+        13
+      ],
+      "dstar": 13,
+      "dstar_unique": true
+    },
+    "11": {
+      "global_M": 6,
+      "maximizing_proper_divisors": [
+        19
+      ],
+      "dstar": 19,
+      "dstar_unique": true
+    },
+    "13": {
+      "global_M": 20,
+      "maximizing_proper_divisors": [
+        61
+      ],
+      "dstar": 61,
+      "dstar_unique": true
+    },
+    "16": {
+      "global_M": 19,
+      "maximizing_proper_divisors": [
+        91
+      ],
+      "dstar": 91,
+      "dstar_unique": true
+    },
+    "19": {
+      "global_M": 28,
+      "maximizing_proper_divisors": [
+        127
+      ],
+      "dstar": 127,
+      "dstar_unique": true
+    },
+    "23": {
+      "global_M": 15,
+      "maximizing_proper_divisors": [
+        79
+      ],
+      "dstar": 79,
+      "dstar_unique": true
+    },
+    "25": {
+      "global_M": 48,
+      "maximizing_proper_divisors": [
+        217
+      ],
+      "dstar": 217,
+      "dstar_unique": true
+    },
+    "29": {
+      "global_M": 13,
+      "maximizing_proper_divisors": [
+        67
+      ],
+      "dstar": 67,
+      "dstar_unique": true
+    },
+    "31": {
+      "global_M": 62,
+      "maximizing_proper_divisors": [
+        331
+      ],
+      "dstar": 331,
+      "dstar_unique": true
+    },
+    "32": {
+      "global_M": 24,
+      "maximizing_proper_divisors": [
+        151
+      ],
+      "dstar": 151,
+      "dstar_unique": true
+    },
+    "37": {
+      "global_M": 84,
+      "maximizing_proper_divisors": [
+        469
+      ],
+      "dstar": 469,
+      "dstar_unique": true
+    },
+    "43": {
+      "global_M": 111,
+      "maximizing_proper_divisors": [
+        631
+      ],
+      "dstar": 631,
+      "dstar_unique": true
+    },
+    "47": {
+      "global_M": 6,
+      "maximizing_proper_divisors": [
+        61
+      ],
+      "dstar": 61,
+      "dstar_unique": true
+    },
+    "49": {
+      "global_M": 130,
+      "maximizing_proper_divisors": [
+        817
+      ],
+      "dstar": 817,
+      "dstar_unique": true
+    }
+  },
+  "false_witness_status": "REJECTED",
+  "false_witness_rejection_reasons": [
+    "occupied residues in alleged empty window: [1, 2]",
+    "claimed gap 4 != actual gap 3"
+  ],
+  "status": "PASS: m2 computation; independent named-worker replay still required"
+}

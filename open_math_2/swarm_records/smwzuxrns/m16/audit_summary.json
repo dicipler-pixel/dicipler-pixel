@@ -1,0 +1,19 @@
+{
+  "global_certificates_independently_checked": 33,
+  "v7_and_small_mean_certificates_replayed": 13,
+  "constant_gap_loglog_fit": {
+    "k_min": 33,
+    "k_max": 65537,
+    "n": 12,
+    "scale": 1.2056634234385326,
+    "exponent": 1.4957024037522046,
+    "rms_log_residual": 0.015747006701064305
+  },
+  "constant_gap_final_ratio": 1.156223595645761,
+  "two_over_sqrt_3": 1.1547005383792517,
+  "transfer_exponents": {
+    "alpha=3/2": "N^1/4",
+    "alpha=8/5": "N^3/10"
+  },
+  "note": "Regressions are descriptive; exact integers/Fractions are used for certificates."
+}

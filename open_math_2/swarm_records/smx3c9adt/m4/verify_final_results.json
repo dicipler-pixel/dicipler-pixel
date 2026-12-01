@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": {
+    "larger_rows_and_uncertain_fields": true,
+    "calibration_0_of_20": true,
+    "staged_20_stored-coordinate_replays": true,
+    "q19_core_minima_certificates_replayed": true,
+    "deliberate_false_certificate_rejected": true,
+    "m3_310_matching_replays": true,
+    "one_sided_N24_separation_absent": true,
+    "independent_structure_52_cases": true
+  }
+}

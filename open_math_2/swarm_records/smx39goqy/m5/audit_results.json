@@ -1,0 +1,94 @@
+{
+  "pools": [
+    {
+      "name": "calibration_6_17",
+      "k": 6,
+      "D": 17,
+      "half": 8,
+      "total": 1820,
+      "sidon": 8,
+      "linear_deleted_F_half": 1812,
+      "linear_residual_F_half": 8,
+      "mixed_raw_deleted_F_half": 1712,
+      "mixed_raw_residual_F_half": 108,
+      "mixed_incremental_after_linear_F_half": 0,
+      "linear_deleted_not_mixed_covered_F_half": 100,
+      "full_linear_deleted": 1812,
+      "full_linear_residual": 8,
+      "wrong_plus_positive_pool_atoms": 460,
+      "atom_stream_sha256": "20befb0c07b4b6186eccfbdb7dda2eea7269de700912db199b5f912041f82b3e",
+      "repeat_distance_count_histogram": "{\"0\":8,\"1\":66,\"2\":382,\"3\":768,\"4\":474,\"5\":102,\"6\":20}"
+    },
+    {
+      "name": "A_7_24",
+      "k": 7,
+      "D": 24,
+      "half": 12,
+      "total": 33649,
+      "sidon": 0,
+      "linear_deleted_F_half": 33649,
+      "linear_residual_F_half": 0,
+      "mixed_raw_deleted_F_half": 33337,
+      "mixed_raw_residual_F_half": 312,
+      "mixed_incremental_after_linear_F_half": 0,
+      "linear_deleted_not_mixed_covered_F_half": 312,
+      "full_linear_deleted": 33649,
+      "full_linear_residual": 0,
+      "wrong_plus_positive_pool_atoms": 4538,
+      "atom_stream_sha256": "a5ca3843de25556f7ac6e595bccf1ea3f0a46137144b10aa532035cd5aa96b70",
+      "repeat_distance_count_histogram": "{\"1\":46,\"2\":898,\"3\":4248,\"4\":10112,\"5\":10987,\"6\":5613,\"7\":1553,\"8\":157,\"9\":35}"
+    },
+    {
+      "name": "B_8_33",
+      "k": 8,
+      "D": 33,
+      "half": 16,
+      "total": 906192,
+      "sidon": 0,
+      "linear_deleted_F_half": 906192,
+      "linear_residual_F_half": 0,
+      "mixed_raw_deleted_F_half": 904446,
+      "mixed_raw_residual_F_half": 1746,
+      "mixed_incremental_after_linear_F_half": 0,
+      "linear_deleted_not_mixed_covered_F_half": 1746,
+      "full_linear_deleted": 906192,
+      "full_linear_residual": 0,
+      "wrong_plus_positive_pool_atoms": 167337,
+      "atom_stream_sha256": "4feaa61ad2d4c0cffa11cbdfa3041b141e07283e9c74fc106832fef227545920",
+      "repeat_distance_count_histogram": "{\"1\":74,\"2\":1396,\"3\":14536,\"4\":68076,\"5\":175998,\"6\":269230,\"7\":226948,\"8\":111298,\"9\":33849,\"10\":4207,\"11\":349,\"12\":231}"
+    }
+  ],
+  "calibration_sidon_rulers": [
+    "0 1 4 10 12 17",
+    "0 1 4 10 15 17",
+    "0 1 8 11 13 17",
+    "0 1 8 12 14 17",
+    "0 2 7 13 16 17",
+    "0 3 5 9 16 17",
+    "0 4 6 9 16 17",
+    "0 5 7 13 16 17"
+  ],
+  "false_certificate": {
+    "atom": [
+      0,
+      1,
+      4,
+      10,
+      12,
+      17
+    ],
+    "e": [
+      0,
+      5
+    ],
+    "h": 17,
+    "d": 14,
+    "dprime": 15,
+    "R": -1,
+    "Rprime": -1,
+    "correct_Q": -1,
+    "false_plus_Q": 1,
+    "caught": true
+  },
+  "replay_scope": "F_half; raw mixed union and incremental post-linear are separate columns"
+}

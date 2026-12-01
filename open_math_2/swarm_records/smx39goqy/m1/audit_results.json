@@ -1,0 +1,32 @@
+{
+  "audit": "PASS",
+  "independent_code_from_producer": 1,
+  "pools": [
+    {
+      "F_cutoff": 12,
+      "F_half_deleted": 33649,
+      "F_half_residual": 0,
+      "atoms_recomputed": 33649,
+      "full_rows_on_sidon_atoms_checked": 0,
+      "histogram_match": 1,
+      "pool": "pool_a",
+      "positive_F_witnesses_checked": 33649,
+      "positive_full_diagonal_nonsidon_witnesses_checked": 33649,
+      "sidon_atoms": 0,
+      "summary_match": 1
+    },
+    {
+      "F_cutoff": 8,
+      "F_half_deleted": 1812,
+      "F_half_residual": 8,
+      "atoms_recomputed": 1820,
+      "full_rows_on_sidon_atoms_checked": 34680,
+      "histogram_match": 1,
+      "pool": "calibration_6_17",
+      "positive_F_witnesses_checked": 1812,
+      "positive_full_diagonal_nonsidon_witnesses_checked": 1812,
+      "sidon_atoms": 8,
+      "summary_match": 1
+    }
+  ]
+}

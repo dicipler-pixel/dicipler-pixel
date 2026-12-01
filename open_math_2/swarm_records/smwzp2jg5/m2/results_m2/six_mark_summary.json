@@ -1,0 +1,41 @@
+{
+  "homometric_rulers": 62,
+  "homometric_families": 31,
+  "families_Q_separates": 31,
+  "minimum_first_separating_width": 3,
+  "maximum_first_separating_width": 12,
+  "first_separating_width_counts": {
+    "3": 3,
+    "4": 7,
+    "5": 7,
+    "6": 3,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": 2,
+    "11": 2,
+    "12": 1
+  },
+  "negative_max_X_rulers": 0,
+  "rulers_with_tied_argmax_widths": 1,
+  "max_X_exact_min": "68/35",
+  "max_X_exact_max": "46/5",
+  "max_X_float_median": 3.4857142857142858,
+  "argmax_width_counts": {
+    "2": 2,
+    "3": 14,
+    "4": 11,
+    "5": 21,
+    "6": 9,
+    "7": 3,
+    "8": 2
+  },
+  "negative_at_natural_width_counts_out_of_62": {
+    "D/2": 62,
+    "k^1.5": 62,
+    "k^1.5/2": 40
+  },
+  "floor_violating_profile_entries_including_controls": 1941,
+  "total_profile_entries_including_controls": 2353,
+  "note": "k=6 is fixed for the census, so no within-family growth exponent is identifiable; X/k^(3/2) cannot establish a trend from fixed-k data."
+}

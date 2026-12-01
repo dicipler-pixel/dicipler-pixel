@@ -1,0 +1,24 @@
+{
+  "controls": "one optimal positive control accepted; one intentional false Golomb certificate rejected",
+  "incident_mark_pair_cases": 1296,
+  "modular_naive_failure_rows": 84,
+  "overlap_failures": {
+    "I_gt_4rad_plus_1_failures": 0,
+    "containment_failures": 0,
+    "distinctness_failures": 104,
+    "overlapping_center_pairs_tested": 116,
+    "product_gt_4rad_plus_1_failures": 0,
+    "product_gt_I_failures": 15
+  },
+  "reflection_violations": 0,
+  "reversed_failures": {
+    "positive_difference_unchanged_I_containment_failures": 1180,
+    "reversed_disjoint_pairs_tested": 1180,
+    "signed_reversed_failures": 0
+  },
+  "seed_center_pair_cases": 1296,
+  "seed_cross_pair_cases": 3891,
+  "seed_disjoint_ordered_cases": 1180,
+  "seed_ruler_radius_cases": 24,
+  "seed_violations": 0
+}

@@ -1,0 +1,100 @@
+{
+  "c8": {
+    "converged_no_fresh_columns": false,
+    "last_full_separation_minimum": 0.002985100640022663,
+    "last_restricted_master_gap": null,
+    "last_iteration": 10,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "b8": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.01980183153705622,
+    "last_restricted_master_gap": 0.019801831537067827,
+    "last_iteration": 15,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "a8": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.04781471189422207,
+    "last_restricted_master_gap": 0.047814711894223615,
+    "last_iteration": 15,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "c9": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.0021241011111394256,
+    "last_restricted_master_gap": 0.0021241011111480176,
+    "last_iteration": 17,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "b9": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.0150369629514786,
+    "last_restricted_master_gap": 0.015036962951502546,
+    "last_iteration": 26,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "a9": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.06516447369551344,
+    "last_restricted_master_gap": 0.06516447369551423,
+    "last_iteration": 20,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "c10": {
+    "converged_no_fresh_columns": false,
+    "last_full_separation_minimum": null,
+    "last_restricted_master_gap": null,
+    "last_iteration": null,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "b10": {
+    "converged_no_fresh_columns": false,
+    "last_full_separation_minimum": 0.01207086091552707,
+    "last_restricted_master_gap": 0.01678551411884658,
+    "last_iteration": 43,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "a10": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.06469953347852427,
+    "last_restricted_master_gap": 0.06469953347852764,
+    "last_iteration": 31,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "a11D67": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.08411540381784095,
+    "last_restricted_master_gap": 0.08411540381784363,
+    "last_iteration": 5,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "a11D68": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.05551804474965287,
+    "last_restricted_master_gap": 0.055518044749657776,
+    "last_iteration": 5,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "a11D69": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.03991023386732595,
+    "last_restricted_master_gap": 0.03991023386733151,
+    "last_iteration": 6,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "a11D70": {
+    "converged_no_fresh_columns": true,
+    "last_full_separation_minimum": 0.024890315047955372,
+    "last_restricted_master_gap": 0.024890315047965364,
+    "last_iteration": 8,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  },
+  "a11D71": {
+    "converged_no_fresh_columns": false,
+    "last_full_separation_minimum": 0.006549705295410865,
+    "last_restricted_master_gap": 0.013614010315612173,
+    "last_iteration": 62,
+    "search_only": "Floating LP and float separator are never used as the certificate."
+  }
+}

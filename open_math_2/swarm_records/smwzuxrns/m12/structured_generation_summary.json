@@ -1,0 +1,261 @@
+{
+  "grade": "COMPUTATION: construction-conditioned random samples",
+  "distribution_warning": "Not uniform over Sidon rulers; finite-field subset/cut/endpoint ensemble",
+  "samples_per_k": 50,
+  "seed_scheme": "seed + 1000003*k",
+  "seed": 1202026,
+  "max_attempts": 200000,
+  "seconds": 6.646158218383789,
+  "rows": [
+    {
+      "k": 17,
+      "D": 269,
+      "reference_D": 199,
+      "samples": 50,
+      "attempts": 7742,
+      "attempts_per_success": 154.84,
+      "modulus": 288,
+      "base_size": 17,
+      "primitive_polynomial": [
+        3,
+        1,
+        1
+      ],
+      "primitive_polynomial_search_trials": 36,
+      "counts": {
+        "base_diameter_not_below_D": 2200,
+        "endpoint_collision_right": 5516,
+        "endpoint_collision_left": 5492,
+        "no_orientation_accepted": 5492
+      }
+    },
+    {
+      "k": 18,
+      "D": 292,
+      "reference_D": 216,
+      "samples": 50,
+      "attempts": 8350,
+      "attempts_per_success": 167.0,
+      "modulus": 307,
+      "base_size": 18,
+      "primitive_polynomial": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "primitive_polynomial_search_trials": 581,
+      "counts": {
+        "endpoint_collision_right": 6509,
+        "endpoint_collision_left": 6486,
+        "no_orientation_accepted": 6486,
+        "base_diameter_not_below_D": 1814
+      }
+    },
+    {
+      "k": 19,
+      "D": 333,
+      "reference_D": 246,
+      "samples": 50,
+      "attempts": 19500,
+      "attempts_per_success": 390.0,
+      "modulus": 360,
+      "base_size": 19,
+      "primitive_polynomial": [
+        2,
+        1,
+        1
+      ],
+      "primitive_polynomial_search_trials": 21,
+      "counts": {
+        "endpoint_collision_right": 11519,
+        "endpoint_collision_left": 11497,
+        "no_orientation_accepted": 11497,
+        "base_diameter_not_below_D": 7953
+      }
+    },
+    {
+      "k": 20,
+      "D": 383,
+      "reference_D": 283,
+      "samples": 50,
+      "attempts": 466,
+      "attempts_per_success": 9.32,
+      "modulus": 381,
+      "base_size": 20,
+      "primitive_polynomial": [
+        4,
+        0,
+        4,
+        1
+      ],
+      "primitive_polynomial_search_trials": 1088,
+      "counts": {
+        "endpoint_collision_right": 439,
+        "endpoint_collision_left": 416,
+        "no_orientation_accepted": 416
+      }
+    },
+    {
+      "k": 21,
+      "D": 450,
+      "reference_D": 333,
+      "samples": 50,
+      "attempts": 27591,
+      "attempts_per_success": 551.82,
+      "modulus": 528,
+      "base_size": 23,
+      "primitive_polynomial": [
+        5,
+        2,
+        1
+      ],
+      "primitive_polynomial_search_trials": 95,
+      "counts": {
+        "base_diameter_not_below_D": 22218,
+        "endpoint_collision_right": 5354,
+        "endpoint_collision_left": 5323,
+        "no_orientation_accepted": 5323
+      }
+    },
+    {
+      "k": 22,
+      "D": 481,
+      "reference_D": 356,
+      "samples": 50,
+      "attempts": 18592,
+      "attempts_per_success": 371.84,
+      "modulus": 528,
+      "base_size": 23,
+      "primitive_polynomial": [
+        5,
+        2,
+        1
+      ],
+      "primitive_polynomial_search_trials": 95,
+      "counts": {
+        "base_diameter_not_below_D": 10796,
+        "endpoint_collision_right": 7776,
+        "endpoint_collision_left": 7746,
+        "no_orientation_accepted": 7746
+      }
+    },
+    {
+      "k": 23,
+      "D": 503,
+      "reference_D": 372,
+      "samples": 50,
+      "attempts": 16656,
+      "attempts_per_success": 333.12,
+      "modulus": 528,
+      "base_size": 23,
+      "primitive_polynomial": [
+        5,
+        2,
+        1
+      ],
+      "primitive_polynomial_search_trials": 95,
+      "counts": {
+        "endpoint_collision_right": 11880,
+        "endpoint_collision_left": 11856,
+        "no_orientation_accepted": 11856,
+        "base_diameter_not_below_D": 4750
+      }
+    },
+    {
+      "k": 24,
+      "D": 574,
+      "reference_D": 425,
+      "samples": 50,
+      "attempts": 457,
+      "attempts_per_success": 9.14,
+      "modulus": 553,
+      "base_size": 24,
+      "primitive_polynomial": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "primitive_polynomial_search_trials": 532,
+      "counts": {
+        "endpoint_collision_right": 444,
+        "endpoint_collision_left": 407,
+        "no_orientation_accepted": 407
+      }
+    },
+    {
+      "k": 25,
+      "D": 648,
+      "reference_D": 480,
+      "samples": 50,
+      "attempts": 504,
+      "attempts_per_success": 10.08,
+      "modulus": 624,
+      "base_size": 25,
+      "primitive_polynomial": [
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "primitive_polynomial_search_trials": 137,
+      "counts": {
+        "endpoint_collision_right": 479,
+        "endpoint_collision_left": 454,
+        "no_orientation_accepted": 454
+      }
+    },
+    {
+      "k": 26,
+      "D": 665,
+      "reference_D": 492,
+      "samples": 50,
+      "attempts": 562,
+      "attempts_per_success": 11.24,
+      "modulus": 651,
+      "base_size": 26,
+      "primitive_polynomial": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "primitive_polynomial_search_trials": 3127,
+      "counts": {
+        "endpoint_collision_right": 533,
+        "endpoint_collision_left": 512,
+        "no_orientation_accepted": 512
+      }
+    },
+    {
+      "k": 27,
+      "D": 747,
+      "reference_D": 553,
+      "samples": 50,
+      "attempts": 683,
+      "attempts_per_success": 13.66,
+      "modulus": 728,
+      "base_size": 27,
+      "primitive_polynomial": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "primitive_polynomial_search_trials": 245,
+      "counts": {
+        "endpoint_collision_right": 657,
+        "endpoint_collision_left": 633,
+        "no_orientation_accepted": 633
+      }
+    }
+  ]
+}

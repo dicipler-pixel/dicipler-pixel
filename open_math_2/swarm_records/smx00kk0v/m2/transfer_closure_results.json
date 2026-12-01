@@ -1,0 +1,558 @@
+[
+  {
+    "name": "6_latest_m0",
+    "target_k": 6,
+    "target_D": 16,
+    "sources": [
+      5
+    ],
+    "kind": "latest",
+    "map": "diameter_nearest_half_up",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/6_latest_m0.txt",
+    "atoms": 0,
+    "min_score": "0",
+    "nonpositive_atoms": 0,
+    "argmin": "",
+    "first_bad": ""
+  },
+  {
+    "name": "6_latest_m1",
+    "target_k": 6,
+    "target_D": 16,
+    "sources": [
+      5
+    ],
+    "kind": "latest",
+    "map": "left_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/6_latest_m1.txt",
+    "atoms": 0,
+    "min_score": "0",
+    "nonpositive_atoms": 0,
+    "argmin": "",
+    "first_bad": ""
+  },
+  {
+    "name": "6_latest_m2",
+    "target_k": 6,
+    "target_D": 16,
+    "sources": [
+      5
+    ],
+    "kind": "latest",
+    "map": "right_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/6_latest_m2.txt",
+    "atoms": 0,
+    "min_score": "0",
+    "nonpositive_atoms": 0,
+    "argmin": "",
+    "first_bad": ""
+  },
+  {
+    "name": "6_latest_m3",
+    "target_k": 6,
+    "target_D": 16,
+    "sources": [
+      5
+    ],
+    "kind": "latest",
+    "map": "unit_diameter_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/6_latest_m3.txt",
+    "atoms": 0,
+    "min_score": "0",
+    "nonpositive_atoms": 0,
+    "argmin": "",
+    "first_bad": ""
+  },
+  {
+    "name": "7_latest_m0",
+    "target_k": 7,
+    "target_D": 24,
+    "sources": [
+      6
+    ],
+    "kind": "latest",
+    "map": "diameter_nearest_half_up",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/7_latest_m0.txt",
+    "atoms": 1828,
+    "min_score": "0",
+    "nonpositive_atoms": 1828,
+    "argmin": "0,1,3,7,11,15,24,",
+    "first_bad": "0,1,3,7,11,15,24,"
+  },
+  {
+    "name": "7_latest_m1",
+    "target_k": 7,
+    "target_D": 24,
+    "sources": [
+      6
+    ],
+    "kind": "latest",
+    "map": "left_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/7_latest_m1.txt",
+    "atoms": 1828,
+    "min_score": "0",
+    "nonpositive_atoms": 1828,
+    "argmin": "0,1,3,7,11,15,24,",
+    "first_bad": "0,1,3,7,11,15,24,"
+  },
+  {
+    "name": "7_latest_m2",
+    "target_k": 7,
+    "target_D": 24,
+    "sources": [
+      6
+    ],
+    "kind": "latest",
+    "map": "right_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/7_latest_m2.txt",
+    "atoms": 1828,
+    "min_score": "0",
+    "nonpositive_atoms": 1828,
+    "argmin": "0,1,3,7,11,15,24,",
+    "first_bad": "0,1,3,7,11,15,24,"
+  },
+  {
+    "name": "7_latest_m3",
+    "target_k": 7,
+    "target_D": 24,
+    "sources": [
+      6
+    ],
+    "kind": "latest",
+    "map": "unit_diameter_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/7_latest_m3.txt",
+    "atoms": 1828,
+    "min_score": "0",
+    "nonpositive_atoms": 1828,
+    "argmin": "0,1,3,7,11,15,24,",
+    "first_bad": "0,1,3,7,11,15,24,"
+  },
+  {
+    "name": "7_uniform_m0",
+    "target_k": 7,
+    "target_D": 24,
+    "sources": [
+      5
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "diameter_nearest_half_up",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/7_uniform_m0.txt",
+    "atoms": 1828,
+    "min_score": "-4891",
+    "nonpositive_atoms": 948,
+    "argmin": "0,1,8,11,15,21,24,",
+    "first_bad": "0,1,3,7,11,15,24,"
+  },
+  {
+    "name": "7_uniform_m1",
+    "target_k": 7,
+    "target_D": 24,
+    "sources": [
+      5
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "left_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/7_uniform_m1.txt",
+    "atoms": 1828,
+    "min_score": "-4239",
+    "nonpositive_atoms": 596,
+    "argmin": "0,3,7,11,15,19,24,",
+    "first_bad": "0,1,3,7,11,16,24,"
+  },
+  {
+    "name": "7_uniform_m2",
+    "target_k": 7,
+    "target_D": 24,
+    "sources": [
+      5
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "right_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/7_uniform_m2.txt",
+    "atoms": 1828,
+    "min_score": "-7173",
+    "nonpositive_atoms": 1406,
+    "argmin": "0,6,7,10,11,12,24,",
+    "first_bad": "0,1,3,7,11,15,24,"
+  },
+  {
+    "name": "7_uniform_m3",
+    "target_k": 7,
+    "target_D": 24,
+    "sources": [
+      5
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "unit_diameter_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/7_uniform_m3.txt",
+    "atoms": 1828,
+    "min_score": "-6195",
+    "nonpositive_atoms": 740,
+    "argmin": "0,3,8,14,17,19,24,",
+    "first_bad": "0,1,3,8,13,17,24,"
+  },
+  {
+    "name": "8_latest_m0",
+    "target_k": 8,
+    "target_D": 33,
+    "sources": [
+      7
+    ],
+    "kind": "latest",
+    "map": "diameter_nearest_half_up",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/8_latest_m0.txt",
+    "atoms": 30924,
+    "min_score": "-2349",
+    "nonpositive_atoms": 4702,
+    "argmin": "0,2,4,17,19,22,24,33,",
+    "first_bad": "0,1,3,7,11,15,21,33,"
+  },
+  {
+    "name": "8_latest_m1",
+    "target_k": 8,
+    "target_D": 33,
+    "sources": [
+      7
+    ],
+    "kind": "latest",
+    "map": "left_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/8_latest_m1.txt",
+    "atoms": 30924,
+    "min_score": "-1577",
+    "nonpositive_atoms": 1658,
+    "argmin": "0,2,4,7,25,27,30,33,",
+    "first_bad": "0,1,4,7,10,28,30,33,"
+  },
+  {
+    "name": "8_latest_m2",
+    "target_k": 8,
+    "target_D": 33,
+    "sources": [
+      7
+    ],
+    "kind": "latest",
+    "map": "right_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/8_latest_m2.txt",
+    "atoms": 30924,
+    "min_score": "-5819",
+    "nonpositive_atoms": 19112,
+    "argmin": "0,4,5,8,26,27,29,33,",
+    "first_bad": "0,1,3,7,11,15,20,33,"
+  },
+  {
+    "name": "8_latest_m3",
+    "target_k": 8,
+    "target_D": 33,
+    "sources": [
+      7
+    ],
+    "kind": "latest",
+    "map": "unit_diameter_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/8_latest_m3.txt",
+    "atoms": 30924,
+    "min_score": "-2860",
+    "nonpositive_atoms": 5106,
+    "argmin": "0,5,8,11,21,24,27,33,",
+    "first_bad": "0,1,3,7,11,21,27,33,"
+  },
+  {
+    "name": "8_uniform_m0",
+    "target_k": 8,
+    "target_D": 33,
+    "sources": [
+      5,
+      7
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "diameter_nearest_half_up",
+    "integer_scales": [
+      10007,
+      8477
+    ],
+    "certificate": "transfers/8_uniform_m0.txt",
+    "atoms": 30924,
+    "min_score": "-74563393",
+    "nonpositive_atoms": 9260,
+    "argmin": "0,1,6,15,20,29,31,33,",
+    "first_bad": "0,1,3,7,11,15,19,33,"
+  },
+  {
+    "name": "8_uniform_m1",
+    "target_k": 8,
+    "target_D": 33,
+    "sources": [
+      5,
+      7
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "left_offset",
+    "integer_scales": [
+      10007,
+      8477
+    ],
+    "certificate": "transfers/8_uniform_m1.txt",
+    "atoms": 30924,
+    "min_score": "-59508241",
+    "nonpositive_atoms": 5816,
+    "argmin": "0,5,10,14,18,22,26,33,",
+    "first_bad": "0,1,3,7,15,23,28,33,"
+  },
+  {
+    "name": "8_uniform_m2",
+    "target_k": 8,
+    "target_D": 33,
+    "sources": [
+      5,
+      7
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "right_offset",
+    "integer_scales": [
+      10007,
+      8477
+    ],
+    "certificate": "transfers/8_uniform_m2.txt",
+    "atoms": 30924,
+    "min_score": "-100664375",
+    "nonpositive_atoms": 28960,
+    "argmin": "0,6,10,11,12,13,14,33,",
+    "first_bad": "0,1,3,7,11,15,19,33,"
+  },
+  {
+    "name": "8_uniform_m3",
+    "target_k": 8,
+    "target_D": 33,
+    "sources": [
+      5,
+      7
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "unit_diameter_offset",
+    "integer_scales": [
+      10007,
+      8477
+    ],
+    "certificate": "transfers/8_uniform_m3.txt",
+    "atoms": 30924,
+    "min_score": "-93463014",
+    "nonpositive_atoms": 9754,
+    "argmin": "0,4,7,10,21,24,27,33,",
+    "first_bad": "0,1,3,7,11,21,27,33,"
+  },
+  {
+    "name": "9_latest_m0",
+    "target_k": 9,
+    "target_D": 43,
+    "sources": [
+      8
+    ],
+    "kind": "latest",
+    "map": "diameter_nearest_half_up",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/9_latest_m0.txt",
+    "atoms": 419626,
+    "min_score": "-1762",
+    "nonpositive_atoms": 40066,
+    "argmin": "0,2,4,15,24,26,35,37,43,",
+    "first_bad": "0,1,3,7,11,16,31,37,43,"
+  },
+  {
+    "name": "9_latest_m1",
+    "target_k": 9,
+    "target_D": 43,
+    "sources": [
+      8
+    ],
+    "kind": "latest",
+    "map": "left_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/9_latest_m1.txt",
+    "atoms": 419626,
+    "min_score": "-1824",
+    "nonpositive_atoms": 14928,
+    "argmin": "0,6,9,11,12,14,16,19,43,",
+    "first_bad": "0,1,3,15,21,26,35,39,43,"
+  },
+  {
+    "name": "9_latest_m2",
+    "target_k": 9,
+    "target_D": 43,
+    "sources": [
+      8
+    ],
+    "kind": "latest",
+    "map": "right_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/9_latest_m2.txt",
+    "atoms": 419626,
+    "min_score": "-7899",
+    "nonpositive_atoms": 233696,
+    "argmin": "0,5,6,7,33,34,35,38,43,",
+    "first_bad": "0,1,3,7,11,15,19,33,43,"
+  },
+  {
+    "name": "9_latest_m3",
+    "target_k": 9,
+    "target_D": 43,
+    "sources": [
+      8
+    ],
+    "kind": "latest",
+    "map": "unit_diameter_offset",
+    "integer_scales": [
+      1
+    ],
+    "certificate": "transfers/9_latest_m3.txt",
+    "atoms": 419626,
+    "min_score": "-1726",
+    "nonpositive_atoms": 37736,
+    "argmin": "0,2,5,13,16,36,37,40,43,",
+    "first_bad": "0,1,3,7,11,15,20,24,43,"
+  },
+  {
+    "name": "9_uniform_m0",
+    "target_k": 9,
+    "target_D": 43,
+    "sources": [
+      5,
+      7,
+      8
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "diameter_nearest_half_up",
+    "integer_scales": [
+      100090014,
+      84786954,
+      84829339
+    ],
+    "certificate": "transfers/9_uniform_m0.txt",
+    "atoms": 419626,
+    "min_score": "-853942349252",
+    "nonpositive_atoms": 106294,
+    "argmin": "0,2,5,8,23,26,29,41,43,",
+    "first_bad": "0,1,3,7,11,19,29,35,43,"
+  },
+  {
+    "name": "9_uniform_m1",
+    "target_k": 9,
+    "target_D": 43,
+    "sources": [
+      5,
+      7,
+      8
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "left_offset",
+    "integer_scales": [
+      100090014,
+      84786954,
+      84829339
+    ],
+    "certificate": "transfers/9_uniform_m1.txt",
+    "atoms": 419626,
+    "min_score": "-1066180241724",
+    "nonpositive_atoms": 76832,
+    "argmin": "0,7,9,12,14,15,17,20,43,",
+    "first_bad": "0,1,3,7,11,15,20,25,43,"
+  },
+  {
+    "name": "9_uniform_m2",
+    "target_k": 9,
+    "target_D": 43,
+    "sources": [
+      5,
+      7,
+      8
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "right_offset",
+    "integer_scales": [
+      100090014,
+      84786954,
+      84829339
+    ],
+    "certificate": "transfers/9_uniform_m2.txt",
+    "atoms": 419626,
+    "min_score": "-1606951677114",
+    "nonpositive_atoms": 409916,
+    "argmin": "0,10,11,12,13,14,16,17,43,",
+    "first_bad": "0,1,3,7,11,15,19,23,43,"
+  },
+  {
+    "name": "9_uniform_m3",
+    "target_k": 9,
+    "target_D": 43,
+    "sources": [
+      5,
+      7,
+      8
+    ],
+    "kind": "uniform_total_weight_one",
+    "map": "unit_diameter_offset",
+    "integer_scales": [
+      100090014,
+      84786954,
+      84829339
+    ],
+    "certificate": "transfers/9_uniform_m3.txt",
+    "atoms": 419626,
+    "min_score": "-1022577897520",
+    "nonpositive_atoms": 107194,
+    "argmin": "0,2,9,13,20,24,31,35,43,",
+    "first_bad": "0,1,3,7,11,15,24,33,43,"
+  }
+]

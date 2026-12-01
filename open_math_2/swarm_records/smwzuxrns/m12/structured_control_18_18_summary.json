@@ -1,0 +1,47 @@
+{
+  "grade": "COMPUTATION: construction-conditioned random samples",
+  "distribution_warning": "Not uniform over Sidon rulers; finite-field subset/cut/endpoint ensemble",
+  "samples_per_k": 20,
+  "seed_scheme": "seed + 1000003*k",
+  "seed": 7712026,
+  "max_attempts": 200000,
+  "seconds": 0.818429708480835,
+  "rows": [
+    {
+      "k": 18,
+      "D": 292,
+      "reference_D": 216,
+      "samples": 20,
+      "attempts": 10362,
+      "attempts_per_success": 518.1,
+      "families": [
+        {
+          "name": "Singer",
+          "modulus": 307,
+          "base_size": 18,
+          "polynomial_or_CRT": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "primitive_polynomial_search_trials": 581
+        },
+        {
+          "name": "Ruzsa_CRT_p19",
+          "modulus": 342,
+          "base_size": 18,
+          "polynomial_or_CRT": "CRT with primitive root 2",
+          "primitive_polynomial_search_trials": null
+        }
+      ],
+      "counts": {
+        "base_diameter_not_below_D": 4807,
+        "endpoint_collision_right": 5542,
+        "endpoint_collision_left": 5532,
+        "no_orientation_accepted": 5535,
+        "duplicate_final_ruler": 6
+      }
+    }
+  ]
+}

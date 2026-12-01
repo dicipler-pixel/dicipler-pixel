@@ -1,0 +1,29 @@
+{
+  "q": 64,
+  "v": 4161,
+  "k": 65,
+  "phi_v": 2592,
+  "multiplier_q_order_mod_v": 3,
+  "distinct_multiplier_cosets": 864,
+  "raw_units": 2592,
+  "starts": 4161,
+  "raw_windows_per_L": 10785312,
+  "primitive_polynomial": "x^18 + x^5 + x^2 + x + 1",
+  "trace_definition": "Tr_{2^18/2^6}(x)=x+x^64+x^4096",
+  "singer_definition": "D={i mod 4161: Tr(alpha^i)=0}, alpha=x mod primitive_polynomial",
+  "window_definition": "occ(U,a,L)=#{x in UD: (x-a) mod 4161 < L}; 1<=L<=4161",
+  "N_j_definition": "#{(U,a): gcd(U,4161)=1, 0<=a<4161, occ(U,a,L)=j}",
+  "raw_equals_three_times_reduced": true,
+  "largest_L_with_an_empty_window": 567,
+  "largest_forward_gap_G": 568,
+  "N0_at_L_567": 36,
+  "N0_at_L_568": 0,
+  "sum_L_N0": 666072828,
+  "checks": {
+    "planar_ordered_differences": 4160,
+    "qD_equals_D": true,
+    "all_4161_row_totals_and_first_and_second_factorial_moments": true,
+    "unreduced_all_2592_units_at_sample_L": [1,2,3,17,63,64,65,127,128,266,267,268,269,511,566,567,568,569,4160,4161],
+    "explicit_wrap_window_checks": true
+  }
+}

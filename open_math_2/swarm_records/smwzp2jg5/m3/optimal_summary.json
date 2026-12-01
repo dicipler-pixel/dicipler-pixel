@@ -1,0 +1,1075 @@
+[
+  {
+    "family": "optimal",
+    "k": 17,
+    "D": 199,
+    "marks": [
+      0,
+      5,
+      7,
+      17,
+      52,
+      56,
+      67,
+      80,
+      81,
+      100,
+      122,
+      138,
+      159,
+      165,
+      168,
+      191,
+      199
+    ],
+    "OEIS_b_file_line": 16,
+    "Sidon_verified": true,
+    "distinct_differences": 136,
+    "matrix_crosschecked_widths": 200,
+    "max_X": {
+      "exact": "9839/408",
+      "numerator": 9839,
+      "denominator": 408
+    },
+    "argmax_w_all": [
+      10
+    ],
+    "argmax_w": 10,
+    "max_X_Q": 30,
+    "max_X_floor": "2401/408",
+    "min_X": {
+      "exact": "-37372018/3",
+      "numerator": -37372018,
+      "denominator": 3
+    },
+    "max_Q": 13872,
+    "argmax_Q_w": 200,
+    "max_floor": {
+      "exact": "37413634/3",
+      "numerator": 37413634,
+      "denominator": 3
+    },
+    "argmax_floor_w": 200,
+    "positive_X_widths": 14,
+    "zero_X_widths": 1,
+    "negative_X_widths": 185,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 99,
+        "Q": 1164,
+        "S": 12335,
+        "X": {
+          "exact": "-151677313/408",
+          "numerator": -151677313,
+          "denominator": 408
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 70,
+        "Q": 450,
+        "S": 4797,
+        "X": {
+          "exact": "-7609203/136",
+          "numerator": -7609203,
+          "denominator": 136
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 35,
+        "Q": 174,
+        "S": 853,
+        "X": {
+          "exact": "-656617/408",
+          "numerator": -656617,
+          "denominator": 408
+        }
+      },
+      "ceil_D_over_2_extra_for_odd_D": {
+        "w": 100,
+        "Q": 1246,
+        "S": 12666,
+        "X": {
+          "exact": "-13326599/34",
+          "numerator": -13326599,
+          "denominator": 34
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k17.json"
+  },
+  {
+    "family": "optimal",
+    "k": 18,
+    "D": 216,
+    "marks": [
+      0,
+      2,
+      10,
+      22,
+      53,
+      56,
+      82,
+      83,
+      89,
+      98,
+      130,
+      148,
+      153,
+      167,
+      188,
+      192,
+      205,
+      216
+    ],
+    "OEIS_b_file_line": 17,
+    "Sidon_verified": true,
+    "distinct_differences": 153,
+    "matrix_crosschecked_widths": 217,
+    "max_X": {
+      "exact": "6644/323",
+      "numerator": 6644,
+      "denominator": 323
+    },
+    "argmax_w_all": [
+      11
+    ],
+    "argmax_w": 11,
+    "max_X_Q": 28,
+    "max_X_floor": "2400/323",
+    "min_X": {
+      "exact": "-5689533120/323",
+      "numerator": -5689533120,
+      "denominator": 323
+    },
+    "max_Q": 17442,
+    "argmax_Q_w": 217,
+    "max_floor": {
+      "exact": "5695166886/323",
+      "numerator": 5695166886,
+      "denominator": 323
+    },
+    "argmax_floor_w": 217,
+    "positive_X_widths": 14,
+    "zero_X_widths": 1,
+    "negative_X_widths": 202,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 108,
+        "Q": 1588,
+        "S": 16224,
+        "X": {
+          "exact": "-174965860/323",
+          "numerator": -174965860,
+          "denominator": 323
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 76,
+        "Q": 480,
+        "S": 6194,
+        "X": {
+          "exact": "-4014008/51",
+          "numerator": -4014008,
+          "denominator": 51
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 38,
+        "Q": 146,
+        "S": 1042,
+        "X": {
+          "exact": "-2030054/969",
+          "numerator": -2030054,
+          "denominator": 969
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k18.json"
+  },
+  {
+    "family": "optimal",
+    "k": 19,
+    "D": 246,
+    "marks": [
+      0,
+      1,
+      6,
+      25,
+      32,
+      72,
+      100,
+      108,
+      120,
+      130,
+      153,
+      169,
+      187,
+      190,
+      204,
+      231,
+      233,
+      242,
+      246
+    ],
+    "OEIS_b_file_line": 18,
+    "Sidon_verified": true,
+    "distinct_differences": 171,
+    "matrix_crosschecked_widths": 247,
+    "max_X": {
+      "exact": "1346/57",
+      "numerator": 1346,
+      "denominator": 57
+    },
+    "argmax_w_all": [
+      16
+    ],
+    "argmax_w": 16,
+    "max_X_Q": 58,
+    "max_X_floor": "1960/57",
+    "min_X": {
+      "exact": "-47166645/2",
+      "numerator": -47166645,
+      "denominator": 2
+    },
+    "max_Q": 21660,
+    "argmax_Q_w": 247,
+    "max_floor": {
+      "exact": "47209965/2",
+      "numerator": 47209965,
+      "denominator": 2
+    },
+    "argmax_floor_w": 247,
+    "positive_X_widths": 17,
+    "zero_X_widths": 1,
+    "negative_X_widths": 229,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 123,
+        "Q": 1928,
+        "S": 20211,
+        "X": {
+          "exact": "-135795187/190",
+          "numerator": -135795187,
+          "denominator": 190
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 82,
+        "Q": 630,
+        "S": 7003,
+        "X": {
+          "exact": "-48682909/570",
+          "numerator": -48682909,
+          "denominator": 570
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 41,
+        "Q": 174,
+        "S": 1242,
+        "X": {
+          "exact": "-240564/95",
+          "numerator": -240564,
+          "denominator": 95
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k19.json"
+  },
+  {
+    "family": "optimal",
+    "k": 20,
+    "D": 283,
+    "marks": [
+      0,
+      1,
+      8,
+      11,
+      68,
+      77,
+      94,
+      116,
+      121,
+      156,
+      158,
+      179,
+      194,
+      208,
+      212,
+      228,
+      240,
+      253,
+      259,
+      283
+    ],
+    "OEIS_b_file_line": 19,
+    "Sidon_verified": true,
+    "distinct_differences": 190,
+    "matrix_crosschecked_widths": 284,
+    "max_X": {
+      "exact": "27774/665",
+      "numerator": 27774,
+      "denominator": 665
+    },
+    "argmax_w_all": [
+      12
+    ],
+    "argmax_w": 12,
+    "max_X_Q": 50,
+    "max_X_floor": "5476/665",
+    "min_X": {
+      "exact": "-5788708680/133",
+      "numerator": -5788708680,
+      "denominator": 133
+    },
+    "max_Q": 26600,
+    "argmax_Q_w": 284,
+    "max_floor": {
+      "exact": "5792246480/133",
+      "numerator": 5792246480,
+      "denominator": 133
+    },
+    "argmax_floor_w": 284,
+    "positive_X_widths": 16,
+    "zero_X_widths": 1,
+    "negative_X_widths": 267,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 141,
+        "Q": 3070,
+        "S": 30825,
+        "X": {
+          "exact": "-189627815/133",
+          "numerator": -189627815,
+          "denominator": 133
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 89,
+        "Q": 656,
+        "S": 8991,
+        "X": {
+          "exact": "-80401841/665",
+          "numerator": -80401841,
+          "denominator": 665
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 44,
+        "Q": 92,
+        "S": 1417,
+        "X": {
+          "exact": "-1946709/665",
+          "numerator": -1946709,
+          "denominator": 665
+        }
+      },
+      "ceil_D_over_2_extra_for_odd_D": {
+        "w": 142,
+        "Q": 3070,
+        "S": 31390,
+        "X": {
+          "exact": "-196658110/133",
+          "numerator": -196658110,
+          "denominator": 133
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k20.json"
+  },
+  {
+    "family": "optimal",
+    "k": 21,
+    "D": 333,
+    "marks": [
+      0,
+      2,
+      24,
+      56,
+      77,
+      82,
+      83,
+      95,
+      129,
+      144,
+      179,
+      186,
+      195,
+      255,
+      265,
+      285,
+      293,
+      296,
+      310,
+      329,
+      333
+    ],
+    "OEIS_b_file_line": 20,
+    "Sidon_verified": true,
+    "distinct_differences": 210,
+    "matrix_crosschecked_widths": 334,
+    "max_X": {
+      "exact": "19311/770",
+      "numerator": 19311,
+      "denominator": 770
+    },
+    "argmax_w_all": [
+      12
+    ],
+    "argmax_w": 12,
+    "max_X_Q": 32,
+    "max_X_floor": "5329/770",
+    "min_X": {
+      "exact": "-3510456194/55",
+      "numerator": -3510456194,
+      "denominator": 55
+    },
+    "max_Q": 32340,
+    "argmax_Q_w": 334,
+    "max_floor": {
+      "exact": "3512234894/55",
+      "numerator": 3512234894,
+      "denominator": 55
+    },
+    "argmax_floor_w": 334,
+    "positive_X_widths": 19,
+    "zero_X_widths": 1,
+    "negative_X_widths": 314,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 166,
+        "Q": 2860,
+        "S": 39030,
+        "X": {
+          "exact": "-152113870/77",
+          "numerator": -152113870,
+          "denominator": 77
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 96,
+        "Q": 1070,
+        "S": 9837,
+        "X": {
+          "exact": "-95942669/770",
+          "numerator": -95942669,
+          "denominator": 770
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 48,
+        "Q": 240,
+        "S": 1756,
+        "X": {
+          "exact": "-1449368/385",
+          "numerator": -1449368,
+          "denominator": 385
+        }
+      },
+      "ceil_D_over_2_extra_for_odd_D": {
+        "w": 167,
+        "Q": 2964,
+        "S": 39608,
+        "X": {
+          "exact": "-783255692/385",
+          "numerator": -783255692,
+          "denominator": 385
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k21.json"
+  },
+  {
+    "family": "optimal",
+    "k": 22,
+    "D": 356,
+    "marks": [
+      0,
+      1,
+      9,
+      14,
+      43,
+      70,
+      106,
+      122,
+      124,
+      128,
+      159,
+      179,
+      204,
+      223,
+      253,
+      263,
+      270,
+      291,
+      330,
+      341,
+      353,
+      356
+    ],
+    "OEIS_b_file_line": 21,
+    "Sidon_verified": true,
+    "distinct_differences": 231,
+    "matrix_crosschecked_widths": 357,
+    "max_X": {
+      "exact": "71294/1771",
+      "numerator": 71294,
+      "denominator": 1771
+    },
+    "argmax_w_all": [
+      16
+    ],
+    "argmax_w": 16,
+    "max_X_Q": 64,
+    "max_X_floor": "42050/1771",
+    "min_X": {
+      "exact": "-13126024846/161",
+      "numerator": -13126024846,
+      "denominator": 161
+    },
+    "max_Q": 38962,
+    "argmax_Q_w": 357,
+    "max_floor": {
+      "exact": "13132297728/161",
+      "numerator": 13132297728,
+      "denominator": 161
+    },
+    "argmax_floor_w": 357,
+    "positive_X_widths": 19,
+    "zero_X_widths": 1,
+    "negative_X_widths": 337,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 178,
+        "Q": 3168,
+        "S": 47001,
+        "X": {
+          "exact": "-4412577474/1771",
+          "numerator": -4412577474,
+          "denominator": 1771
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 103,
+        "Q": 576,
+        "S": 10359,
+        "X": {
+          "exact": "-213597666/1771",
+          "numerator": -213597666,
+          "denominator": 1771
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 51,
+        "Q": 188,
+        "S": 1818,
+        "X": {
+          "exact": "-6277300/1771",
+          "numerator": -6277300,
+          "denominator": 1771
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k22.json"
+  },
+  {
+    "family": "optimal",
+    "k": 23,
+    "D": 372,
+    "marks": [
+      0,
+      3,
+      7,
+      17,
+      61,
+      66,
+      91,
+      99,
+      114,
+      159,
+      171,
+      199,
+      200,
+      226,
+      235,
+      246,
+      277,
+      316,
+      329,
+      348,
+      350,
+      366,
+      372
+    ],
+    "OEIS_b_file_line": 22,
+    "Sidon_verified": true,
+    "distinct_differences": 253,
+    "matrix_crosschecked_widths": 373,
+    "max_X": {
+      "exact": "6437/253",
+      "numerator": 6437,
+      "denominator": 253
+    },
+    "argmax_w_all": [
+      18
+    ],
+    "argmax_w": 18,
+    "max_X_Q": 54,
+    "max_X_floor": "7225/253",
+    "min_X": {
+      "exact": "-4471884319/44",
+      "numerator": -4471884319,
+      "denominator": 44
+    },
+    "max_Q": 46552,
+    "argmax_Q_w": 373,
+    "max_floor": {
+      "exact": "4473932607/44",
+      "numerator": 4473932607,
+      "denominator": 44
+    },
+    "argmax_floor_w": 373,
+    "positive_X_widths": 20,
+    "zero_X_widths": 1,
+    "negative_X_widths": 352,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 186,
+        "Q": 3962,
+        "S": 55623,
+        "X": {
+          "exact": "-3089908585/1012",
+          "numerator": -3089908585,
+          "denominator": 1012
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 110,
+        "Q": 768,
+        "S": 13409,
+        "X": {
+          "exact": "-707605/4",
+          "numerator": -707605,
+          "denominator": 4
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 55,
+        "Q": 270,
+        "S": 2364,
+        "X": {
+          "exact": "-1328814/253",
+          "numerator": -1328814,
+          "denominator": 253
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k23.json"
+  },
+  {
+    "family": "optimal",
+    "k": 24,
+    "D": 425,
+    "marks": [
+      0,
+      9,
+      33,
+      37,
+      38,
+      97,
+      122,
+      129,
+      140,
+      142,
+      152,
+      191,
+      205,
+      208,
+      252,
+      278,
+      286,
+      326,
+      332,
+      353,
+      368,
+      384,
+      403,
+      425
+    ],
+    "OEIS_b_file_line": 23,
+    "Sidon_verified": true,
+    "distinct_differences": 276,
+    "matrix_crosschecked_widths": 426,
+    "max_X": {
+      "exact": "26931/1150",
+      "numerator": 26931,
+      "denominator": 1150
+    },
+    "argmax_w_all": [
+      13
+    ],
+    "argmax_w": 13,
+    "max_X_Q": 30,
+    "max_X_floor": "7569/1150",
+    "min_X": {
+      "exact": "-4194743232/23",
+      "numerator": -4194743232,
+      "denominator": 23
+    },
+    "max_Q": 55200,
+    "argmax_Q_w": 426,
+    "max_floor": {
+      "exact": "4196012832/23",
+      "numerator": 4196012832,
+      "denominator": 23
+    },
+    "argmax_floor_w": 426,
+    "positive_X_widths": 20,
+    "zero_X_widths": 1,
+    "negative_X_widths": 405,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 212,
+        "Q": 5968,
+        "S": 82306,
+        "X": {
+          "exact": "-3383707218/575",
+          "numerator": -3383707218,
+          "denominator": 575
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 117,
+        "Q": 1032,
+        "S": 16460,
+        "X": {
+          "exact": "-5394896/23",
+          "numerator": -5394896,
+          "denominator": 23
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 58,
+        "Q": 312,
+        "S": 2709,
+        "X": {
+          "exact": "-6979881/1150",
+          "numerator": -6979881,
+          "denominator": 1150
+        }
+      },
+      "ceil_D_over_2_extra_for_odd_D": {
+        "w": 213,
+        "Q": 6146,
+        "S": 83337,
+        "X": {
+          "exact": "-6937987669/1150",
+          "numerator": -6937987669,
+          "denominator": 1150
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k24.json"
+  },
+  {
+    "family": "optimal",
+    "k": 25,
+    "D": 480,
+    "marks": [
+      0,
+      12,
+      29,
+      39,
+      72,
+      91,
+      146,
+      157,
+      160,
+      161,
+      166,
+      191,
+      207,
+      214,
+      258,
+      290,
+      316,
+      354,
+      372,
+      394,
+      396,
+      431,
+      459,
+      467,
+      480
+    ],
+    "OEIS_b_file_line": 24,
+    "Sidon_verified": true,
+    "distinct_differences": 300,
+    "matrix_crosschecked_widths": 481,
+    "max_X": {
+      "exact": "15664/325",
+      "numerator": 15664,
+      "denominator": 325
+    },
+    "argmax_w_all": [
+      21
+    ],
+    "argmax_w": 21,
+    "max_X_Q": 112,
+    "max_X_floor": "20736/325",
+    "min_X": {
+      "exact": "-13405102025/52",
+      "numerator": -13405102025,
+      "denominator": 52
+    },
+    "max_Q": 65000,
+    "argmax_Q_w": 481,
+    "max_floor": {
+      "exact": "13408482025/52",
+      "numerator": 13408482025,
+      "denominator": 52
+    },
+    "argmax_floor_w": 481,
+    "positive_X_widths": 23,
+    "zero_X_widths": 1,
+    "negative_X_widths": 457,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 240,
+        "Q": 7068,
+        "S": 106012,
+        "X": {
+          "exact": "-2807338936/325",
+          "numerator": -2807338936,
+          "denominator": 325
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 125,
+        "Q": 1174,
+        "S": 18846,
+        "X": {
+          "exact": "-88411379/325",
+          "numerator": -88411379,
+          "denominator": 325
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 62,
+        "Q": 558,
+        "S": 3319,
+        "X": {
+          "exact": "-10290361/1300",
+          "numerator": -10290361,
+          "denominator": 1300
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k25.json"
+  },
+  {
+    "family": "optimal",
+    "k": 26,
+    "D": 492,
+    "marks": [
+      0,
+      1,
+      33,
+      83,
+      104,
+      110,
+      124,
+      163,
+      185,
+      200,
+      203,
+      249,
+      251,
+      258,
+      314,
+      318,
+      343,
+      356,
+      386,
+      430,
+      440,
+      456,
+      464,
+      475,
+      487,
+      492
+    ],
+    "OEIS_b_file_line": 25,
+    "Sidon_verified": true,
+    "distinct_differences": 325,
+    "matrix_crosschecked_widths": 493,
+    "max_X": {
+      "exact": "7728/325",
+      "numerator": 7728,
+      "denominator": 325
+    },
+    "argmax_w_all": [
+      11
+    ],
+    "argmax_w": 11,
+    "max_X_Q": 26,
+    "max_X_floor": "722/325",
+    "min_X": {
+      "exact": "-7290981854/25",
+      "numerator": -7290981854,
+      "denominator": 25
+    },
+    "max_Q": 76050,
+    "argmax_Q_w": 493,
+    "max_floor": {
+      "exact": "7292883104/25",
+      "numerator": 7292883104,
+      "denominator": 25
+    },
+    "argmax_floor_w": 493,
+    "positive_X_widths": 21,
+    "zero_X_widths": 1,
+    "negative_X_widths": 471,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 246,
+        "Q": 7626,
+        "S": 115813,
+        "X": {
+          "exact": "-26802995888/2925",
+          "numerator": -26802995888,
+          "denominator": 2925
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 132,
+        "Q": 874,
+        "S": 21442,
+        "X": {
+          "exact": "-916962278/2925",
+          "numerator": -916962278,
+          "denominator": 2925
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 66,
+        "Q": 446,
+        "S": 3620,
+        "X": {
+          "exact": "-996170/117",
+          "numerator": -996170,
+          "denominator": 117
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k26.json"
+  },
+  {
+    "family": "optimal",
+    "k": 27,
+    "D": 553,
+    "marks": [
+      0,
+      3,
+      15,
+      41,
+      66,
+      95,
+      97,
+      106,
+      142,
+      152,
+      220,
+      221,
+      225,
+      242,
+      295,
+      330,
+      338,
+      354,
+      382,
+      388,
+      402,
+      415,
+      486,
+      504,
+      523,
+      546,
+      553
+    ],
+    "OEIS_b_file_line": 26,
+    "Sidon_verified": true,
+    "distinct_differences": 351,
+    "matrix_crosschecked_widths": 554,
+    "max_X": {
+      "exact": "53303/1638",
+      "numerator": 53303,
+      "denominator": 1638
+    },
+    "argmax_w_all": [
+      16
+    ],
+    "argmax_w": 16,
+    "max_X_Q": 44,
+    "max_X_floor": "18769/1638",
+    "min_X": {
+      "exact": "-37614390300/91",
+      "numerator": -37614390300,
+      "denominator": 91
+    },
+    "max_Q": 88452,
+    "argmax_Q_w": 554,
+    "max_floor": {
+      "exact": "37622439432/91",
+      "numerator": 37622439432,
+      "denominator": 91
+    },
+    "argmax_floor_w": 554,
+    "positive_X_widths": 24,
+    "zero_X_widths": 1,
+    "negative_X_widths": 529,
+    "natural_widths": {
+      "floor_D_over_2": {
+        "w": 276,
+        "Q": 7680,
+        "S": 146139,
+        "X": {
+          "exact": "-338794087/26",
+          "numerator": -338794087,
+          "denominator": 26
+        }
+      },
+      "floor_k_3_over_2": {
+        "w": 140,
+        "Q": 1002,
+        "S": 22907,
+        "X": {
+          "exact": "-523089373/1638",
+          "numerator": -523089373,
+          "denominator": 1638
+        }
+      },
+      "floor_k_3_over_2_over_2": {
+        "w": 70,
+        "Q": 370,
+        "S": 3817,
+        "X": {
+          "exact": "-13963429/1638",
+          "numerator": -13963429,
+          "denominator": 1638
+        }
+      },
+      "ceil_D_over_2_extra_for_odd_D": {
+        "w": 277,
+        "Q": 7656,
+        "S": 147515,
+        "X": {
+          "exact": "-21748134697/1638",
+          "numerator": -21748134697,
+          "denominator": 1638
+        }
+      }
+    },
+    "profile_file": "profiles/optimal_k27.json"
+  }
+]

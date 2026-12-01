@@ -1,0 +1,122 @@
+# Expedition E-ATLAS — complete L4 stratum audit
+
+**Member:** m4. **Direction:** d1 / stratum L4. **Coverage:** COMPLETE, all **32** nodes in `atlas_web_v5.json` with `src=L4` or `dst=L4`:
+
+`B5, B6, B14, B16, B17, B18, B21, B37, B76, B77, B80, B93, B95, B103, B106, B116, B117, B133, B138, B141, B146, B147, B151, B152, B154, B192, B197, B204, B206, B208, B209, B211`.
+
+No other Atlas cards are counted here. Grades below are those in `atlas_web_v5.json` (the simplified card JSON has `?` in that field). Nothing in this audit closes 308, 309, 310, 311, 315 or 316, changes an $h(N)$ estimate, or supplies a uniform near-extremal wall bound. Those broader questions remain **UNKNOWN**, not refuted.
+
+## Conventions and replay
+
+Sidon always means distinct **unordered sums including doubles**. For a normalized seed $A=(0,\ldots,D)$, let $\Omega_p=[-p,D+p]\cap\mathbb Z$, and let $c_j(A,\Omega)$ count feasible $j$-mark extensions, with $\operatorname{cap}(A,\Omega)=\max\{j:c_j>0\}$. Define
+$$F(A)=\{b+c-a:a,b,c\in A\}\cup\{(a+b)/2:a,b\in A,\ a+b\equiv0\pmod2\}.$$
+Then $A\cup\{x\}$ is Sidon iff $x\notin F(A)$. For the outside wall, $L_p,R_p$ are the individually legal sites on the two sides, $S=A+A$, and
+$$W_p=|\{(x,y)\in L_p\times R_p:x+y\in S\}|,\qquad M_p=((x+y\in S)_{y\in R_p})_{x\in L_p}.$$
+The ordered left/right convention counts each cross placement once. For tagged three-point readings, $\operatorname{tri}(A,u,w)=\#\{x:x,x+u,x+w\in A\}$. All arithmetic in the replay is exact integer arithmetic; normalized losses are printed as exact fractions.
+
+Run from this directory:
+```bash
+python3 replay_l4.py > replay_l4.out
+```
+The clean run completed successfully (about 0.8 s here), with no third-party dependency. `replay_l4.out` records every quoted value and ends `ALL ASSERTIONS PASSED`. Searches labelled COMPLETE below are exhaustive only in their displayed finite domains.
+
+### Computation register
+
+* **C1 — cyclic controls and windows (COMPLETE):** 312, 319 and 314 all score $240/240$ directed differences and $136/136$ unordered modular sums. On the displayed minimizing interval transports, both sides are empty at $p=10$. At $p=D$, $(|L|,|R|,W,\#\text{active sums})$ are respectively $(32,34,589,100)$, $(45,71,1699,111)$ and $(34,41,768,87)$; normalized losses are $589/1088$, $1699/3195$ and $384/697$.
+* **C2 — hard capacity pair (COMPLETE, all $2^9$ subsets per seed):** for $A=(0,2,7,18,22,31)$ and $B=(0,2,15,20,24,31)$ in $[-10,41]$, both have nine singleton candidates and the same positive-difference spectrum. Their extension polynomials are $(1,9)$ and $(1,9,1)$, so capacities are **1 and 2**; $B$'s unique maximum is $\{-6,34\}$. Their translation Gram matrices also agree for every tested shift length $m=1,\ldots,20$ (the proof below is for every $m$).
+* **C3 — sharp arity witnesses:** $A=(0,3)$, candidates $(1,7,8)$: every pair is feasible, but the triple is not, since $0+8=1+7$. $A=(0,2)$, candidates $(8,9,12,13)$: every triple is feasible, but the quadruple is not, since $8+13=9+12$.
+* **C4 — wall rank:** for $A=(0,1,4,10,12,17)$, $|A+A|=21$. At $p=17,34,35,36,51,68$, the respective $(|L|,|R|,W_p,\operatorname{rank}_{\mathbb F_2}M_p)$ are $(1,2,2,1)$, $(18,19,219,18)$, $(19,20,240,19)$, $(20,21,261,20)$, $(35,36,576,34)$, $(52,53,933,52)$. Thus $W_{35}-W_{34}=W_{36}-W_{35}=21$. An $\mathbb F_2$-full minor has odd, hence nonzero, integer determinant, so these are also lower bounds on $\operatorname{rank}_{\mathbb Q}M_p$.
+* **C5 — singleton band:** direct legality agrees with $F(A)$ throughout $[-D,2D]$. The $A$ in C4 has $|F|=49$; both C2 seeds have $|F|=66$. At $p=D,D+1,2D$, every tested seed satisfies $c_1=2p+D+1-|F|$. Despite equal $|F|$, the C2 seeds have $W_{62}=575$ and $589$, with successive values $596,617$ and $610,631$ at $p=63,64$.
+* **C6 — census (COMPLETE):** all 66,457 endpoint/reflection-normalized six-mark rulers with $15\le D\le40$, giving 66,426 positive-difference classes and 31 homometric two-ruler families. Full sum sets separate **31/31** pairs, and the exact recursion below reconstructs **62/62** rulers. Four frozen cubic probes split 14/14 training pairs ($D\le30$) but only **3/17** held-out pairs. On the C2 pair, the first separating probe is $(u,w)=(2,7)$, with responses $(0,1)$ versus $(0,0)$.
+* **C7 — additive gauge:** on valid 312 and its invalid mutant with 27 replaced by 28, the cyclic scores are respectively $(240,240,136,136)$ and $(228,240,133,136)$. Nevertheless, for $\alpha_{ij}=a_j-a_i\pmod{312}$, all $16^3$ values of $\alpha_{ij}+\alpha_{jk}-\alpha_{ik}$ vanish for **both** sets.
+
+## Complete card table
+
+“REFUTED” below refutes the stated attempted transfer, never the Atlas theorem in its own setting. A test entry also gives the smallest decisive falsifier used; live next tests follow the table.
+
+| card | route | grade | one-line content | transfer candidate; test performed | verdict and exact scope |
+|---|---|:---:|---|---|---|
+| **B5** | L3→L4 | H | No boundary, hence no boundary-channel census. | **F2:** $L_p=\varnothing$ or $R_p=\varnothing\Rightarrow W_p=0$ vacuously, not evidence of compatibility. C1: all three minimizing transports have empty sides at $p=10$ but nonzero loss at $p=D$. | **APPLIES (computation lead only):** a necessary vacuity guard for every wall chart; no asymptotic statement. |
+| **B6** | L4→L5 | T | Gaussian regional entropy is $\sum H(\nu_k)$ over independent occupation channels. | **F3:** model legal additions as independent channels with factorizing extension law. C3's all-pairs-feasible/forbidden-triple witness violates that product hypothesis. | **REFUTED transfer:** no Gaussian covariance or channel factorization exists for the Sidon extension hypergraph; entropy additivity gives no capacity estimate. |
+| **B14** | L4→L7 | H | Cosmic horizon entropy dominates matter entropy. | Considered a horizon/area budget for any front. There is no discrete ruler quantity, inequality or finite control corresponding to these astrophysical magnitudes. | **NO-LINK:** interpretation of physical entropy budgets, not an additive-combinatorial mechanism. |
+| **B16** | L1→L4 | T | Resolving a direction costs a channel; angular depth is logarithmic. | **F3:** identify singleton-legal sites with jointly usable independent channels. C2 gives nine legal channels in each seed but capacities 1 and 2. | **REFUTED transfer:** $c_1$ is not joint capacity. The metric/trackability hypotheses have no Sidon analogue. |
+| **B17** | L4→L3 | V | Overflow loses fine channels while a capacity-sized coarse subspace survives. | **F2:** encode wall loss by $M_p$ and test the precise fixed-coarse-rank proposal $\operatorname{rank}M_p\le|A+A|$. C4 has rank at least 34 and 52 while $|A+A|=21$. | **REFUTED matrix-rank transfer:** wall collisions do not leave a fixed-capacity coarse wall matrix. No other rank map was supplied, so no wall bound follows. |
+| **B18** | L4→L6 | T | Threshold-flat capacity $C_0$ implies $n-d\le\log C_0/\log(1/a)$. | **F3:** try to convert a small Sidon capacity into a dimension statement and back into $\operatorname{cap}\le C_\varepsilon N^\varepsilon$. The implication is reversed: the card *inputs* the capacity ceiling and *outputs* a dimension lower bound. No Sidon $n,d,a,e^{(n-d)t}$ hierarchy exists; C2 also shows equal $c_1$ does not fix cap. | **NO-LINK:** required quantifiers and threshold-flat multiscale input are absent. This is not a route to the prize estimate. |
+| **B21** | L1→L4 | C | Two-qubit predictability, visibility and entanglement obey $V^2+P^2+E^2=1$. | Sought a conservation budget for capacity or cyclic collisions. No pure two-qubit state, concurrence, or relation of $P,V,E$ to a sum collision was identified. | **NO-LINK:** calling entanglement “census” does not construct a ruler invariant. |
+| **B37** | L4→L7 | T | Composition with a finite-rank projection makes a bounded operator trace class. | **F3:** finite $N$ trivially gives $\operatorname{cap}(A,W_N)\le N-|A|$, but this supplies no subpower bound and no finite-rank operator controlling Sidon extensions. | **NO-LINK:** finiteness alone cannot address the required exponent. |
+| **B76** | L3→L4 | C | Degenerate critical points unfold into multiple nondegenerate ones. | **F1:** perturb near-rulers across collision walls to create integer valid rulers. Real perturbation preserves neither residues nor integrality, and local gradient multiplicity says nothing about nearest integer points. | **NO-LINK:** continuous bifurcation is not a discrete repair mechanism. |
+| **B77** | L4→L6 | C | At a fixed angular threshold the extremal census is a packing number; records move. | **F1:** precise finite statement: a displayed $A$ with $240/240$ directed differences and $136/136$ sums proves 16-mark existence at that modulus only, never maximality or exclusion elsewhere. C1 verifies this for 312, 319 and 314. | **APPLIES as a certification/scope rule:** exact threshold witnesses are safe; all six requested targets remain **UNKNOWN** here. C-grade gives no proof-grade exclusion mechanism. |
+| **B80** | L4→L6 | V | Entropy and threshold-census running agree for a critical Gaussian chain. | **F2:** predict $W_{p+1}-W_p$ from a census derivative. C5 has singleton slope 2 while C4/C5 have wall slope 21; no entanglement-level density connects them. | **NO-LINK:** the affine singleton count is elementary counting, not the card's Gaussian entropy-running identity. |
+| **B93** | L4→L5 | C | An eta-type signed count jumps only when a spectral cut crosses an eigenvalue. | **F1:** use a signed spectral count for directed-difference collisions. No spectrum, Agmon ray or signed branch is associated with a binary mark set; direct exact collision counts already decide validity. | **NO-LINK:** no branch invariant or positivity consequence for a ruler. |
+| **B95** | L4→L5 | T | The displacement-Gram threshold profile of a permutation reads its cycle type. | **F1:** assign translations $x\mapsto x+a$ on $\mathbb Z_v$ and read ruler collisions. Their cycle type depends on $\gcd(a,v)$, not on the other marks or Sidonicity. | **NO-LINK:** cycle profile is blind to the mark configuration that must be constrained. |
+| **B103** | L4→L2 | T | Three normalized cumulants recover at most three Bernoulli transmissions by Newton inversion. | **F3:** test whether order-three channel/moment data determine feasible extensions. C3's quadruple has every proper triple feasible but $8+13=9+12$ kills the whole. | **REFUTED fixed-order-three transfer:** the card's “at most three independent channels” hypothesis is essential; Sidon data include genuine arity-four obstructions. |
+| **B106** | L4→L4 | V | A finer color/evaluation separates records left equal by coarser colors. | **F2/F3:** replace positive-difference data by sum-labelled or otherwise tagged data. The exact theorem below says full $A+A$ determines a normalized Sidon seed; C6 separates 31/31 homometric pairs and reconstructs 62/62 seeds. | **APPLIES, finite information transfer:** walls query a richer channel than difference homometry. It supplies no uniform $W_p$, $\max k_s$ or capacity bound; narrow walls see only a slice of $A+A$. |
+| **B116** | L4→L1 | T | Permutation Hamming count is a graph-projector chordal distance; principal angles retain cycle arrangement. | **F1:** use that distance to improve repair-radius searches. No inequality links projector distance of an arbitrary mark permutation to any directed-difference collision. | **NO-LINK:** a metric on permutations is not a Sidon certificate or repair bound. |
+| **B117** | L1→L4 | T | The angle sandwich's upper equality holds exactly for fixed points and swaps. | **F1:** infer special power for one/two-mark swaps. Saturation characterizes involutive relative permutations, not legality of exchanged marks; no target candidate map exists. | **NO-LINK:** “swap” has different meanings; no new cyclic exclusion or repair mechanism. |
+| **B133** | L1→L4 | T | For an orthogonal projector, $C_A-C_A^2=BB^\dagger$ and a Frobenius bound counts mixed channels. | **F3:** use a quadratic translation/cross Gram as a complete capacity invariant. C2's homometric seeds have identical translation Grams for every $m$ (proof below) but capacities 1 and 2. | **REFUTED completeness transfer:** Gram/cross-weight data alone cannot recover exact capacity. This does not refute some future, separately proved norm upper bound. |
+| **B138** | L4→L4 | T | Dense triangle-free join edges force thickness three in $C_n[K_r]$, $r\ge4$. | **F3:** apply biplanar edge budgets to the pair-conflict graph. Thickness controls drawings, not independent sets of the full rank-four hypergraph, and no $C_n[K_r]$ structure was proved for that graph. | **NO-LINK:** no capacity inequality follows from non-biplanarity. |
+| **B141** | L4→L6 | V | In a gapped system the mixed-channel census follows the boundary, not region size. | **F2:** interpret “illegal singleton channels” as $F(A)$. Exact proof and C5: $F(A)\subset[-D,2D]$, and for $p\ge D$, $c_1(\Omega_p)=2p+D+1-|F(A)|$. But the two $|F|=66$ C2 seeds have different $W_{62}$. | **APPLIES only to the singleton band:** it restates the proven $[-D,2D]$ stabilisation exactly. It does **not** give an area law for $W_p$, normalized loss, or $\max_sk_s$. |
+| **B146** | L4→L5 | T | Permutation coboundary constant of the complete complex is exactly $k/3$. | **F1:** try additive edge labels $\alpha_{ij}=a_j-a_i$ and triangle defect as a Sidon obstruction. Every such label is an exact coboundary; C7 has zero defect for valid and invalid 312 sets alike. | **REFUTED additive-gauge transfer:** this natural construction is identically silent. Permutation-valued non-exact defects would be a different, unconstructed object. |
+| **B147** | L4→L5 | T | A permutation cycle has exact entropy deficit with zeta-valued finite-size limits. | **F1:** use involution entropy as an exclusion score. It is a function of permutation cycle spectra; no map from arbitrary mark sets preserves directed differences, and translation cycles ignore the other marks. | **NO-LINK:** elegant finite-size asymptotics have no ruler quantifier attached. |
+| **B151** | L4→L5 | T | The Gaussian entanglement offset is the log-odds of an empty versus full region. | **F3:** recast extension counts as determinantal empty/full probabilities. C3 shows nonproduct higher-arity constraints; no covariance $0<C<I$ with the required determinant formula exists. | **NO-LINK:** the needed Gaussian factorization is exactly what the extension hypergraph lacks. |
+| **B152** | L4→L5 | T | Particle–hole conjugacy $C\mapsto I-C$ forces the offset to zero. | **F2:** attempted a symmetry-forced capacity/loss statement. Reflection $A\mapsto D-A$ does swap $L_p,R_p$ and preserve total wall loss, but this is elementary affine bookkeeping, not an offset zero and not a bound. | **NO-LINK:** no new content for any front beyond already used reflection invariance. |
+| **B154** | L4→L5 | T | One temperature for all traceless variations iff $K-\beta h$ is scalar. | **F3:** interpret seed-uniformity as a single temperature. There is no Hermitian tangent space, physical $h$, or scalar $\beta$ in the capacity question. | **NO-LINK:** no precise mathematical correspondence survives quantification. |
+| **B192** | L4→L4 | T | The signless Laplacian has a zero mode exactly on bipartite components. | **F3:** seek an odd-cycle/spectral capacity bound. C3 has pair shadows blind to higher edges, while $Q_{\min}$ is only a graph statistic; no implication from it to the hypergraph independence number was proved. | **NO-LINK:** odd-cycle detection does not control rank-three/four feasible extensions. |
+| **B197** | L5→L4 | T | A triangle's cubic invariant retains phase information erased by quadratic books. | **F3:** use tagged third-order overlaps $R_{u,w}(A)=\operatorname{sort}(\operatorname{tri}(A,u,w),\operatorname{tri}(A,-u,-w))$. C6: $(2,7)$ separates the C2 seeds; four frozen probes split 14/14 training but only 3/17 held-out homometric pairs. | **APPLIES as an information/falsification lead:** cubic tagged data can distinguish difference-homometric seeds. The held-out failure forbids promoting these probes to a capacity predictor or asymptotic bound. |
+| **B204** | L4→L5 | T | Adding a boundary site changes an offset by a ratio of Schur residuals. | **F2:** relate one-site padding to the boundary residual. The actual update is the exact integer recurrence $W_{p+1}-W_p=|A+A|$ for $p\ge2D$, with no determinant, Schur residual or log-offset sign. | **NO-LINK:** known wall calculus neither needs nor instantiates this covariance identity. |
+| **B206** | L1→L4 | T | Pairwise overlaps miss higher overlap/orientation invariants. | **F3:** test pairwise legality against higher joint feasibility. C3: for $A=(0,3)$ and candidates $1,7,8$, every pair is feasible but $0+8=1+7$ kills the triple; the quadruple witness sharpens this to order four. | **APPLIES as an exact no-go:** pair-only data must be supplemented by the rank-three/four obstruction hypergraph. This is finite proof material, not a new uniform bound. |
+| **B208** | L4→L5 | T | Cauchy–Schwarz gives $\dot\tau^2\le4gS$ for a smooth orthogonal-projector cut. | **F2:** bound discrete wall growth by such a velocity inequality. Integer $W_p$ has no smooth $P(t)$, velocity $g$, or sensitivity $S$; its exact recurrence already determines the growth. | **NO-LINK:** no differentiable operator family or sharper wall estimate was constructed. |
+| **B209** | L4→L4 | T | Saturation depends on velocity alignment, not just four scalar census data. | **F3:** C2 is analogous in spirit (equal scalar census, capacities 1 and 2), but supplies no projected gradient, velocity, or cosine whose alignment is capacity. | **NO-LINK:** retained only as motivation for C2, not counted as a new mathematical transfer. |
+| **B211** | L3→L4 | T | Without orthogonality $\nu(1-\nu)$ is unbounded and census eigenvalues lose their positive level meaning. | Considered for spectral relaxations on all fronts. The exact Sidon constraints are binary integer sum constraints, not defective idempotent blocks with a quarter-bound hypothesis. | **NO-LINK:** warns against unsupported spectral positivity generally, but yields no testable ruler statement. |
+
+## Verified transfer statements (with quantifiers)
+
+### 1. B141: the singleton area-law/band statement is exact, and stops there
+
+For **every** normalized finite Sidon seed $A$, direct expansion of $x+a=b+c$ and $2x=a+b$ proves
+$$A\cup\{x\}\text{ is Sidon and }x\notin A\quad\Longleftrightarrow\quad x\notin F(A).$$
+Since $0\le a,b,c\le D$, $b+c-a\in[-D,2D]$, and every half-sum lies in $[0,D]$. Thus $F(A)\subset[-D,2D]$. The window $\Omega_p$ has $2p+D+1$ sites, so for every integer $p\ge D$ it contains all of $F(A)$ and
+$$\boxed{c_1(A,\Omega_p)=2p+D+1-|F(A)|.}$$
+This is the legitimate B141 transfer. It is neither a bound on the two-mark wall nor new asymptotic capacity information. C5's equal-$|F|$, unequal-$W_{62}$ pair is the smallest checked warning against that extrapolation.
+
+### 2. B106: sum data are a genuinely finer census
+
+Let $A$ be any normalized finite Sidon set, $F(z)=\sum_{a\in A}z^a$, and $Q(z)=\sum_{s\in A+A}z^s$. Sidonicity makes every coefficient of $Q$ zero or one and gives
+$$2Q(z)=F(z)^2+F(z^2).$$
+Write $F(z)=\sum f_nz^n$. With $f_0=1$, for every $n\ge1$,
+$$f_n=q_n-\frac12\left(\sum_{i=1}^{n-1}f_if_{n-i}+\mathbf1_{2\mid n}f_{n/2}\right),$$
+so all $f_n$ are determined recursively. Consequently **two distinct normalized Sidon sets cannot have the same full sum set**. C6 verifies the mechanism on every ruler in all 31 ambiguous difference classes. A wall query $x+y\in A+A$ therefore is not confined to the homometric difference data. This statement says nothing about how much of $A+A$ a fixed window samples or about a uniform loss coefficient.
+
+### 3. B197 and B206: higher-order labelled data are necessary, not sufficient
+
+For B197, C6 supplies an explicit difference-homometric pair with unequal tagged cubic response. Separating seeds is only a computation lead: the frozen four-probe family generalizes poorly (3/17 held out), and no inequality from $R_{u,w}$ to $c_j$ was proved.
+
+For B206, C3 proves that, **restricted to the candidate set** $U=\{1,7,8\}$ with seed $(0,3)$, the maximum feasible extension size is 2, although the pair-conflict graph on $U$ is edgeless and has independence number 3. Restricted to $U=\{8,9,12,13\}$ with seed $(0,2)$, every triple is feasible but the maximum is 3 rather than 4. These are exact finite counterexamples to any certificate claiming that pair data, or checks through order three alone, determine full capacity. They do not give a uniform way to compute the required higher hypergraph.
+
+### 4. B5 and B77: finite certification rules only
+
+For every seed and padding, an empty $L_p$ or $R_p$ makes $W_p=0$ by an empty product; C1 demonstrates why this must not be read as low normalized loss (which is undefined at denominator zero). Separately, exact modular scores certify the three displayed witnesses, and only their stated 16-mark existence assertions. Neither rule excludes a ruler at any open modulus.
+
+## Important failed mechanisms
+
+* **B17:** the fixed-rank wall encoding is decisively false on C4; this is a witnessed failure, not a claim that wall matrices can never be useful.
+* **B18:** no converse of the card's capacity$\,\Rightarrow\,$dimension theorem was found. The desired Front-3 direction would require constructing an independent threshold-flat multiscale capacity input, which is precisely the missing hard step.
+* **B133:** for shifts $j=0,\ldots,m-1$, $X$ with columns $\mathbf1_{A+j}$ satisfies
+  $$X^TX=(|A|-1)I+J-H_A,\qquad (H_A)_{ij}=\mathbf1[i\ne j,\ |i-j|\notin A-A].$$
+  Homometric seeds therefore have identical Gram matrices for every $m$. C2's capacities 1 versus 2 refute any claim that these quadratic data alone determine capacity.
+* **B146:** $\alpha_{ij}=a_j-a_i$ is exact by definition; all its additive triangle defects vanish independently of Sidonicity. This route cannot distinguish even the displayed valid and invalid 312 controls.
+
+## Smallest decisive tests still suggested by live cards
+
+1. **B106:** take a pair with identical *finite* killed-placement/sum spectrum in a fixed window (such pairs occur in the prior wall census), then compute their complete extension polynomials in a common explicitly stated window. Different capacities would refute that finite wall signature as a complete capacity certificate; equal capacities would only justify enlarging the test window. This is a finite test, not an asymptotic programme.
+2. **B197:** before any further probe fitting, freeze candidate probes and score **capacity prediction**, not seed identification, on held-out diameter/dilation families. The present four probes already fail broad separation (3/17), so they are not live as a bound without new labelled data.
+3. **B206/B103:** run every proposed low-arity capacity certificate first on C3's triple and quadruple. Failure is immediate falsification; passing only certifies those two examples. A live Front-3 certificate must then state a seed-uniform quantitative bound in the $|A|=\lfloor\sqrt N\rfloor$ regime.
+4. **B141:** no further test can turn $|F(A)|$ alone into a wall-loss statistic—C5 already provides the counterexample. A viable wall proposal must retain the sum-labelled two-mark relation and address higher same-side obstructions separately.
+5. **B5/B77:** for any newly proposed cyclic witness or wall chart, first run the exact $240/240+136/136$ test and print $|L_p|,|R_p|$ before interpreting $W_p$. For the six open targets this is a certification protocol only; no exhaustive decision is claimed.
+
+## Final accounting
+
+* **APPLIES:** B5, B77 (finite certification only); B106, B197 (tagged-information leads); B141 (singleton band only); B206 (higher-arity no-go).
+* **REFUTED attempted transfers:** B6, B16, B17, B103, B133, B146.
+* **NO-LINK:** the other 20 cards, with reasons in the table.
+* **Front outcomes:** no cyclic target closed and no new exclusion mechanism; no uniform normalized-loss or $\max_sk_s$ theorem; no $h(N)$ coefficient or $N^\varepsilon$ estimate. The useful rewards are the exact information boundaries and falsifiers above, plus a complete replayable record of the cards that do not transfer.

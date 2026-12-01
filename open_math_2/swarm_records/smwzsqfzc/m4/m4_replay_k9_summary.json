@@ -1,0 +1,29 @@
+{
+  "all": 26978328,
+  "clean": 108114,
+  "min_clean_score": 13,
+  "minimizer_count": 2,
+  "total_price": 9988,
+  "k": "9",
+  "D": "43",
+  "D44_feasible_atom": {
+    "marks": [
+      0,
+      1,
+      5,
+      12,
+      25,
+      27,
+      35,
+      41,
+      44
+    ],
+    "spans": 36,
+    "maximum_load": 1,
+    "model3_feasible": true,
+    "true_minimum_assumed_from_problem_calibration": 44
+  },
+  "source_certificate": "../m3/m3_certificate_9_43.json",
+  "source_sha256": "c5a706acd0b9b039de5acfc3429b8305c16914b7bf1e77f04c48768dd1f8f636",
+  "conclusion": "PROOF: model-3 infeasible at (9,43) and feasible at (9,44); hence model-3 min-D(9)=44."
+}

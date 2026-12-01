@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "input": "PRICE_EXAMPLE_SPARSE_m6.csv",
+  "input_sha256": "6a48a5b01a09daf6888b33b741b58e9d3fb650ff346e66136c77821d3a1071bc",
+  "declared_order": "synthetic zero-denominator control",
+  "length": 5,
+  "claimed_T": "NOT_APPLICABLE",
+  "T_fit_status": "NO_T",
+  "common_T": "NOT_APPLICABLE",
+  "distinct_defined_T": [
+    "0"
+  ],
+  "impossible_zero_denominator_steps": 2,
+  "unconstrained_zero_over_zero_steps": 0,
+  "squaring_residual_common_T": "NOT_APPLICABLE"
+}

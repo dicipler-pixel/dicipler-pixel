@@ -1,0 +1,159 @@
+{
+  "rulers": [
+    {
+      "k": 8,
+      "D": 34,
+      "marks": [
+        0,
+        1,
+        4,
+        9,
+        15,
+        22,
+        32,
+        34
+      ],
+      "spans": 28,
+      "maximum_load": 1,
+      "one_atom_model3_feasible": true
+    },
+    {
+      "k": 9,
+      "D": 44,
+      "marks": [
+        0,
+        1,
+        5,
+        12,
+        25,
+        27,
+        35,
+        41,
+        44
+      ],
+      "spans": 36,
+      "maximum_load": 1,
+      "one_atom_model3_feasible": true
+    },
+    {
+      "k": 10,
+      "D": 55,
+      "marks": [
+        0,
+        1,
+        6,
+        10,
+        23,
+        26,
+        34,
+        41,
+        53,
+        55
+      ],
+      "spans": 45,
+      "maximum_load": 1,
+      "one_atom_model3_feasible": true
+    },
+    {
+      "k": 11,
+      "D": 72,
+      "marks": [
+        0,
+        1,
+        4,
+        13,
+        28,
+        33,
+        47,
+        54,
+        64,
+        70,
+        72
+      ],
+      "spans": 55,
+      "maximum_load": 1,
+      "one_atom_model3_feasible": true
+    }
+  ],
+  "certificates": [
+    {
+      "k": 8,
+      "D_below_true": 33,
+      "true_D": 34,
+      "nonzero_costs": 299,
+      "W": 10004,
+      "B": 20009,
+      "minimum_clean_score": 30,
+      "minimizer": [
+        0,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        33
+      ],
+      "certificate_sha256": "186f9d8b2a020380f15b183b8907b8cb4fd84c5469002e18be274ec7c0384c89",
+      "algebra": "S+B*P>=min(1,S_clean) on every ruler; E_mu(S+B*P)<=0",
+      "independent_full_replay": null
+    },
+    {
+      "k": 9,
+      "D_below_true": 43,
+      "true_D": 44,
+      "nonzero_costs": 572,
+      "W": 9988,
+      "B": 19977,
+      "minimum_clean_score": 13,
+      "minimizer": [
+        0,
+        2,
+        3,
+        10,
+        18,
+        24,
+        32,
+        38,
+        43
+      ],
+      "certificate_sha256": "c5a706acd0b9b039de5acfc3429b8305c16914b7bf1e77f04c48768dd1f8f636",
+      "algebra": "S+B*P>=min(1,S_clean) on every ruler; E_mu(S+B*P)<=0",
+      "independent_full_replay": {
+        "implementation": "m4_generic_exact_scan.cpp, compiled and run by m3",
+        "output": "m4_style_replay_9_43.out",
+        "sha256": "ecca52158f8f706bb08f4f092bf3471dee70226b2282fbed1f710eaaeb8b23b2"
+      }
+    },
+    {
+      "k": 10,
+      "D_below_true": 54,
+      "true_D": 55,
+      "nonzero_costs": 805,
+      "W": 9992,
+      "B": 19985,
+      "minimum_clean_score": 2,
+      "minimizer": [
+        0,
+        3,
+        13,
+        21,
+        22,
+        31,
+        39,
+        49,
+        50,
+        54
+      ],
+      "certificate_sha256": "6134feb2a7c206546d05f730bbadea3e98d9140fc62c37d16419242b689baadf",
+      "algebra": "S+B*P>=min(1,S_clean) on every ruler; E_mu(S+B*P)<=0",
+      "independent_full_replay": {
+        "implementation": "m4_generic_exact_scan.cpp, compiled and run by m3",
+        "output": "m4_style_replay_10_54.out",
+        "sha256": "566d97a8440d49e0325bb778fd5da0698e9639fb8b4c6a3598bf0b4a121e26d4"
+      }
+    }
+  ],
+  "result": "model3_min_D is 34,44,55 at k=8,9,10",
+  "scope": "finite fixed-endpoint ordered-ruler models; no asymptotic claim"
+}

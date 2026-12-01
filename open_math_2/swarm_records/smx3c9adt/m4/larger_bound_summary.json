@@ -1,0 +1,36 @@
+{
+  "sample_count": 155,
+  "family_counts": {
+    "singer": 90,
+    "bose": 65
+  },
+  "exact_zero_gap_counts": {
+    "singer": 89,
+    "bose": 64
+  },
+  "global_e_over_k_lower_envelope": {
+    "singer": {
+      "minimum_ratio": "17/62",
+      "witness": {
+        "q": "61",
+        "dilation": "19",
+        "rho_status": "OPTIMAL_ZERO_GAP",
+        "rho_feasible_upper": "17",
+        "tau_dual_real_bound": "17.0"
+      },
+      "conclusion_SCOPE": "every edge-min core on this q=61..103 non-comparable sample has e/k at least the sample row ratio; no asymptotic claim"
+    },
+    "bose": {
+      "minimum_ratio": "19/67",
+      "witness": {
+        "q": "67",
+        "dilation": "1",
+        "rho_status": "OPTIMAL_ZERO_GAP",
+        "rho_feasible_upper": "19",
+        "tau_dual_real_bound": "19.0"
+      },
+      "conclusion_SCOPE": "every edge-min core on this q=61..103 non-comparable sample has e/k at least the sample row ratio; no asymptotic claim"
+    }
+  },
+  "comparability": "NOT_COMPARABLE: 0/20 exact staged coordinate matches"
+}

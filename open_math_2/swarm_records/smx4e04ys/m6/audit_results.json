@@ -1,0 +1,46 @@
+{
+  "status": "PASS (same-worker audit; second-worker replay still required)",
+  "records": [
+    {
+      "q": 16,
+      "A_q_recomputed": 72,
+      "maximum_gap_witness_count": 24,
+      "modular_difference_property": true,
+      "integer_pairwise_sums_unique": true,
+      "r_recomputed": 46,
+      "empty_window_verified": true
+    },
+    {
+      "q": 32,
+      "A_q_recomputed": 198,
+      "maximum_gap_witness_count": 30,
+      "modular_difference_property": true,
+      "integer_pairwise_sums_unique": true,
+      "r_recomputed": 112,
+      "empty_window_verified": true
+    },
+    {
+      "q": 64,
+      "A_q_recomputed": 568,
+      "maximum_gap_witness_count": 36,
+      "modular_difference_property": true,
+      "integer_pairwise_sums_unique": true,
+      "r_recomputed": 268,
+      "empty_window_verified": true
+    }
+  ],
+  "scenario_rows_checked": 6,
+  "deliberate_false_certificates": [
+    {
+      "type": "off_by_one_empty_window",
+      "caught": true,
+      "reason": "actual occupancy is 1, not zero"
+    },
+    {
+      "type": "even_occupancy_truncation_called_lower_bound",
+      "caught": true,
+      "reason": "T2=6/5 exceeds the exact empty probability 9/10"
+    }
+  ],
+  "alternating_binomial_identity_checks": 576
+}

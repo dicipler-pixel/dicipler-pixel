@@ -1,0 +1,7 @@
+{
+  "comparisons": 5,
+  "reviewed_worker": "m2",
+  "reviewer": "m1",
+  "scope": "Pool A cone_residual only",
+  "verdict": "PASS"
+}

@@ -1,0 +1,100 @@
+{
+  "scope": "Exact finite 720-assignment and 729-price test; two actual rulers; no uniform or h(N) claim.",
+  "c_G": "1/2",
+  "c_L": "1",
+  "diagonal": "5/2",
+  "V": "3",
+  "B_fix": "5/2",
+  "relaxed_assignments": 720,
+  "relaxed_optimum": "3",
+  "relaxed_maximizer_count": 144,
+  "first_relaxed_maximizer": [
+    3,
+    4,
+    5,
+    1,
+    2,
+    6
+  ],
+  "actual_Sidon_rulers": 2,
+  "actual_max_energy": "53/18",
+  "actual_energy_gap_V_minus_max": "1/18",
+  "actual_ruler_data": [
+    {
+      "marks": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "distances": {
+        "0": 1,
+        "1": 4,
+        "2": 6,
+        "3": 3,
+        "4": 5,
+        "5": 2
+      },
+      "energy": "26/9"
+    },
+    {
+      "marks": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "distances": {
+        "0": 2,
+        "1": 5,
+        "2": 6,
+        "3": 3,
+        "4": 4,
+        "5": 1
+      },
+      "energy": "53/18"
+    }
+  ],
+  "price_candidates": 729,
+  "guard_admissible": 729,
+  "signed_guard_admissible": 665,
+  "signed_candidates_cutting_majority_guard": 0,
+  "best_signed_lambda": [
+    0,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "best_signed_U": "11/3",
+  "best_signed_U_minus_V": "2/3",
+  "best_signed_U_minus_B_fix": "7/6",
+  "best_signed_guard_on_majority": 0,
+  "best_signed_winner_count": 1,
+  "best_signed_winners": [
+    {
+      "lambda": [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "U": "11/3",
+      "guard_on_majority": 0
+    }
+  ],
+  "best_box_nonnegative_lambda": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "best_box_nonnegative_U": "11/3",
+  "K5_majority_gain": "FIRED",
+  "K5_fixed_baseline_gain": "FIRED"
+}

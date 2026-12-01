@@ -1,0 +1,67 @@
+{
+  "k": 8,
+  "D": 33,
+  "canonical_clean": 4119,
+  "ordered_clean": 8238,
+  "ordered_dirty": 897954,
+  "supplied_integer_prices": 185,
+  "supplied_price_sum": 8391,
+  "supplied_minimum_score": 1,
+  "supplied_minimizer_count_among_4119": 22,
+  "experiments": [
+    {
+      "family": "shared_length",
+      "parameters": 16,
+      "success": true,
+      "normalized_total_price": 1,
+      "margin": -0.0019572472562262534,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nonzero_parameters": 16
+    },
+    {
+      "family": "shared_event_length",
+      "parameters": 512,
+      "success": true,
+      "normalized_total_price": 1,
+      "margin": 0.00146306841174931,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nonzero_parameters": 188
+    },
+    {
+      "family": "additive_iad_id",
+      "parameters": 144,
+      "success": true,
+      "normalized_total_price": 1,
+      "margin": -0.0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nonzero_parameters": 1
+    },
+    {
+      "family": "additive_id_ad_offset",
+      "parameters": 592,
+      "success": true,
+      "normalized_total_price": 1,
+      "margin": 0.001299067104272055,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nonzero_parameters": 194
+    },
+    {
+      "family": "additive_id_ad",
+      "parameters": 560,
+      "success": true,
+      "normalized_total_price": 1,
+      "margin": 0.0014630684117493253,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nonzero_parameters": 188
+    },
+    {
+      "family": "full",
+      "parameters": 1536,
+      "success": true,
+      "normalized_total_price": 1,
+      "margin": 0.005818156047690969,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nonzero_parameters": 295
+    }
+  ]
+}

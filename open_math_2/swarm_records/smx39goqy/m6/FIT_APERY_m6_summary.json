@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "input": "PRICE_EXAMPLE_APERY_m6.csv",
+  "input_sha256": "6c442b43b03d76c5eefefa65ff03ecab3301df0bdee7f9124f27b45f6383ef03",
+  "declared_order": "synthetic Ap\u00e9ry integers, not a pool price vector",
+  "length": 8,
+  "claimed_T": "NOT_APPLICABLE",
+  "T_fit_status": "NO_SINGLE_T",
+  "common_T": "NOT_APPLICABLE",
+  "distinct_defined_T": [
+    "74/5",
+    "1450/73",
+    "33074/1445",
+    "13450/541",
+    "21493826/819005",
+    "117025274/4292165"
+  ],
+  "impossible_zero_denominator_steps": 0,
+  "unconstrained_zero_over_zero_steps": 0,
+  "squaring_residual_common_T": "NOT_APPLICABLE"
+}

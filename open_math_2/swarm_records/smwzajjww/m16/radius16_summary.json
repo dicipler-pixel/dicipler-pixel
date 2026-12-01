@@ -1,0 +1,19 @@
+{
+  "L1": 16,
+  "tested_by_shard": [
+    2829895761,
+    2549023252,
+    2391867714,
+    2549023252
+  ],
+  "tested_total": 10319809979,
+  "independent_dp_count": 10319809979,
+  "complete": true,
+  "found": false,
+  "logs": {
+    "radius16_shard_0.log": "L1=16 tested=2829895761 found=0 seconds=554.154\n",
+    "radius16_shard_1.log": "L1=16 tested=2549023252 found=0 seconds=488.354\n",
+    "radius16_shard_2.log": "L1=16 tested=2391867714 found=0 seconds=427.848\n",
+    "radius16_shard_3.log": "L1=16 tested=2549023252 found=0 seconds=494.547\n"
+  }
+}
