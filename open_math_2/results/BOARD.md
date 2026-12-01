@@ -45,7 +45,7 @@ says what it contributes to lane 1 or carries a flag.
 - NEXT (updated 29 Nov ~02:00 UTC): **bridge swarm `smx0krovu` ENDED SOLVED, 5/5** — the map
   of everything computed: quartic aggregate FLAGGED, Eye 3 = re-encoding, the bridge audit
   (−2 conditional; classical 2k^{3/2}−k the best proved upper coefficient), **the second
-  bridge named and exact (h(N) ≤ C(M) + R(N,M); R(N) = O_ε(N^ε) ∀ε ⟺ the prize)**, finite
+  bridge named and exact (h(N) ≤ C(M) + R(N,M); R(N) = O_ε(N^ε) ∀ε ⟹ the prize; **Corrected 1 Dec 2026 (housekeeping; master record v1 §8, on light-ledger-lean handoff/erdos30 results/master_record/):** one-way only, the reverse is unproved)**, finite
   calibration h(N) exact through N=72. **The prize difficulty is isolated in R(N).**
 - NEXT (updated 30 Nov ~14:00 UTC): **IDEA SWARM LAUNCHED (`smx36z3p1`, 6 members, 240 min):
   read the Moment Ladder, the 207-bridge Atlas, the GPT exact-transfer report and One Tree, then
@@ -466,7 +466,7 @@ the geometry wave and the atlas plates (Parts 58–61); the idea swarm's three a
 **mixed-slack closes the 15,116-atom residual that the linear cone leaves (Part 63)**, **signed prices
 are Farkas-dead (Part 64)**, **the matched-(k,D) random null for eye 1 is ill-posed (Part 65)**.
 
-## Lane 11 — THE LADDER LANE: does the owner's Apéry structure govern Sidon prices? ACTIVE, PRIZE-PATH STATED.
+## Lane 11 — THE LADDER LANE: does the owner's Apéry structure govern Sidon prices? ~~ACTIVE, PRIZE-PATH STATED.~~ CLOSED by Part 75 (**Corrected 1 Dec 2026 (housekeeping; master record v1 §8, on light-ledger-lean handoff/erdos30 results/master_record/):** the priced-quadratic swarm smx39goqy closed 6/6 — the lane is dead by theorem and by measurement as a Sidon price ladder; the Apéry algebra itself stands exact).
 - LAST FOUND (Part 66): the owner's Nov-20 deposit (`10.5281/zenodo.24403983`) carries "the same
   recurrence reaches the Apéry twice": λ²−34λ+1 appears as Apéry's ζ(3) limit, as the non-unit factor
   of the Catalan transport's cubic λ³−35λ²+35λ−1, and as the square of the T=6 trace ladder. **21/21

@@ -1040,8 +1040,8 @@ model-internal) are exactly the song's two parts, on the domain every ruler, eve
 collision criterion is exact: full validity at M > D ⟺ M ∉ Δ(A)+Δ(A); M > 2D always safe, so
 the only automatic bridge h(N) ≤ C(2N−1) recovers exactly the pigeonhole. The same-scale
 reversal h(N) ≤ C(N) is FALSE (h(7)=4 > C(7)=3), and R(N) > 0 infinitely often by Singer-gap
-cuts (g ≥ 2 suffices since k(k−1) = M₀−1 > M₀−g). **The conditional prize path is a proof:
-R(N) = O_ε(N^ε) for every ε ⟺ h(N) = √N + O_ε(N^ε).** The prize difficulty is now isolated in
+cuts (g ≥ 2 suffices since k(k−1) = M₀−1 > M₀−g). **The conditional prize path is a proof ~~:
+R(N) = O_ε(N^ε) for every ε ⟺ h(N) = √N + O_ε(N^ε).~~ in one direction: R(N) = O_ε(N^ε) for every ε ⟹ h(N) = √N + O_ε(N^ε).** **Corrected 1 Dec 2026 (housekeeping; master record v1 §8, on light-ledger-lean handoff/erdos30 results/master_record/):** the member report proves only this forward direction; the reverse is not proved. With R(N) measured at about 0.4–0.6·√N along Singer and Bose cut families, read the bridge as one-way. The prize difficulty is now isolated in
 one measurable quantity — the deletion budget R(N).
 
 **Coordinator replay (the filed NEEDS, satisfied):** independent DFS-generated rulers + fixed
@@ -3136,7 +3136,7 @@ the package.
 actual gap gives N₀ = v − G_U + 1 ≤ v − g + 1. At q = 4 the projected gap 3 gives N = 19, but the raw gap of
 UD in ℤ/21 is 10, giving **N₀ = 12** — 5 marks in 12 integers instead of 19, excess 0.641 → 1.536. And the
 raw gap grows: over all dilates, q = 5…23 gives 14, 22, 48, 56, 91, 98, 128 against averages 5.17…23.04, a
-ratio climbing 2.71 → 5.56 and tracking ~1.7·(v/k)·ln k. **If G_U ≥ c(v/k)log k were provable, the transfer
+ratio climbing 2.71 → 5.56 and ~~tracking ~1.7·(v/k)·ln k~~ (**Corrected 1 Dec 2026 (housekeeping; master record v1 §8, on light-ledger-lean handoff/erdos30 results/master_record/):** superseded by Part 86: the normalised ratio rises 1.58 → 3.31 for q = 16..4096 and the earlier constant range is withdrawn). **If G_U ≥ c(v/k)log k were provable, the transfer
 would give a logarithmic excess — and it would bypass the projected-gap target entirely.** The trivial bound
 G_U ≥ v/k already reproduces m5's census range E_q ∈ [0.51, 3.52].
 
