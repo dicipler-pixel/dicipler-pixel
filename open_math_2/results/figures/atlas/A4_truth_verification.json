@@ -1,0 +1,9 @@
+{
+  "plate": "A4",
+  "status": "PASS",
+  "sidecar": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/figures/atlas/A4_truth_plotted_values.json",
+  "sources_checked": 15,
+  "comparison_count": 1284,
+  "mismatches": [],
+  "scope": "Independent provenance, full plotted arrays, arithmetic, and PNG format check. This is not a re-proof of the supplied R/S9 certificates."
+}

@@ -1,0 +1,5 @@
+honest controls 250 all occupied slots pass
+quadratic p 7 failed ideal-squarefree slot tests 3
+quadratic p 251 failed ideal-squarefree slot tests 4236
+jitter 257 interior rank-one occupancy 127/66 compressed moment determinant -7747/4356
+jitter 65537 interior rank-one occupancy 32767/66 compressed moment determinant -1071513667/4356

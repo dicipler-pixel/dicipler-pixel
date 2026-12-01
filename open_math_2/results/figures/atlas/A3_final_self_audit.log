@@ -1,0 +1,10 @@
+fresh holdout ledger comparison singer 392 marks
+fresh holdout ledger comparison bose 382 marks
+fresh S8 PRIMARY comparison 108 marks
+fresh Claim B replay 18 marks; collisions [{'coordinate': 8, 'step': 4, 'collisions': [{'delay': 7, 'previous_pair': [0, 7], 'new_pair': [1, 8]}, {'delay': 1, 'previous_pair': [0, 1], 'new_pair': [7, 8]}]}, {'coordinate': 9, 'step': 4, 'collisions': [{'delay': 7, 'previous_pair': [0, 7], 'new_pair': [2, 9]}, {'delay': 2, 'previous_pair': [0, 2], 'new_pair': [7, 9]}]}]
+{
+  "result": "PASS",
+  "primitive_comparisons": 7889,
+  "plotted_mark_rows": 900,
+  "failures": []
+}

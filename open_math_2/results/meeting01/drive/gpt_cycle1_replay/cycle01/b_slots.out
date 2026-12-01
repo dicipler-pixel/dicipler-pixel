@@ -1,0 +1,15 @@
+pair 5 9 variables 120 t 17/14 exact_primal True exact_dual True
+pair 5 10 variables 150 t 16/15 exact_primal True exact_dual True
+pair 5 11 variables 183 t 1 exact_primal True exact_dual True
+pair 5 12 variables 219 t 1 exact_primal True exact_dual True
+global 5 9 variables 56 t 17/14 exact_primal True exact_dual True
+global 5 10 variables 84 t 16/15 exact_primal True exact_dual True
+global 5 11 variables 120 t 1 exact_primal True exact_dual True
+global 5 12 variables 165 t 1 exact_primal True exact_dual True
+pair 8 28 variables 4194 t 303/262 exact_primal True exact_dual True
+pair 8 30 variables 4935 t 323/301 exact_primal True exact_dual True
+pair 8 32 variables 5736 t 1 exact_primal True exact_dual True
+pair 8 33 variables 6159 t 1 exact_primal False exact_dual True
+pair 8 34 variables 6597 t 1 exact_primal False exact_dual True
+pair 8 29 variables 4557 t 315/283 exact_primal True exact_dual True
+pair 8 31 variables 5328 t 173/167 exact_primal True exact_dual True

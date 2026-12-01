@@ -1,0 +1,11 @@
+# Triangle assignments at eight and nine marks
+
+Checked against LEAD_v7 on 28 November 2026. At (k,D)=(8,33), a rational law on 14 ordered, progression-free configurations satisfies the lifted triangle LP, one unit shorter than the honest minimum of 34. At (9,48), the **exact** lifted optimum of the endpoint objective is 83/2. The mean relaxation also attains 83/2 and the exhaustive honest maximum is 32. Thus the triangle lift leaves this particular calibration unchanged. Whether the minimum diameter improves in other cells or on larger scales is a different question.
+
+The certificates are distributions on full configurations. From each configuration A build the atomic span and triangle laws by assigning its weight to y[i,j,a_j−a_i] and z[i,m,j,a_m−a_i,a_j−a_m]. Summing gives unit mass for each span, compatible pair marginals and the anti-diagonal total for the parent span exactly. Every atom avoids all nontrivial three-term arithmetic progressions, so the triangle diagonal is empty. The verifier independently checks each triangle and bounds the sum of masses in every distance slot by one. Equal lags from disjoint pairs may occur in individual atoms.
+
+**The upper bound is short.** With gaps g_1,…,g_8, write L=2(g_1+g_8)+g_2+g_7. Choose all index-rank 1, 2, 3 spans and the span (3,7), one-based. Their crossing counts at successive gaps are (3,5,7,7,7,7,5,3). By triangle consistency their expected lengths sum to 7D−2E[L]. The capacities permit at most one unit at each positive integer slot, so the sum for these 22 spans is at least 1+⋯+22=253. At D=48 this proves E[L]≤83/2. The 24-atom law achieves equality even with joint consistency on the whole ruler.
+
+LEAD_v7 source: https://docs.google.com/document/d/1KvawvQOxk3ZdOmN_x5ehMcdSWSbc9z3p/edit . The previous 21-atom unconditional mixture at (8,33) had three-term progressions on 19 atoms with total probability 99897/118294. Its replacement has zero such atoms; all its weights are integer multiples of 1/77.
+
+**Exact replay.** Run python b_v7_verify.py in the extracted directory. It needs only Python's standard library. b_v7_ap_8_33.json contains the 14-atom eight-mark law, b_v7_benchmark_9_48.json the 24-atom benchmark maximizer; b_v7_ap_9_48.json stores a separate feasible intermediate witness. No optimization software is required to verify either final claim.

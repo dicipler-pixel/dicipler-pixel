@@ -1,0 +1,274 @@
+{
+  "D": 176,
+  "E": -7.14,
+  "candidates": 306339225,
+  "canvas_px": [
+    1080,
+    1350
+  ],
+  "declared_test_fibers": 8,
+  "eliminated_at_stage": [
+    201214,
+    207333940,
+    66763905,
+    20401441,
+    7320575,
+    2825389,
+    986015,
+    283071,
+    129284,
+    55912,
+    25125,
+    7114,
+    3778,
+    2462,
+    0
+  ],
+  "fiber": "71-75-85",
+  "input_provenance": [
+    {
+      "path": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/GAP_09_pairs_k16.csv",
+      "project_relative_path": "results/run_orders_v1_1/GAP_09_pairs_k16.csv",
+      "role": "measurements",
+      "sha256": "c845da9333ed8ab5428817075305d09e88309834b86184b35d1cd83dae13a331"
+    },
+    {
+      "path": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/GAP_09_PREDECLARATION.md",
+      "project_relative_path": "results/run_orders_v1_1/GAP_09_PREDECLARATION.md",
+      "role": "run_metadata",
+      "sha256": "22bafb2bf53d66bbeb5eafaa6ca27fedbb9e58475befaaf77068cf3254ee9797"
+    },
+    {
+      "path": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/staged/gap_disk_audit.cpp",
+      "project_relative_path": "results/run_orders_v1_1/staged/gap_disk_audit.cpp",
+      "role": "engine_source",
+      "sha256": "18f85b3ceedc959558eb7b8218dc2c7e7a0febfa591f458bc44608651e0ac7b6"
+    }
+  ],
+  "k": 16,
+  "output_caption_sha256": "8ab167794e50050ae91f1ee9d631989bf9e1b8fb687d735aabd19e20ffbb0353",
+  "output_png_sha256": "34be40a01b547e177cc8908b93663b46f2996e62c740fbabd7f462b77ba3ec79",
+  "pairs_to_empty_first_zero": 13,
+  "plotted_arrays": {
+    "eliminated_at_stage": [
+      201214,
+      207333940,
+      66763905,
+      20401441,
+      7320575,
+      2825389,
+      986015,
+      283071,
+      129284,
+      55912,
+      25125,
+      7114,
+      3778,
+      2462,
+      0
+    ],
+    "stages": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "survivors": [
+      306138011,
+      98804071,
+      32040166,
+      11638725,
+      4318150,
+      1492761,
+      506746,
+      223675,
+      94391,
+      38479,
+      13354,
+      6240,
+      2462,
+      0,
+      0
+    ]
+  },
+  "plotted_values": [
+    {
+      "source_column": "window_only",
+      "stage": 0,
+      "survivors": 306138011
+    },
+    {
+      "source_column": "after_1_pairs",
+      "stage": 1,
+      "survivors": 98804071
+    },
+    {
+      "source_column": "after_2_pairs",
+      "stage": 2,
+      "survivors": 32040166
+    },
+    {
+      "source_column": "after_3_pairs",
+      "stage": 3,
+      "survivors": 11638725
+    },
+    {
+      "source_column": "after_4_pairs",
+      "stage": 4,
+      "survivors": 4318150
+    },
+    {
+      "source_column": "after_5_pairs",
+      "stage": 5,
+      "survivors": 1492761
+    },
+    {
+      "source_column": "after_6_pairs",
+      "stage": 6,
+      "survivors": 506746
+    },
+    {
+      "source_column": "after_7_pairs",
+      "stage": 7,
+      "survivors": 223675
+    },
+    {
+      "source_column": "after_8_pairs",
+      "stage": 8,
+      "survivors": 94391
+    },
+    {
+      "source_column": "after_9_pairs",
+      "stage": 9,
+      "survivors": 38479
+    },
+    {
+      "source_column": "after_10_pairs",
+      "stage": 10,
+      "survivors": 13354
+    },
+    {
+      "source_column": "after_11_pairs",
+      "stage": 11,
+      "survivors": 6240
+    },
+    {
+      "source_column": "after_12_pairs",
+      "stage": 12,
+      "survivors": 2462
+    },
+    {
+      "source_column": "after_13_pairs",
+      "stage": 13,
+      "survivors": 0
+    },
+    {
+      "source_column": "after_14_pairs",
+      "stage": 14,
+      "survivors": 0
+    }
+  ],
+  "prediction_frozen": 20.1,
+  "scan_model": "exact global two-scan disk engine",
+  "script_path": "render_a1_collapse_field.py",
+  "script_sha256": "2ba2f783fc89024a08ca1fbda750b09851a8dd8f0a87caf8134a099e69952e2f",
+  "selected_stage": 10,
+  "source": {
+    "columns": {
+      "E": "E",
+      "candidates": "candidates",
+      "pairs_to_empty_first_zero": "pairs_to_empty",
+      "prediction_frozen": "prediction",
+      "survivors[0]": "window_only",
+      "survivors[10]": "after_10_pairs",
+      "survivors[11]": "after_11_pairs",
+      "survivors[12]": "after_12_pairs",
+      "survivors[13]": "after_13_pairs",
+      "survivors[14]": "after_14_pairs",
+      "survivors[1]": "after_1_pairs",
+      "survivors[2]": "after_2_pairs",
+      "survivors[3]": "after_3_pairs",
+      "survivors[4]": "after_4_pairs",
+      "survivors[5]": "after_5_pairs",
+      "survivors[6]": "after_6_pairs",
+      "survivors[7]": "after_7_pairs",
+      "survivors[8]": "after_8_pairs",
+      "survivors[9]": "after_9_pairs"
+    },
+    "path": "results/run_orders_v1_1/GAP_09_pairs_k16.csv",
+    "row_selector": {
+      "fiber": "71-75-85"
+    },
+    "sha256": "c845da9333ed8ab5428817075305d09e88309834b86184b35d1cd83dae13a331"
+  },
+  "source_columns": {
+    "E": "E",
+    "candidates": "candidates",
+    "pairs_to_empty_first_zero": "pairs_to_empty",
+    "prediction_frozen": "prediction",
+    "survivors[0]": "window_only",
+    "survivors[10]": "after_10_pairs",
+    "survivors[11]": "after_11_pairs",
+    "survivors[12]": "after_12_pairs",
+    "survivors[13]": "after_13_pairs",
+    "survivors[14]": "after_14_pairs",
+    "survivors[1]": "after_1_pairs",
+    "survivors[2]": "after_2_pairs",
+    "survivors[3]": "after_3_pairs",
+    "survivors[4]": "after_4_pairs",
+    "survivors[5]": "after_5_pairs",
+    "survivors[6]": "after_6_pairs",
+    "survivors[7]": "after_7_pairs",
+    "survivors[8]": "after_8_pairs",
+    "survivors[9]": "after_9_pairs"
+  },
+  "source_row_selector": {
+    "fiber": "71-75-85"
+  },
+  "stages": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "survivors": [
+    306138011,
+    98804071,
+    32040166,
+    11638725,
+    4318150,
+    1492761,
+    506746,
+    223675,
+    94391,
+    38479,
+    13354,
+    6240,
+    2462,
+    0,
+    0
+  ],
+  "window_only": 306138011
+}

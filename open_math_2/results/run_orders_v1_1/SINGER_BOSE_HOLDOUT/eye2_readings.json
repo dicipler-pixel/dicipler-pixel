@@ -1,0 +1,162 @@
+{
+ "singer-q19": {
+  "k": 20,
+  "rad": 89,
+  "mean_slack": 0.5894736842105264,
+  "saturated_marks": 0,
+  "max_count": 11,
+  "density_pred_slack": 0.5253333333333334
+ },
+ "singer-q23": {
+  "k": 24,
+  "rad": 117,
+  "mean_slack": 0.6485507246376812,
+  "saturated_marks": 0,
+  "max_count": 12,
+  "density_pred_slack": 0.5760869565217391
+ },
+ "singer-q29": {
+  "k": 30,
+  "rad": 164,
+  "mean_slack": 0.6919540229885057,
+  "saturated_marks": 0,
+  "max_count": 12,
+  "density_pred_slack": 0.6229885057471265
+ },
+ "singer-q31": {
+  "k": 32,
+  "rad": 181,
+  "mean_slack": 0.6633064516129032,
+  "saturated_marks": 0,
+  "max_count": 16,
+  "density_pred_slack": 0.6201469045120671
+ },
+ "singer-q37": {
+  "k": 38,
+  "rad": 234,
+  "mean_slack": 0.7027027027027027,
+  "saturated_marks": 0,
+  "max_count": 16,
+  "density_pred_slack": 0.6561351947097722
+ },
+ "singer-q41": {
+  "k": 42,
+  "rad": 272,
+  "mean_slack": 0.7049941927990708,
+  "saturated_marks": 0,
+  "max_count": 20,
+  "density_pred_slack": 0.684088269454123
+ },
+ "singer-q43": {
+  "k": 44,
+  "rad": 291,
+  "mean_slack": 0.7325581395348837,
+  "saturated_marks": 0,
+  "max_count": 16,
+  "density_pred_slack": 0.6876006441223832
+ },
+ "singer-q47": {
+  "k": 48,
+  "rad": 332,
+  "mean_slack": 0.7225177304964538,
+  "saturated_marks": 0,
+  "max_count": 19,
+  "density_pred_slack": 0.6959706959706959
+ },
+ "singer-q53": {
+  "k": 54,
+  "rad": 396,
+  "mean_slack": 0.7533193570929421,
+  "saturated_marks": 0,
+  "max_count": 18,
+  "density_pred_slack": 0.7232704402515724
+ },
+ "singer-q59": {
+  "k": 60,
+  "rad": 464,
+  "mean_slack": 0.7548022598870057,
+  "saturated_marks": 0,
+  "max_count": 22,
+  "density_pred_slack": 0.7378531073446328
+ },
+ "bose-q19": {
+  "k": 19,
+  "rad": 82,
+  "mean_slack": 0.5964912280701754,
+  "saturated_marks": 0,
+  "max_count": 11,
+  "density_pred_slack": 0.5015197568389058
+ },
+ "bose-q23": {
+  "k": 23,
+  "rad": 110,
+  "mean_slack": 0.6284584980237155,
+  "saturated_marks": 0,
+  "max_count": 12,
+  "density_pred_slack": 0.5348837209302326
+ },
+ "bose-q29": {
+  "k": 29,
+  "rad": 156,
+  "mean_slack": 0.6428571428571429,
+  "saturated_marks": 0,
+  "max_count": 16,
+  "density_pred_slack": 0.5873015873015873
+ },
+ "bose-q31": {
+  "k": 31,
+  "rad": 172,
+  "mean_slack": 0.6666666666666666,
+  "saturated_marks": 0,
+  "max_count": 15,
+  "density_pred_slack": 0.6182019977802442
+ },
+ "bose-q37": {
+  "k": 37,
+  "rad": 225,
+  "mean_slack": 0.6756756756756757,
+  "saturated_marks": 0,
+  "max_count": 15,
+  "density_pred_slack": 0.6302382908792112
+ },
+ "bose-q41": {
+  "k": 41,
+  "rad": 262,
+  "mean_slack": 0.7036585365853658,
+  "saturated_marks": 0,
+  "max_count": 16,
+  "density_pred_slack": 0.6647472808701216
+ },
+ "bose-q43": {
+  "k": 43,
+  "rad": 281,
+  "mean_slack": 0.7275747508305648,
+  "saturated_marks": 0,
+  "max_count": 17,
+  "density_pred_slack": 0.6882972823072657
+ },
+ "bose-q47": {
+  "k": 47,
+  "rad": 322,
+  "mean_slack": 0.7261794634597595,
+  "saturated_marks": 0,
+  "max_count": 18,
+  "density_pred_slack": 0.7039080459770115
+ },
+ "bose-q53": {
+  "k": 53,
+  "rad": 385,
+  "mean_slack": 0.7489114658925979,
+  "saturated_marks": 0,
+  "max_count": 19,
+  "density_pred_slack": 0.7207109176641278
+ },
+ "bose-q59": {
+  "k": 59,
+  "rad": 453,
+  "mean_slack": 0.755698421975453,
+  "saturated_marks": 0,
+  "max_count": 22,
+  "density_pred_slack": 0.7333725721012361
+ }
+}

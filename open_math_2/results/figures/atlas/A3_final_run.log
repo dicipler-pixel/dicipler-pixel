@@ -1,0 +1,31 @@
+INPUT SHA-256 (verbatim files used for every plotted value):
+  results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/holdout_rulers.json
+    6536962c9fd9e24ba0688d40f37db3b944969d1e91988724659ccdd8d2802297  [holdout]
+  results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/try4_crowding_ledger.csv
+    7073fdf130dd37a47ab25c96f9bd070258da8f1ddbadfbaea1d36da34cf02112  [ledger]
+  results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/eye2_readings.json
+    73097149f98225d83aa3204b8060adea667e4c4b9140d25cb2eafe7900b7f61c  [eye2]
+  .ultramath/smx1u3jh7/m1/S8_pairs.csv
+    3c00832752bd321d8ba54fbaa1a3fa0ce086268aa34ed3de4ca56e3b8be733ba  [s8]
+  results/run_orders_v1_1/staged/Face_Lab_Ordered_Light_v1_1.html
+    8cb6bd1cadf2c7a0f6909bd779afa29d4f4bf1bdec4893dbe272e01b6f4368db  [face_lab]
+Validated 20 holdout cuts, 9 PRIMARY optima, and the Claim B ordered replay.
+Intermediate plotted-value rows: 900
+OUTPUT SHA-256:
+  results/figures/atlas/A3_singer_ruler_atlas.png
+    47cc0b2639876d04ea5042280c9b7d8e59f8fdea48c44a379d4352f3d9d4834c
+  results/figures/atlas/A3_bose_ruler_atlas.png
+    0990aa6df6c61bcbeaad3a8cfed808a8683fb3487ff803c3302349a369adcb0b
+  results/figures/atlas/A3_optima_ruler_atlas.png
+    cb245b9f862a79b0a24e8b0bd31c9351b86bd8be40700cbbb322d828b6cba585
+  results/figures/atlas/A3_claim_b_first_repeat.png
+    6cdbcc817236f72b4ef91a874156f97593035bdff45c4297ec69995475c2b4fb
+  results/figures/atlas/A3_ruler_atlas_contact.png
+    74d8be42102298f4144222273501adf12329aa90ef551cc8c68091bd8c12884e
+  results/figures/atlas/A3_plotted_values.csv
+    cf19b01064c85b6e94c51e364fbd9b0004cea477aca33209dbd0d34ddeb6da79
+  results/figures/atlas/A3_ruler_atlas.py
+    9f095a106f3d920103c73c01d3c9b764bb99f675ee88455f216d898a7e7ac26e
+  results/figures/atlas/A3_provenance.json
+    0bc62338b54e6bce629d4396fd417a29e0f1d5cfdaed876f574bfbaa12b1035c
+A3 COMPLETE · 900 intermediate values · 8 outputs

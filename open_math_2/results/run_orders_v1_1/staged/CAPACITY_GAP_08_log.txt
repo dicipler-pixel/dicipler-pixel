@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/home/claude/results/CAPACITY_GAP_08.py", line 123, in <module>
+    res=[run_fiber('control D=151 (62-76-100)',151,(62,76,100),OPT15)]
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/CAPACITY_GAP_08.py", line 98, in run_fiber
+    if X is None: X,C,wj,H=enum_fiber(K,D,tr,cap=4_000_000)
+                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/CAPACITY_GAP_08.py", line 67, in enum_fiber
+    go(0)
+    ~~^^^
+  File "/home/claude/results/CAPACITY_GAP_08.py", line 64, in go
+    if not bad: go(t+1)
+                ~~^^^^^
+  File "/home/claude/results/CAPACITY_GAP_08.py", line 64, in go
+    if not bad: go(t+1)
+                ~~^^^^^
+  File "/home/claude/results/CAPACITY_GAP_08.py", line 64, in go
+    if not bad: go(t+1)
+                ~~^^^^^
+  [Previous line repeated 7 more times]
+  File "/home/claude/results/CAPACITY_GAP_08.py", line 57, in go
+    if cap and len(out)>cap*K: raise MemoryError('cap')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError: cap

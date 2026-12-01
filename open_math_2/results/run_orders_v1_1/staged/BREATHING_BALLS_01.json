@@ -1,0 +1,18 @@
+{
+ "8|V0 integer min-conflicts baseline": 0.02734375,
+ "8|V1 flow (no breath, control)": 0.001953125,
+ "8|V2 breathing balls": 0.005859375,
+ "8|V3 breathing + vibrating": 0.015625,
+ "8|V4 + charge crosses below Bruggeman third": 0.005859375,
+ "8|V4o opposite: crosses above two-thirds": 0.021484375,
+ "8|V5 + outer layer fast kicks": 0.005859375,
+ "8|V5o opposite: inner layer kicks": 0.056640625,
+ "9|V0 integer min-conflicts baseline": 0.001953125,
+ "9|V1 flow (no breath, control)": 0.001953125,
+ "9|V2 breathing balls": 0.001953125,
+ "9|V3 breathing + vibrating": 0.001953125,
+ "9|V4 + charge crosses below Bruggeman third": 0.0,
+ "9|V4o opposite: crosses above two-thirds": 0.0,
+ "9|V5 + outer layer fast kicks": 0.0,
+ "9|V5o opposite: inner layer kicks": 0.001953125
+}

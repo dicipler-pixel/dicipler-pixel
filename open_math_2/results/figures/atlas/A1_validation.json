@@ -1,0 +1,156 @@
+{
+  "plate": "A1",
+  "status": "PASS",
+  "checks_passed": 19,
+  "checks": [
+    {
+      "name": "stage_0",
+      "column": "window_only",
+      "actual": 306138011,
+      "plotted": 306138011,
+      "pass": true
+    },
+    {
+      "name": "stage_1",
+      "column": "after_1_pairs",
+      "actual": 98804071,
+      "plotted": 98804071,
+      "pass": true
+    },
+    {
+      "name": "stage_2",
+      "column": "after_2_pairs",
+      "actual": 32040166,
+      "plotted": 32040166,
+      "pass": true
+    },
+    {
+      "name": "stage_3",
+      "column": "after_3_pairs",
+      "actual": 11638725,
+      "plotted": 11638725,
+      "pass": true
+    },
+    {
+      "name": "stage_4",
+      "column": "after_4_pairs",
+      "actual": 4318150,
+      "plotted": 4318150,
+      "pass": true
+    },
+    {
+      "name": "stage_5",
+      "column": "after_5_pairs",
+      "actual": 1492761,
+      "plotted": 1492761,
+      "pass": true
+    },
+    {
+      "name": "stage_6",
+      "column": "after_6_pairs",
+      "actual": 506746,
+      "plotted": 506746,
+      "pass": true
+    },
+    {
+      "name": "stage_7",
+      "column": "after_7_pairs",
+      "actual": 223675,
+      "plotted": 223675,
+      "pass": true
+    },
+    {
+      "name": "stage_8",
+      "column": "after_8_pairs",
+      "actual": 94391,
+      "plotted": 94391,
+      "pass": true
+    },
+    {
+      "name": "stage_9",
+      "column": "after_9_pairs",
+      "actual": 38479,
+      "plotted": 38479,
+      "pass": true
+    },
+    {
+      "name": "stage_10",
+      "column": "after_10_pairs",
+      "actual": 13354,
+      "plotted": 13354,
+      "pass": true
+    },
+    {
+      "name": "stage_11",
+      "column": "after_11_pairs",
+      "actual": 6240,
+      "plotted": 6240,
+      "pass": true
+    },
+    {
+      "name": "stage_12",
+      "column": "after_12_pairs",
+      "actual": 2462,
+      "plotted": 2462,
+      "pass": true
+    },
+    {
+      "name": "stage_13",
+      "column": "after_13_pairs",
+      "actual": 0,
+      "plotted": 0,
+      "pass": true
+    },
+    {
+      "name": "stage_14",
+      "column": "after_14_pairs",
+      "actual": 0,
+      "plotted": 0,
+      "pass": true
+    },
+    {
+      "name": "candidates",
+      "column": "candidates",
+      "actual": 306339225,
+      "plotted": 306339225,
+      "pass": true
+    },
+    {
+      "name": "pairs_to_empty_first_zero",
+      "column": "pairs_to_empty",
+      "actual": 13,
+      "plotted": 13,
+      "pass": true
+    },
+    {
+      "name": "prediction_frozen",
+      "column": "prediction",
+      "actual": 20.1,
+      "plotted": 20.1,
+      "pass": true
+    },
+    {
+      "name": "E",
+      "column": "E",
+      "actual": -7.14,
+      "plotted": -7.14,
+      "pass": true
+    }
+  ],
+  "input_sha256_verified": 3,
+  "independent_rebuild": "byte-identical PNG, caption and plotted-values JSON",
+  "png": {
+    "size": [
+      1080,
+      1350
+    ],
+    "opaque_black_ground": true,
+    "sha256": "34be40a01b547e177cc8908b93663b46f2996e62c740fbabd7f462b77ba3ec79"
+  },
+  "figure_text_bounds": "PASS: no overflow or pairwise figure-text bounding-box collisions",
+  "notes": [
+    "Measurements use only GAP_09_pairs_k16.csv.",
+    "k, D and scan model are fixed run metadata from the frozen pre-declaration; engine source contributes only its SHA prefix.",
+    "No per-candidate geometry used."
+  ]
+}

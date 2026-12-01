@@ -1,0 +1,4934 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head><title>Near optimal Golomb rulers</title></head>
+
+<body>
+
+<h1>Near optimal Golomb rulers<br>
+
+</h1>
+
+
+
+This is an extension of a <a href="http://www.research.ibm.com/people/s/shearer/grnum.html">table</a>
+
+by James B. Shearer. It shows the number of distinct optimal and
+
+near optimal Golomb Rulers with n marks.<br>
+
+<br>
+
+The first column denotes the number of marks, n,
+
+the second column displays the
+
+length of the shortest rule, k, and the remaining columns show the
+
+number
+
+of distinct rulers with n marks and length k+0, k+1, k+2, etc.<br>
+
+
+
+When you follow a link you will find the list of
+
+the rulers that make up the entry. Note that the linked lists include
+
+all mirror rulers, thus the amount of rulers you will find is twice the
+
+number you see here.<br>
+
+
+
+<br>
+
+
+
+<table border="1" cellpadding="1" cellspacing="0">
+
+
+
+  <tbody>
+
+    <tr>
+
+      <td><b>n<br>
+
+      </b></td>
+
+      <td valign="top"><b>k<br>
+
+      </b></td>
+
+      <td valign="top"><b>0<br>
+
+      </b></td>
+
+      <td valign="top"><b>1<br>
+
+      </b></td>
+
+      <td valign="top"><b>2<br>
+
+      </b></td>
+
+      <td valign="top"><b>3<br>
+
+      </b></td>
+
+      <td valign="top"><b>4<br>
+
+      </b></td>
+
+      <td valign="top"><b>5<br>
+
+      </b></td>
+
+      <td valign="top"><b>6<br>
+
+      </b></td>
+
+      <td valign="top"><b>7<br>
+
+      </b></td>
+
+      <td valign="top"><b>8<br>
+
+      </b></td>
+
+      <td valign="top"><b>9<br>
+
+      </b></td>
+
+      <td valign="top"><b>10<br>
+
+      </b></td>
+
+      <td valign="top"><b>11<br>
+
+      </b></td>
+
+      <td valign="top"><b>12<br>
+
+      </b></td>
+
+      <td valign="top"><b>13<br>
+
+      </b></td>
+
+      <td valign="top"><b>14<br>
+
+      </b></td>
+
+      <td valign="top"><b>15<br>
+
+      </b></td>
+
+      <td valign="top"><b>16<br>
+
+      </b></td>
+
+      <td valign="top"><b>17<br>
+
+      </b></td>
+
+      <td valign="top"><b>18<br>
+
+      </b></td>
+
+      <td valign="top"><b>19<br>
+
+      </b></td>
+
+      <td valign="top"><b>20<br>
+
+      </b></td>
+
+      <td valign="top"><b>21<br>
+
+      </b></td>
+
+      <td valign="top"><b>22<br>
+
+      </b></td>
+
+      <td valign="top"><b>23<br>
+
+      </b></td>
+
+      <td valign="top"><b>24<br>
+
+      </b></td>
+
+      <td valign="top"><b>25<br>
+
+      </b></td>
+
+      <td valign="top"><b>26<br>
+
+      </b></td>
+
+      <td valign="top"><b>27<br>
+
+      </b></td>
+
+      <td valign="top"><b>28<br>
+
+      </b></td>
+
+      <td valign="top"><b>29<br>
+
+      </b></td>
+
+      <td valign="top"><b>30<br>
+
+      </b></td>
+
+      <td valign="top"><b>31<br>
+
+      </b></td>
+
+      <td valign="top"><b>32<br>
+
+      </b></td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>2<br>
+
+      </b></td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>3<br>
+
+      </b></td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">1<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">4<br>
+
+      </td>
+
+      <td valign="top">4<br>
+
+      </td>
+
+      <td valign="top">5<br>
+
+      </td>
+
+      <td valign="top">5<br>
+
+      </td>
+
+      <td valign="top">6<br>
+
+      </td>
+
+      <td valign="top">6<br>
+
+      </td>
+
+      <td valign="top">7<br>
+
+      </td>
+
+      <td valign="top">7<br>
+
+      </td>
+
+      <td valign="top">8<br>
+
+      </td>
+
+      <td valign="top">8<br>
+
+      </td>
+
+      <td valign="top">9<br>
+
+      </td>
+
+      <td valign="top">9<br>
+
+      </td>
+
+      <td valign="top">10<br>
+
+      </td>
+
+      <td valign="top">10<br>
+
+      </td>
+
+      <td valign="top">11<br>
+
+      </td>
+
+      <td valign="top">11<br>
+
+      </td>
+
+      <td valign="top">12<br>
+
+      </td>
+
+      <td valign="top">12<br>
+
+      </td>
+
+      <td valign="top">13<br>
+
+      </td>
+
+      <td valign="top">13<br>
+
+      </td>
+
+      <td valign="top">14<br>
+
+      </td>
+
+      <td valign="top">14<br>
+
+      </td>
+
+      <td valign="top">15<br>
+
+      </td>
+
+      <td valign="top">15<br>
+
+      </td>
+
+      <td valign="top">16<br>
+
+      </td>
+
+      <td valign="top">16<br>
+
+      </td>
+
+      <td valign="top">17<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>4<br>
+
+      </b></td>
+
+      <td valign="top">6<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">4<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">9<br>
+
+      </td>
+
+      <td valign="top">8<br>
+
+      </td>
+
+      <td valign="top">15<br>
+
+      </td>
+
+      <td valign="top">17<br>
+
+      </td>
+
+      <td valign="top">24<br>
+
+      </td>
+
+      <td valign="top">24<br>
+
+      </td>
+
+      <td valign="top">36<br>
+
+      </td>
+
+      <td valign="top">36<br>
+
+      </td>
+
+      <td valign="top">48<br>
+
+      </td>
+
+      <td valign="top">49<br>
+
+      </td>
+
+      <td valign="top">63<br>
+
+      </td>
+
+      <td valign="top">64<br>
+
+      </td>
+
+      <td valign="top">81<br>
+
+      </td>
+
+      <td valign="top">80<br>
+
+      </td>
+
+      <td valign="top">99<br>
+
+      </td>
+
+      <td valign="top">101<br>
+
+      </td>
+
+      <td valign="top">120<br>
+
+      </td>
+
+      <td valign="top">120<br>
+
+      </td>
+
+      <td valign="top">144<br>
+
+      </td>
+
+      <td valign="top">144<br>
+
+      </td>
+
+      <td valign="top">168<br>
+
+      </td>
+
+      <td valign="top">169<br>
+
+      </td>
+
+      <td valign="top">195<br>
+
+      </td>
+
+      <td valign="top">196<br>
+
+      </td>
+
+      <td valign="top">225<br>
+
+      </td>
+
+      <td valign="top">224<br>
+
+      </td>
+
+      <td valign="top">255<br>
+
+      </td>
+
+      <td valign="top">257<br>
+
+      </td>
+
+      <td valign="top">288<br>
+
+      </td>
+
+      <td valign="top">288<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>5<br>
+
+      </b></td>
+
+      <td valign="top">11<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">7<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">14<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">21<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">38<br>
+
+      </td>
+
+      <td valign="top">50<br>
+
+      </td>
+
+      <td valign="top">80<br>
+
+      </td>
+
+      <td valign="top">95<br>
+
+      </td>
+
+      <td valign="top">142<br>
+
+      </td>
+
+      <td valign="top">158<br>
+
+      </td>
+
+      <td valign="top">240<br>
+
+      </td>
+
+      <td valign="top">245<br>
+
+      </td>
+
+      <td valign="top">346<br>
+
+      </td>
+
+      <td valign="top">381<br>
+
+      </td>
+
+      <td valign="top">490<br>
+
+      </td>
+
+      <td valign="top">514<br>
+
+      </td>
+
+      <td valign="top">700<br>
+
+      </td>
+
+      <td valign="top">716<br>
+
+      </td>
+
+      <td valign="top">910<br>
+
+      </td>
+
+      <td valign="top">940<br>
+
+      </td>
+
+      <td valign="top">1182<br>
+
+      </td>
+
+      <td valign="top">1222<br>
+
+      </td>
+
+      <td valign="top">1528<br>
+
+      </td>
+
+      <td valign="top">1528<br>
+
+      </td>
+
+      <td valign="top">1870<br>
+
+      </td>
+
+      <td valign="top">1949<br>
+
+      </td>
+
+      <td valign="top">2310<br>
+
+      </td>
+
+      <td valign="top">2337<br>
+
+      </td>
+
+      <td valign="top">2832<br>
+
+      </td>
+
+      <td valign="top">2850<br>
+
+      </td>
+
+      <td valign="top">3360<br>
+
+      </td>
+
+      <td valign="top">3415<br>
+
+      </td>
+
+      <td valign="top">3986<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>6<br>
+
+      </b></td>
+
+      <td valign="top">17<br>
+
+      </td>
+
+      <td valign="top">4<br>
+
+      </td>
+
+      <td valign="top">4<br>
+
+      </td>
+
+      <td valign="top">20<br>
+
+      </td>
+
+      <td valign="top">35<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">86<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">101<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">203<br>
+
+      </td>
+
+      <td valign="top">282<br>
+
+      </td>
+
+      <td valign="top">419<br>
+
+      </td>
+
+      <td valign="top">520<br>
+
+      </td>
+
+      <td valign="top">861<br>
+
+      </td>
+
+      <td valign="top">1007<br>
+
+      </td>
+
+      <td valign="top">1442<br>
+
+      </td>
+
+      <td valign="top">1622<br>
+
+      </td>
+
+      <td valign="top">2312<br>
+
+      </td>
+
+      <td valign="top">2633<br>
+
+      </td>
+
+      <td valign="top">3626<br>
+
+      </td>
+
+      <td valign="top">3865<br>
+
+      </td>
+
+      <td valign="top">5158<br>
+
+      </td>
+
+      <td valign="top">5805<br>
+
+      </td>
+
+      <td valign="top">7397<br>
+
+      </td>
+
+      <td valign="top">7862<br>
+
+      </td>
+
+      <td valign="top">10337<br>
+
+      </td>
+
+      <td valign="top">10856<br>
+
+      </td>
+
+      <td valign="top">13704<br>
+
+      </td>
+
+      <td valign="top">14495<br>
+
+      </td>
+
+      <td valign="top">18027<br>
+
+      </td>
+
+      <td valign="top">19043<br>
+
+      </td>
+
+      <td valign="top">23536<br>
+
+      </td>
+
+      <td valign="top">24188<br>
+
+      </td>
+
+      <td valign="top">29689<br>
+
+      </td>
+
+      <td valign="top">31271<br>
+
+      </td>
+
+      <td valign="top">37282<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>7<br>
+
+      </b></td>
+
+      <td valign="top">25<br>
+
+      </td>
+
+      <td valign="top">5<br>
+
+      </td>
+
+      <td valign="top">7<br>
+
+      </td>
+
+      <td valign="top">20<br>
+
+      </td>
+
+      <td valign="top">60<br>
+
+      </td>
+
+      <td valign="top">147<br>
+
+      </td>
+
+      <td valign="top">190<br>
+
+      </td>
+
+      <td valign="top">429<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">655<br>
+
+      </td>
+
+      <td valign="top">1048<br>
+
+      </td>
+
+      <td valign="top">1400<br>
+
+      </td>
+
+      <td valign="top">2305<br>
+
+      </td>
+
+      <td valign="top">3014<br>
+
+      </td>
+
+      <td valign="top">4618<br>
+
+      </td>
+
+      <td valign="top">5518<br>
+
+      </td>
+
+      <td valign="top">8359<br>
+
+      </td>
+
+      <td valign="top">9901<br>
+
+      </td>
+
+      <td valign="top">14187<br>
+
+      </td>
+
+      <td valign="top">16190<br>
+
+      </td>
+
+      <td valign="top">22724<br>
+
+      </td>
+
+      <td valign="top">26140<br>
+
+      </td>
+
+      <td valign="top">35559<br>
+
+      </td>
+
+      <td valign="top">38997<br>
+
+      </td>
+
+      <td valign="top">52598<br>
+
+      </td>
+
+      <td valign="top">59210<br>
+
+      </td>
+
+      <td valign="top">76267<br>
+
+      </td>
+
+      <td valign="top">82259<br>
+
+      </td>
+
+      <td valign="top">108929<br>
+
+      </td>
+
+      <td valign="top">117523<br>
+
+      </td>
+
+      <td valign="top">148679<br>
+
+      </td>
+
+      <td valign="top">160353<br>
+
+      </td>
+
+      <td valign="top">199597<br>
+
+      </td>
+
+      <td valign="top">216378<br>
+
+      </td>
+
+      <td valign="top">270378<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>8<br>
+
+      </b></td>
+
+      <td valign="top">34<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">9<br>
+
+      </td>
+
+      <td valign="top">14<br>
+
+      </td>
+
+      <td valign="top">48<br>
+
+      </td>
+
+      <td valign="top">91<br>
+
+      </td>
+
+      <td valign="top">192<br>
+
+      </td>
+
+      <td valign="top">379<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">763<br>
+
+      </td>
+
+      <td valign="top">1102<br>
+
+      </td>
+
+      <td valign="top">2155<br>
+
+      </td>
+
+      <td valign="top">3194<br>
+
+      </td>
+
+      <td valign="top">5281<br>
+
+      </td>
+
+      <td valign="top">7202<br>
+
+      </td>
+
+      <td valign="top">11552<br>
+
+      </td>
+
+      <td valign="top">15314<br>
+
+      </td>
+
+      <td valign="top">23052<br>
+
+      </td>
+
+      <td valign="top">28876<br>
+
+      </td>
+
+      <td valign="top">43038<br>
+
+      </td>
+
+      <td valign="top">53812<br>
+
+      </td>
+
+      <td valign="top">76454<br>
+
+      </td>
+
+      <td valign="top">91137<br>
+
+      </td>
+
+      <td valign="top">125713<br>
+
+      </td>
+
+      <td valign="top">152571<br>
+
+      </td>
+
+      <td valign="top">207023<br>
+
+      </td>
+
+      <td valign="top">237707<br>
+
+      </td>
+
+      <td valign="top">321495<br>
+
+      </td>
+
+      <td valign="top">370449<br>
+
+      </td>
+
+      <td valign="top">486564<br>
+
+      </td>
+
+      <td valign="top">546975<br>
+
+      </td>
+
+      <td valign="top">721296<br>
+
+      </td>
+
+      <td valign="top">808925<br>
+
+      </td>
+
+      <td valign="top">1026083<br>
+
+      </td>
+
+      <td valign="top">1138979<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>9<br>
+
+      </b></td>
+
+      <td valign="top">44<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">4<br>
+
+      </td>
+
+      <td valign="top">4<br>
+
+      </td>
+
+      <td valign="top">21<br>
+
+      </td>
+
+      <td valign="top">40<br>
+
+      </td>
+
+      <td valign="top">96<br>
+
+      </td>
+
+      <td valign="top">167<br>
+
+      </td>
+
+      <td valign="top">398<br>
+
+      </td>
+
+      <td valign="top">699<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">1425<br>
+
+      </td>
+
+      <td valign="top">2097<br>
+
+      </td>
+
+      <td valign="top">4101<br>
+
+      </td>
+
+      <td valign="top">6094<br>
+
+      </td>
+
+      <td valign="top">10423<br>
+
+      </td>
+
+      <td valign="top">14551<br>
+
+      </td>
+
+      <td valign="top">24434<br>
+
+      </td>
+
+      <td valign="top">33204<br>
+
+      </td>
+
+      <td valign="top">52330<br>
+
+      </td>
+
+      <td valign="top">68791<br>
+
+      </td>
+
+      <td valign="top">105890<br>
+
+      </td>
+
+      <td valign="top">136778<br>
+
+      </td>
+
+      <td valign="top">199772<br>
+
+      </td>
+
+      <td valign="top">246891<br>
+
+      </td>
+
+      <td valign="top">359357<br>
+
+      </td>
+
+      <td valign="top">448222<br>
+
+      </td>
+
+      <td valign="top">625208<br>
+
+      </td>
+
+      <td valign="top">747885<br>
+
+      </td>
+
+      <td valign="top">1039476<br>
+
+      </td>
+
+      <td valign="top">1251035<br>
+
+      </td>
+
+      <td valign="top">1677087<br>
+
+      </td>
+
+      <td valign="top">1964737<br>
+
+      </td>
+
+      <td valign="top">2632035<br>
+
+      </td>
+
+      <td valign="top">3077353<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>10<br>
+
+      </b></td>
+
+      <td valign="top">55<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">14<br>
+
+      </td>
+
+      <td valign="top">31<br>
+
+      </td>
+
+      <td valign="top">74<br>
+
+      </td>
+
+      <td valign="top">189<br>
+
+      </td>
+
+      <td valign="top">357<br>
+
+      </td>
+
+      <td valign="top">660<br>
+
+      </td>
+
+      <td valign="top">1159<br>
+
+      </td>
+
+      <td valign="top">2224<br>
+
+      </td>
+
+      <td valign="top">3696<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">6681<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">10306<br>
+
+      </td>
+
+      <td valign="top">17924<br>
+
+      </td>
+
+      <td valign="top">27062<br>
+
+      </td>
+
+      <td valign="top">44011<br>
+
+      </td>
+
+      <td valign="top">62046<br>
+
+      </td>
+
+      <td valign="top">101360<br>
+
+      </td>
+
+      <td valign="top">137989<br>
+
+      </td>
+
+      <td valign="top">210625<br>
+
+      </td>
+
+      <td valign="top">279484<br>
+
+      </td>
+
+      <td valign="top">425174<br>
+
+      </td>
+
+      <td valign="top">557424<br>
+
+      </td>
+
+      <td valign="top">827708<br>
+
+      </td>
+
+      <td valign="top">1034911<br>
+
+      </td>
+
+      <td valign="top">1498366<br>
+
+      </td>
+
+      <td valign="top">1865041<br>
+
+      </td>
+
+      <td valign="top">2637004<br>
+
+      </td>
+
+      <td valign="top">3233218<br>
+
+      </td>
+
+      <td valign="top">4508361<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>11<br>
+
+      </b></td>
+
+      <td valign="top">72<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">11<br>
+
+      </td>
+
+      <td valign="top">12<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">40<br>
+
+      </td>
+
+      <td valign="top">69<br>
+
+      </td>
+
+      <td valign="top">110<br>
+
+      </td>
+
+      <td valign="top">258<br>
+
+      </td>
+
+      <td valign="top">526<br>
+
+      </td>
+
+      <td valign="top">1064<br>
+
+      </td>
+
+      <td valign="top">1780<br>
+
+      </td>
+
+      <td valign="top">3404<br>
+
+      </td>
+
+      <td valign="top">5524<br>
+
+      </td>
+
+      <td valign="top">10387<br>
+
+      </td>
+
+      <td valign="top">16214<br>
+
+      </td>
+
+      <td valign="top">27770<br>
+
+      </td>
+
+      <td valign="top">41745<br>
+
+      </td>
+
+      <td valign="top">68634<br>
+
+      </td>
+
+      <td valign="top">102555<br>
+
+      </td>
+
+      <td valign="top">159546<br>
+
+      </td>
+
+      <td valign="top">227612<br>
+
+      </td>
+
+      <td valign="top">357487<br>
+
+      </td>
+
+      <td valign="top">489090<br>
+
+      </td>
+
+      <td valign="top">747516<br>
+
+      </td>
+
+      <td valign="top">1008317<br>
+
+      </td>
+
+      <td valign="top">1483472<br>
+
+      </td>
+
+      <td valign="top">1950893<br>
+
+      </td>
+
+      <td valign="top">2874753<br>
+
+      </td>
+
+      <td valign="top">3716407<br>
+
+      </td>
+
+      <td valign="top">5287110<br>
+
+      </td>
+
+      <td valign="top">6728721<br>
+
+      </td>
+
+      <td valign="top">9456371<br>
+
+      </td>
+
+      <td valign="top">11893348<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>12<br>
+
+      </b></td>
+
+      <td valign="top">85<br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k0">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k1">0</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k2">0</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k3">0</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k4">0</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k5">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k6">5</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k7">9</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k8">23</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k9">41</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt12.html#k10">107</a><br>
+
+      </td>
+
+      <td valign="top">208<br>
+
+      </td>
+
+      <td valign="top">372<br>
+
+      </td>
+
+      <td valign="top">759<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">1498<br>
+
+      </td>
+
+      <td valign="top">2487<br>
+
+      </td>
+
+      <td valign="top">4779<br>
+
+      </td>
+
+      <td valign="top">7765<br>
+
+      </td>
+
+      <td valign="top">14051<br>
+
+      </td>
+
+      <td valign="top">21511<br>
+
+      </td>
+
+      <td valign="top">37226<br>
+
+      </td>
+
+      <td valign="top">57040<br>
+
+      </td>
+
+      <td valign="top">94323<br>
+
+      </td>
+
+      <td valign="top">140717<br>
+
+      </td>
+
+      <td valign="top">225673<br>
+
+      </td>
+
+      <td valign="top">323491<br>
+
+      </td>
+
+      <td valign="top">512858<br>
+
+      </td>
+
+      <td valign="top">709497<br>
+
+      </td>
+
+      <td valign="top">1094225<br>
+
+      </td>
+
+      <td valign="top">1503118<br>
+
+      </td>
+
+      <td valign="top">2262643<br>
+
+      </td>
+
+      <td valign="top">3044549<br>
+
+      </td>
+
+      <td valign="top">4522366<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>13<br>
+
+      </b></td>
+
+      <td valign="top">106<br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k0">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k1">0</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k2">0</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k3">3</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k4">3</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k5">9</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k6">21</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k7">28</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt13.html#k8">72</a><br>
+
+      </td>
+
+      <td valign="top">147<br>
+
+      </td>
+
+      <td valign="top">277<br>
+
+      </td>
+
+      <td valign="top">564<br>
+
+      </td>
+
+      <td valign="top">989<br>
+
+      </td>
+
+      <td valign="top">1900<br>
+
+      </td>
+
+      <td valign="top">3094<br>
+
+      </td>
+
+      <td valign="top">5763<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">9194<br>
+
+      </td>
+
+      <td valign="top">16248<br>
+
+      </td>
+
+      <td valign="top">25678<br>
+
+      </td>
+
+      <td valign="top">43800<br>
+
+      </td>
+
+      <td valign="top">66374<br>
+
+      </td>
+
+      <td valign="top">110192<br>
+
+      </td>
+
+      <td valign="top">164396<br>
+
+      </td>
+
+      <td valign="top">265312<br>
+
+      </td>
+
+      <td valign="top">387241<br>
+
+      </td>
+
+      <td valign="top">610290<br>
+
+      </td>
+
+      <td valign="top">863662<br>
+
+      </td>
+
+      <td valign="top">1334752<br>
+
+      </td>
+
+      <td valign="top">1864878<br>
+
+      </td>
+
+      <td valign="top">2847518<br>
+
+      </td>
+
+      <td valign="top">3880399<br>
+
+      </td>
+
+      <td valign="top">5781503<br>
+
+      </td>
+
+      <td valign="top">7775078<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>14<br>
+
+      </b></td>
+
+      <td valign="top">127<br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k0">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k1">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k2">3</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k3">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k4">6</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k5">4</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k6">10</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k7">26</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k8">45</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt14.html#k9">96</a><br>
+
+      </td>
+
+      <td valign="top">188<br>
+
+      </td>
+
+      <td valign="top">309<br>
+
+      </td>
+
+      <td valign="top">651<br>
+
+      </td>
+
+      <td valign="top">1099<br>
+
+      </td>
+
+      <td valign="top">1963<br>
+
+      </td>
+
+      <td valign="top">3327<br>
+
+      </td>
+
+      <td valign="top">5944<br>
+
+      </td>
+
+      <td valign="top">9572<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">16868<br>
+
+      </td>
+
+      <td valign="top">26048<br>
+
+      </td>
+
+      <td valign="top">43609<br>
+
+      </td>
+
+      <td valign="top">67045<br>
+
+      </td>
+
+      <td valign="top">110306<br>
+
+      </td>
+
+      <td valign="top">165023<br>
+
+      </td>
+
+      <td valign="top">264965<br>
+
+      </td>
+
+      <td valign="top">385751<br>
+
+      </td>
+
+      <td valign="top">614417<br>
+
+      </td>
+
+      <td valign="top">873331<br>
+
+      </td>
+
+      <td valign="top">1360677<br>
+
+      </td>
+
+      <td valign="top">1914902<br>
+
+      </td>
+
+      <td valign="top">2920443<br>
+
+      </td>
+
+      <td valign="top">4048850<br>
+
+      </td>
+
+      <td valign="top">6088016<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>15<br>
+
+      </b></td>
+
+      <td valign="top">151<br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k0">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k1">2</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k2">2</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k3">0</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k4">5</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k5">7</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k6">12</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k7">16</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k8">49</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt15.html#k9">100</a><br>
+
+      </td>
+
+      <td valign="top">181<br>
+
+      </td>
+
+      <td valign="top">319<br>
+
+      </td>
+
+      <td valign="top">599<br>
+
+      </td>
+
+      <td valign="top">1026<br>
+
+      </td>
+
+      <td valign="top">1745<br>
+
+      </td>
+
+      <td valign="top">2980<br>
+
+      </td>
+
+      <td valign="top">5188<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">8145<br>
+
+      </td>
+
+      <td valign="top">13968<br>
+
+      </td>
+
+      <td valign="top">21794<br>
+
+      </td>
+
+      <td valign="top">36614<br>
+
+      </td>
+
+      <td valign="top">55345<br>
+
+      </td>
+
+      <td valign="top">91254<br>
+
+      </td>
+
+      <td valign="top">136641 <br>
+
+      </td>
+
+      <td valign="top">219558<br>
+
+      </td>
+
+      <td valign="top">321815<br>
+
+      </td>
+
+      <td valign="top">508765<br>
+
+      </td>
+
+      <td valign="top">733842<br>
+
+      </td>
+
+      <td valign="top">1141168<br>
+
+      </td>
+
+      <td valign="top">1624314<br>
+
+      </td>
+
+      <td valign="top">2481160 <br>
+
+      </td>
+
+      <td valign="top">3465920<br>
+
+      </td>
+
+      <td valign="top">5231327<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>16<br>
+
+      </b></td>
+
+      <td valign="top">177<br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt16.html#k0">1<br>
+
+      </a></td>
+
+      <td valign="top"><a href="nearopt16.html#k1">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt16.html#k2">3</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt16.html#k3">3</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt16.html#k4">6</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt16.html#k5">7</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt16.html#k6">18</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt16.html#k7">21</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt16.html#k8">44</a><br>
+
+      </td>
+
+      <td valign="top">82<br>
+
+      </td>
+
+      <td valign="top">149<br>
+
+      </td>
+
+      <td valign="top">253<br>
+
+      </td>
+
+      <td valign="top">458<br>
+
+      </td>
+
+      <td valign="top">739<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">1240<br>
+
+      </td>
+
+      <td valign="top">2124<br>
+
+      </td>
+
+      <td valign="top">3641<br>
+
+      </td>
+
+      <td valign="top">5753<br>
+
+      </td>
+
+      <td valign="top">10006<br>
+
+      </td>
+
+      <td valign="top">15386<br>
+
+      </td>
+
+      <td valign="top">24976<br>
+
+      </td>
+
+      <td valign="top">38827<br>
+
+      </td>
+
+      <td valign="top">62974<br>
+
+      </td>
+
+      <td valign="top">93539<br>
+
+      </td>
+
+      <td valign="top">150742<br>
+
+      </td>
+
+      <td valign="top">221435<br>
+
+      </td>
+
+      <td valign="top">349663<br>
+
+      </td>
+
+      <td valign="top">506559<br>
+
+      </td>
+
+      <td valign="top">788334<br>
+
+      </td>
+
+      <td valign="top">1125124<br>
+
+      </td>
+
+      <td valign="top">1726467<br>
+
+      </td>
+
+      <td valign="top">2431036<br>
+
+      </td>
+
+      <td valign="top">3675651<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>17<br>
+
+      </b></td>
+
+      <td valign="top">199<br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k0">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k1">0</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k2">2</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k3">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k4">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k5">0</a><br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top"><a href="nearopt17.html#k6">2</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k7">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k8">3</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k9">1</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k10">6</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k11">6</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k12">9</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k13">17</a><br>
+
+      </td>
+
+      <td valign="top"><a href="nearopt17.html#k14">40</a><br>
+
+      </td>
+
+      <td valign="top">53<br>
+
+      </td>
+
+      <td valign="top">87<br>
+
+      </td>
+
+      <td valign="top">185<br>
+
+      </td>
+
+      <td valign="top">303<br>
+
+      </td>
+
+      <td valign="top">417<br>
+
+      </td>
+
+      <td valign="top">809<br>
+
+      </td>
+
+      <td valign="top">1299<br>
+
+      </td>
+
+      <td valign="top">2212<br>
+
+      </td>
+
+      <td valign="top">3373<br>
+
+      </td>
+
+      <td valign="top">5577<br>
+
+      </td>
+
+      <td valign="top">8780<br>
+
+      </td>
+
+      <td valign="top">14763<br>
+
+      </td>
+
+      <td valign="top">21953<br>
+
+      </td>
+
+      <td valign="top">35487<br>
+
+      </td>
+
+      <td valign="top">53620<br>
+
+      </td>
+
+      <td valign="top">85175<br>
+
+      </td>
+
+      <td valign="top">125486<br>
+
+      </td>
+
+      <td valign="top">196682<br>
+
+      </td>
+
+    </tr>
+
+    
+
+    
+
+    
+
+  </tbody>
+
+</table>
+
+
+
+<br>
+
+
+
+<br>
+
+
+
+<table border="1" cellpadding="1" cellspacing="0">
+
+
+
+  <tbody>
+
+    <tr>
+
+      <td valign="top"><b>n<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>k<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>0<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>1<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>2<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>3<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>4<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>5<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>6<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>7<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>8<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>9<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>10<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>11<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>12<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>13<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>14<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>15<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>16<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>17<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>18<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>19<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>20<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>21<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>22<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>23<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>24<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>25<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>26<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>27<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>28<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>29<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>30<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>31<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>32<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>33<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>34<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>35<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>36<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>37<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>38<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>39<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>40<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>41<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>42<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>43<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>44<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>45<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>46<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>47<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>48<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>49<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>50<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>51<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top"><b>52<br>
+
+      </b>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b><a href="18p48.zip">18</a><br>
+
+      </b>
+
+      </td>
+
+      <td valign="top">216<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">4<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">9<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">17<br>
+
+      </td>
+
+      <td valign="top">19<br>
+
+      </td>
+
+      <td valign="top">32<br>
+
+      </td>
+
+      <td valign="top">51<br>
+
+      </td>
+
+      <td valign="top">113<br>
+
+      </td>
+
+      <td valign="top">124<br>
+
+      </td>
+
+      <td valign="top">242<br>
+
+      </td>
+
+      <td valign="top">401<br>
+
+      </td>
+
+      <td valign="top">656<br>
+
+      </td>
+
+      <td valign="top">1058<br>
+
+      </td>
+
+      <td valign="top">1683<br>
+
+      </td>
+
+      <td valign="top">2762<br>
+
+      </td>
+
+      <td valign="top">4279<br>
+
+      </td>
+
+      <td valign="top">6975<br>
+
+      </td>
+
+      <td valign="top">10406<br>
+
+      </td>
+
+      <td valign="top">16802<br>
+
+      </td>
+
+      <td valign="top">25069<br>
+
+      </td>
+
+      <td valign="top">39428<br>
+
+      </td>
+
+      <td valign="top">58438<br>
+
+      </td>
+
+      <td valign="top">90823<br>
+
+      </td>
+
+      <td valign="top">132752<br>
+
+      </td>
+
+      <td valign="top">204326<br>
+
+      </td>
+
+      <td valign="top">297366<br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b><a href="19p48.zip">19</a><br>
+
+      </b>
+
+      </td>
+
+      <td valign="top">246<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">5<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">5<br>
+
+      </td>
+
+      <td valign="top">5<br>
+
+      </td>
+
+      <td valign="top">10<br>
+
+      </td>
+
+      <td valign="top">18<br>
+
+      </td>
+
+      <td valign="top">46<br>
+
+      </td>
+
+      <td valign="top">73<br>
+
+      </td>
+
+      <td valign="top">84<br>
+
+      </td>
+
+      <td valign="top">185<br>
+
+      </td>
+
+      <td valign="top">263<br>
+
+      </td>
+
+      <td valign="top">415<br>
+
+      </td>
+
+      <td valign="top">647<br>
+
+      </td>
+
+      <td valign="top">1112<br>
+
+      </td>
+
+      <td valign="top">1578<br>
+
+      </td>
+
+      <td valign="top">2647<br>
+
+      </td>
+
+      <td valign="top">3963<br>
+
+      </td>
+
+      <td valign="top">6302<br>
+
+      </td>
+
+      <td valign="top">9559<br>
+
+      </td>
+
+      <td valign="top">14784<br>
+
+      </td>
+
+      <td valign="top">22110<br>
+
+      </td>
+
+      <td valign="top">34197<br>
+
+      </td>
+
+      <td valign="top">49868<br>
+
+      </td>
+      
+      <td valign="top">76972<br>
+
+      </td>
+      
+      <td valign="top">111066<br>
+
+      </td>
+      
+      <td valign="top">169746<br>
+
+      </td>
+      
+      <td valign="top">242800<br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b><a href="20p13.zip">20</a><br>
+
+      </b>
+
+      </td>
+
+      <td valign="top">283<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top">3<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">2<br>
+
+      </td>
+
+      <td valign="top">0<br>
+
+      </td>
+
+      <td valign="top">5<br>
+
+      </td>
+
+      <td valign="top">4<br>
+
+      </td>
+
+      <td valign="top">5<br>
+
+      </td>
+
+      <td valign="top">12<br>
+
+      </td>
+
+      <td valign="top">15<br>
+
+      </td>
+
+      <td valign="top">27<br>
+
+      </td>
+
+      <td valign="top">53<br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>21<br>
+
+      </b>
+
+      </td>
+
+      <td valign="top">333<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+    </tr><tr>
+
+      <td valign="top"><b>22<br>
+
+      </b></td>
+
+      <td valign="top">356<br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td valign="top"><b>23<br>
+
+      </b></td>
+
+      <td valign="top">372<br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+    </tr>
+
+
+    <tr>
+
+      <td valign="top"><b>24<br>
+
+      </b></td>
+
+      <td valign="top">425<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td bgcolor="#ff9966" valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+
+    </tr>
+
+
+    <tr>
+
+      <td valign="top"><b>25<br>
+
+      </b></td>
+
+      <td valign="top">480<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td bgcolor="#ff9966" valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+
+    </tr>
+
+
+    <tr>
+
+      <td valign="top"><b>26<br>
+
+      </b></td>
+
+      <td valign="top">492<br>
+
+      </td>
+
+      <td valign="top">1<br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+      
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+      <td valign="top"><br>
+
+      </td>
+
+    </tr>
+
+
+  </tbody>
+
+</table>
+
+
+
+<br>
+
+<br>
+
+<br>
+
+<span style="font-weight: bold;">History:</span><br>
+
+<br>
+
+Jun 22, 2009 - Added nogr21+0<br>
+
+Mar 18, 2009 - Didier Levet independently calculates nogr20+32 (This confirms nogr20+13)<br>
+
+Mar 02, 2009 - Added nogr26+0 according to official distributed.net results<br>
+
+Feb 12, 2009 - Apparently distributed.net did search the full nogr24+0, not just smaller rulers<br>
+
+Dec 30, 2008 - Added nogr25+0 according to official distributed.net results<br>
+
+Dec 28, 2008 - Didier Levet independently calculates nogr19+52 and uncovers some accounting errors in the listed nogr19+48 numbers (fixed after a recount)<br>
+
+Jul 30, 2007 - Didier Levet independently confirms nogr18+48<br>
+
+Jan 23, 2005 - Confirmed nogr19+32 and added nogr19+48 (This implicitly reveals nogr20+13)<br>
+
+Jun 17, 2004 - Confirmed nogr18+29 and added nogr18+48 (This implicitly confirms nogr19+20)<br>
+
+Jan 26, 2004 - Confirmed nogr17+14 and added nogr17+32 (This implicitly confirms nogr18+17)<br>
+
+Dec 21, 2003 - Confirmed nogr16+8 and added nogr16+32 (This implicitly confirms nogr17+12)<br>
+
+Dec 02, 2003 - Confirmed nogr15+16 and added nogr15+32 (This implicitly confirms nogr16+8)<br>
+
+Nov 13, 2003 - Confirmed and added new results up to and including nogr14+32 (Thanks to Didier Levet for notifying me about a bug)<br>
+
+Sep 20, 2003 - Created this page based on previous computations<br>
+
+<br>
+
+<br>
+
+</body></html>

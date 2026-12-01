@@ -1,0 +1,5 @@
+PASS calibration (k=6,D=17): atoms=1820 sidon=8 (expect 1820 / 8)
+PASS Pool A (k=7,D=24): atoms=33649 (expect 33649) sidon=0 -> no 7-mark Golomb ruler of length 24
+PASS Pool B (k=8,D=33): atoms=906192 (expect 906192) sidon=0 -> no 8-mark Golomb ruler of length 33
+elapsed 2.2s
+ALL PASS

@@ -1,0 +1,4 @@
+D 33 atoms 5628
+symmetric pool 2814 relevant conditional rows 49578
+surviving 1431
+UNKNOWN pooled solution Optimization terminated successfully. (HiGHS Status 7: Optimal)

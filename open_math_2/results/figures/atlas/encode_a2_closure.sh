@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# Exact fallback after: python3 render_a2_closure.py --no-encode --frames-dir A2_frames
+ffmpeg -hide_banner -n -framerate 30 -start_number 0 -i /workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/figures/atlas/A2_frames/frame_%04d.png -frames:v 480 -an -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p -profile:v high -level:v 4.1 -g 30 -keyint_min 30 -sc_threshold 0 -color_primaries bt709 -color_trc bt709 -colorspace bt709 -movflags +faststart -metadata 'title=Exact GAP-09 closure — fiber 71-75-85' -metadata 'artist=Jeromie Beasley — Sidon Reciprocal Atlas' -metadata 'comment=Exact GAP-09 states; fiber 71-75-85; 30-frame discrete holds' /workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/figures/atlas/A2_closure_animation.mp4

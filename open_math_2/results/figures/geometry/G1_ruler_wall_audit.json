@@ -1,0 +1,2149 @@
+{
+  "attribution_on_face": "Jeromie Beasley",
+  "claim_b": {
+    "noncongruent_by_translation_or_reflection": true,
+    "offsets": {
+      "A": 0.0,
+      "B": 37.0
+    },
+    "rulers": {
+      "A": {
+        "D": 21,
+        "arcs": [
+          {
+            "center": 4.0,
+            "distance": 1,
+            "is_first_landing": true,
+            "midpoint_u": 0.5,
+            "midpoint_v": 7.5,
+            "pair_index_within_distance": 0,
+            "radius": 3.5,
+            "span_u": [
+              0,
+              1
+            ],
+            "span_v": [
+              7,
+              8
+            ]
+          },
+          {
+            "center": 9.5,
+            "distance": 1,
+            "is_first_landing": false,
+            "midpoint_u": 0.5,
+            "midpoint_v": 18.5,
+            "pair_index_within_distance": 1,
+            "radius": 9.0,
+            "span_u": [
+              0,
+              1
+            ],
+            "span_v": [
+              18,
+              19
+            ]
+          },
+          {
+            "center": 13.0,
+            "distance": 1,
+            "is_first_landing": false,
+            "midpoint_u": 7.5,
+            "midpoint_v": 18.5,
+            "pair_index_within_distance": 2,
+            "radius": 5.5,
+            "span_u": [
+              7,
+              8
+            ],
+            "span_v": [
+              18,
+              19
+            ]
+          },
+          {
+            "center": 5.5,
+            "distance": 2,
+            "is_first_landing": false,
+            "midpoint_u": 2.0,
+            "midpoint_v": 9.0,
+            "pair_index_within_distance": 0,
+            "radius": 3.5,
+            "span_u": [
+              1,
+              3
+            ],
+            "span_v": [
+              8,
+              10
+            ]
+          },
+          {
+            "center": 11.0,
+            "distance": 2,
+            "is_first_landing": false,
+            "midpoint_u": 2.0,
+            "midpoint_v": 20.0,
+            "pair_index_within_distance": 1,
+            "radius": 9.0,
+            "span_u": [
+              1,
+              3
+            ],
+            "span_v": [
+              19,
+              21
+            ]
+          },
+          {
+            "center": 14.5,
+            "distance": 2,
+            "is_first_landing": false,
+            "midpoint_u": 9.0,
+            "midpoint_v": 20.0,
+            "pair_index_within_distance": 2,
+            "radius": 5.5,
+            "span_u": [
+              8,
+              10
+            ],
+            "span_v": [
+              19,
+              21
+            ]
+          },
+          {
+            "center": 5.0,
+            "distance": 3,
+            "is_first_landing": false,
+            "midpoint_u": 1.5,
+            "midpoint_v": 8.5,
+            "pair_index_within_distance": 0,
+            "radius": 3.5,
+            "span_u": [
+              0,
+              3
+            ],
+            "span_v": [
+              7,
+              10
+            ]
+          },
+          {
+            "center": 10.5,
+            "distance": 3,
+            "is_first_landing": false,
+            "midpoint_u": 1.5,
+            "midpoint_v": 19.5,
+            "pair_index_within_distance": 1,
+            "radius": 9.0,
+            "span_u": [
+              0,
+              3
+            ],
+            "span_v": [
+              18,
+              21
+            ]
+          },
+          {
+            "center": 14.0,
+            "distance": 3,
+            "is_first_landing": false,
+            "midpoint_u": 8.5,
+            "midpoint_v": 19.5,
+            "pair_index_within_distance": 2,
+            "radius": 5.5,
+            "span_u": [
+              7,
+              10
+            ],
+            "span_v": [
+              18,
+              21
+            ]
+          },
+          {
+            "center": 4.0,
+            "distance": 7,
+            "is_first_landing": true,
+            "midpoint_u": 3.5,
+            "midpoint_v": 4.5,
+            "pair_index_within_distance": 0,
+            "radius": 0.5,
+            "span_u": [
+              0,
+              7
+            ],
+            "span_v": [
+              1,
+              8
+            ]
+          },
+          {
+            "center": 5.0,
+            "distance": 7,
+            "is_first_landing": false,
+            "midpoint_u": 3.5,
+            "midpoint_v": 6.5,
+            "pair_index_within_distance": 1,
+            "radius": 1.5,
+            "span_u": [
+              0,
+              7
+            ],
+            "span_v": [
+              3,
+              10
+            ]
+          },
+          {
+            "center": 5.5,
+            "distance": 7,
+            "is_first_landing": false,
+            "midpoint_u": 4.5,
+            "midpoint_v": 6.5,
+            "pair_index_within_distance": 2,
+            "radius": 1.0,
+            "span_u": [
+              1,
+              8
+            ],
+            "span_v": [
+              3,
+              10
+            ]
+          },
+          {
+            "center": 9.0,
+            "distance": 8,
+            "is_first_landing": false,
+            "midpoint_u": 4.0,
+            "midpoint_v": 14.0,
+            "pair_index_within_distance": 0,
+            "radius": 5.0,
+            "span_u": [
+              0,
+              8
+            ],
+            "span_v": [
+              10,
+              18
+            ]
+          },
+          {
+            "center": 10.0,
+            "distance": 9,
+            "is_first_landing": false,
+            "midpoint_u": 5.5,
+            "midpoint_v": 14.5,
+            "pair_index_within_distance": 0,
+            "radius": 4.5,
+            "span_u": [
+              1,
+              10
+            ],
+            "span_v": [
+              10,
+              19
+            ]
+          },
+          {
+            "center": 9.0,
+            "distance": 10,
+            "is_first_landing": false,
+            "midpoint_u": 5.0,
+            "midpoint_v": 13.0,
+            "pair_index_within_distance": 0,
+            "radius": 4.0,
+            "span_u": [
+              0,
+              10
+            ],
+            "span_v": [
+              8,
+              18
+            ]
+          },
+          {
+            "center": 13.0,
+            "distance": 11,
+            "is_first_landing": false,
+            "midpoint_u": 12.5,
+            "midpoint_v": 13.5,
+            "pair_index_within_distance": 0,
+            "radius": 0.5,
+            "span_u": [
+              7,
+              18
+            ],
+            "span_v": [
+              8,
+              19
+            ]
+          },
+          {
+            "center": 14.0,
+            "distance": 11,
+            "is_first_landing": false,
+            "midpoint_u": 12.5,
+            "midpoint_v": 15.5,
+            "pair_index_within_distance": 1,
+            "radius": 1.5,
+            "span_u": [
+              7,
+              18
+            ],
+            "span_v": [
+              10,
+              21
+            ]
+          },
+          {
+            "center": 14.5,
+            "distance": 11,
+            "is_first_landing": false,
+            "midpoint_u": 13.5,
+            "midpoint_v": 15.5,
+            "pair_index_within_distance": 2,
+            "radius": 1.0,
+            "span_u": [
+              8,
+              19
+            ],
+            "span_v": [
+              10,
+              21
+            ]
+          },
+          {
+            "center": 9.5,
+            "distance": 18,
+            "is_first_landing": false,
+            "midpoint_u": 9.0,
+            "midpoint_v": 10.0,
+            "pair_index_within_distance": 0,
+            "radius": 0.5,
+            "span_u": [
+              0,
+              18
+            ],
+            "span_v": [
+              1,
+              19
+            ]
+          },
+          {
+            "center": 10.5,
+            "distance": 18,
+            "is_first_landing": false,
+            "midpoint_u": 9.0,
+            "midpoint_v": 12.0,
+            "pair_index_within_distance": 1,
+            "radius": 1.5,
+            "span_u": [
+              0,
+              18
+            ],
+            "span_v": [
+              3,
+              21
+            ]
+          },
+          {
+            "center": 11.0,
+            "distance": 18,
+            "is_first_landing": false,
+            "midpoint_u": 10.0,
+            "midpoint_v": 12.0,
+            "pair_index_within_distance": 2,
+            "radius": 1.0,
+            "span_u": [
+              1,
+              19
+            ],
+            "span_v": [
+              3,
+              21
+            ]
+          }
+        ],
+        "first_events": [
+          {
+            "distance": 7,
+            "new_pair": [
+              1,
+              8
+            ],
+            "previous_pair": [
+              0,
+              7
+            ]
+          },
+          {
+            "distance": 1,
+            "new_pair": [
+              7,
+              8
+            ],
+            "previous_pair": [
+              0,
+              1
+            ]
+          }
+        ],
+        "first_landing": 8,
+        "first_mark_index": 4,
+        "k": 9,
+        "marks": [
+          0,
+          1,
+          3,
+          7,
+          8,
+          10,
+          18,
+          19,
+          21
+        ],
+        "tag_count": 36
+      },
+      "B": {
+        "D": 21,
+        "arcs": [
+          {
+            "center": 6.0,
+            "distance": 1,
+            "is_first_landing": false,
+            "midpoint_u": 2.5,
+            "midpoint_v": 9.5,
+            "pair_index_within_distance": 0,
+            "radius": 3.5,
+            "span_u": [
+              2,
+              3
+            ],
+            "span_v": [
+              9,
+              10
+            ]
+          },
+          {
+            "center": 11.5,
+            "distance": 1,
+            "is_first_landing": false,
+            "midpoint_u": 2.5,
+            "midpoint_v": 20.5,
+            "pair_index_within_distance": 1,
+            "radius": 9.0,
+            "span_u": [
+              2,
+              3
+            ],
+            "span_v": [
+              20,
+              21
+            ]
+          },
+          {
+            "center": 15.0,
+            "distance": 1,
+            "is_first_landing": false,
+            "midpoint_u": 9.5,
+            "midpoint_v": 20.5,
+            "pair_index_within_distance": 2,
+            "radius": 5.5,
+            "span_u": [
+              9,
+              10
+            ],
+            "span_v": [
+              20,
+              21
+            ]
+          },
+          {
+            "center": 4.5,
+            "distance": 2,
+            "is_first_landing": true,
+            "midpoint_u": 1.0,
+            "midpoint_v": 8.0,
+            "pair_index_within_distance": 0,
+            "radius": 3.5,
+            "span_u": [
+              0,
+              2
+            ],
+            "span_v": [
+              7,
+              9
+            ]
+          },
+          {
+            "center": 10.0,
+            "distance": 2,
+            "is_first_landing": false,
+            "midpoint_u": 1.0,
+            "midpoint_v": 19.0,
+            "pair_index_within_distance": 1,
+            "radius": 9.0,
+            "span_u": [
+              0,
+              2
+            ],
+            "span_v": [
+              18,
+              20
+            ]
+          },
+          {
+            "center": 13.5,
+            "distance": 2,
+            "is_first_landing": false,
+            "midpoint_u": 8.0,
+            "midpoint_v": 19.0,
+            "pair_index_within_distance": 2,
+            "radius": 5.5,
+            "span_u": [
+              7,
+              9
+            ],
+            "span_v": [
+              18,
+              20
+            ]
+          },
+          {
+            "center": 5.0,
+            "distance": 3,
+            "is_first_landing": false,
+            "midpoint_u": 1.5,
+            "midpoint_v": 8.5,
+            "pair_index_within_distance": 0,
+            "radius": 3.5,
+            "span_u": [
+              0,
+              3
+            ],
+            "span_v": [
+              7,
+              10
+            ]
+          },
+          {
+            "center": 10.5,
+            "distance": 3,
+            "is_first_landing": false,
+            "midpoint_u": 1.5,
+            "midpoint_v": 19.5,
+            "pair_index_within_distance": 1,
+            "radius": 9.0,
+            "span_u": [
+              0,
+              3
+            ],
+            "span_v": [
+              18,
+              21
+            ]
+          },
+          {
+            "center": 14.0,
+            "distance": 3,
+            "is_first_landing": false,
+            "midpoint_u": 8.5,
+            "midpoint_v": 19.5,
+            "pair_index_within_distance": 2,
+            "radius": 5.5,
+            "span_u": [
+              7,
+              10
+            ],
+            "span_v": [
+              18,
+              21
+            ]
+          },
+          {
+            "center": 4.5,
+            "distance": 7,
+            "is_first_landing": true,
+            "midpoint_u": 3.5,
+            "midpoint_v": 5.5,
+            "pair_index_within_distance": 0,
+            "radius": 1.0,
+            "span_u": [
+              0,
+              7
+            ],
+            "span_v": [
+              2,
+              9
+            ]
+          },
+          {
+            "center": 5.0,
+            "distance": 7,
+            "is_first_landing": false,
+            "midpoint_u": 3.5,
+            "midpoint_v": 6.5,
+            "pair_index_within_distance": 1,
+            "radius": 1.5,
+            "span_u": [
+              0,
+              7
+            ],
+            "span_v": [
+              3,
+              10
+            ]
+          },
+          {
+            "center": 6.0,
+            "distance": 7,
+            "is_first_landing": false,
+            "midpoint_u": 5.5,
+            "midpoint_v": 6.5,
+            "pair_index_within_distance": 2,
+            "radius": 0.5,
+            "span_u": [
+              2,
+              9
+            ],
+            "span_v": [
+              3,
+              10
+            ]
+          },
+          {
+            "center": 10.0,
+            "distance": 8,
+            "is_first_landing": false,
+            "midpoint_u": 6.0,
+            "midpoint_v": 14.0,
+            "pair_index_within_distance": 0,
+            "radius": 4.0,
+            "span_u": [
+              2,
+              10
+            ],
+            "span_v": [
+              10,
+              18
+            ]
+          },
+          {
+            "center": 9.0,
+            "distance": 9,
+            "is_first_landing": false,
+            "midpoint_u": 4.5,
+            "midpoint_v": 13.5,
+            "pair_index_within_distance": 0,
+            "radius": 4.5,
+            "span_u": [
+              0,
+              9
+            ],
+            "span_v": [
+              9,
+              18
+            ]
+          },
+          {
+            "center": 10.0,
+            "distance": 10,
+            "is_first_landing": false,
+            "midpoint_u": 5.0,
+            "midpoint_v": 15.0,
+            "pair_index_within_distance": 0,
+            "radius": 5.0,
+            "span_u": [
+              0,
+              10
+            ],
+            "span_v": [
+              10,
+              20
+            ]
+          },
+          {
+            "center": 13.5,
+            "distance": 11,
+            "is_first_landing": false,
+            "midpoint_u": 12.5,
+            "midpoint_v": 14.5,
+            "pair_index_within_distance": 0,
+            "radius": 1.0,
+            "span_u": [
+              7,
+              18
+            ],
+            "span_v": [
+              9,
+              20
+            ]
+          },
+          {
+            "center": 14.0,
+            "distance": 11,
+            "is_first_landing": false,
+            "midpoint_u": 12.5,
+            "midpoint_v": 15.5,
+            "pair_index_within_distance": 1,
+            "radius": 1.5,
+            "span_u": [
+              7,
+              18
+            ],
+            "span_v": [
+              10,
+              21
+            ]
+          },
+          {
+            "center": 15.0,
+            "distance": 11,
+            "is_first_landing": false,
+            "midpoint_u": 14.5,
+            "midpoint_v": 15.5,
+            "pair_index_within_distance": 2,
+            "radius": 0.5,
+            "span_u": [
+              9,
+              20
+            ],
+            "span_v": [
+              10,
+              21
+            ]
+          },
+          {
+            "center": 10.0,
+            "distance": 18,
+            "is_first_landing": false,
+            "midpoint_u": 9.0,
+            "midpoint_v": 11.0,
+            "pair_index_within_distance": 0,
+            "radius": 1.0,
+            "span_u": [
+              0,
+              18
+            ],
+            "span_v": [
+              2,
+              20
+            ]
+          },
+          {
+            "center": 10.5,
+            "distance": 18,
+            "is_first_landing": false,
+            "midpoint_u": 9.0,
+            "midpoint_v": 12.0,
+            "pair_index_within_distance": 1,
+            "radius": 1.5,
+            "span_u": [
+              0,
+              18
+            ],
+            "span_v": [
+              3,
+              21
+            ]
+          },
+          {
+            "center": 11.5,
+            "distance": 18,
+            "is_first_landing": false,
+            "midpoint_u": 11.0,
+            "midpoint_v": 12.0,
+            "pair_index_within_distance": 2,
+            "radius": 0.5,
+            "span_u": [
+              2,
+              20
+            ],
+            "span_v": [
+              3,
+              21
+            ]
+          }
+        ],
+        "first_events": [
+          {
+            "distance": 7,
+            "new_pair": [
+              2,
+              9
+            ],
+            "previous_pair": [
+              0,
+              7
+            ]
+          },
+          {
+            "distance": 2,
+            "new_pair": [
+              7,
+              9
+            ],
+            "previous_pair": [
+              0,
+              2
+            ]
+          }
+        ],
+        "first_landing": 9,
+        "first_mark_index": 4,
+        "k": 9,
+        "marks": [
+          0,
+          2,
+          3,
+          7,
+          9,
+          10,
+          18,
+          20,
+          21
+        ],
+        "tag_count": 36
+      }
+    },
+    "same_rank_gap_distance_multiset": true,
+    "shared_horizontal_and_vertical_unit_scale": true
+  },
+  "encoding": {
+    "collision_arcs": "One upper true semicircle per unordered pair of distinct equal-length spans. Its endpoints are the span midpoints and radius=midpoint_separation/2. Equal aspect in the inset; white identifies arcs attaining the first ordered landing.",
+    "empty_arc_field": "collision_arc_count=0, equivalently all positive pairwise distances are unique",
+    "wall": "One shared horizontal integer-mark scale; no per-row normalization. Ticks are source marks; D=max(marks)."
+  },
+  "figure": {
+    "axes_off": true,
+    "background": "#03060B",
+    "claimed_png_sha256": "b94962c17a50cb5be59051b6b3d7297903f9a3902a1d63e79aaac6cdc8828aaa",
+    "dpi": 200,
+    "pixels": [
+      6400,
+      6800
+    ]
+  },
+  "generator": {
+    "path": "results/figures/geometry/G1_ruler_wall.py",
+    "sha256": "3659efae72dae5710ada480eb4a6b4f37e0ed3dacd531658cdee05d030e22468"
+  },
+  "grade": "COMPUTATION",
+  "inputs": [
+    {
+      "path": "results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/holdout_rulers.json",
+      "sha256": "6536962c9fd9e24ba0688d40f37db3b944969d1e91988724659ccdd8d2802297"
+    },
+    {
+      "path": "results/run_orders_v1_1/S8/S8_inputs.json",
+      "sha256": "b8387531de1013eeb8eea2f64df625510e98392396a864e1d4bd7bd68c6f7fa6"
+    },
+    {
+      "path": "results/run_orders_v1_1/staged/Face_Lab_Ordered_Light_v1_1.html",
+      "sha256": "8cb6bd1cadf2c7a0f6909bd779afa29d4f4bf1bdec4893dbe272e01b6f4368db"
+    }
+  ],
+  "plate": "G1 — THE RULER WALL",
+  "scope": "Exact integer rendering and exhaustive finite difference enumeration for the 29 displayed wall rulers and the two Claim B rulers. Archived team optimality is not independently proved; no h(N), asymptotic, or global optimality claim.",
+  "sources_printed_on_face": true,
+  "totals": {
+    "wall_collision_arcs": 0,
+    "wall_mark_pairs": 16714,
+    "wall_marks": 882,
+    "wall_rulers": 29
+  },
+  "wall": [
+    {
+      "D": 34,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k8",
+      "k": 8,
+      "mark_pair_count": 28,
+      "marks": [
+        0,
+        1,
+        4,
+        9,
+        15,
+        22,
+        32,
+        34
+      ],
+      "plotted_y": 28.4,
+      "series": "team",
+      "unique_positive_distance_count": 28
+    },
+    {
+      "D": 44,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k9",
+      "k": 9,
+      "mark_pair_count": 36,
+      "marks": [
+        0,
+        1,
+        5,
+        12,
+        25,
+        27,
+        35,
+        41,
+        44
+      ],
+      "plotted_y": 27.4,
+      "series": "team",
+      "unique_positive_distance_count": 36
+    },
+    {
+      "D": 55,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k10",
+      "k": 10,
+      "mark_pair_count": 45,
+      "marks": [
+        0,
+        1,
+        6,
+        10,
+        23,
+        26,
+        34,
+        41,
+        53,
+        55
+      ],
+      "plotted_y": 26.4,
+      "series": "team",
+      "unique_positive_distance_count": 45
+    },
+    {
+      "D": 72,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k11",
+      "k": 11,
+      "mark_pair_count": 55,
+      "marks": [
+        0,
+        1,
+        4,
+        13,
+        28,
+        33,
+        47,
+        54,
+        64,
+        70,
+        72
+      ],
+      "plotted_y": 25.4,
+      "series": "team",
+      "unique_positive_distance_count": 55
+    },
+    {
+      "D": 85,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k12",
+      "k": 12,
+      "mark_pair_count": 66,
+      "marks": [
+        0,
+        2,
+        6,
+        24,
+        29,
+        40,
+        43,
+        55,
+        68,
+        75,
+        76,
+        85
+      ],
+      "plotted_y": 24.4,
+      "series": "team",
+      "unique_positive_distance_count": 66
+    },
+    {
+      "D": 106,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k13",
+      "k": 13,
+      "mark_pair_count": 78,
+      "marks": [
+        0,
+        2,
+        5,
+        25,
+        37,
+        43,
+        59,
+        70,
+        85,
+        89,
+        98,
+        99,
+        106
+      ],
+      "plotted_y": 23.4,
+      "series": "team",
+      "unique_positive_distance_count": 78
+    },
+    {
+      "D": 127,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k14",
+      "k": 14,
+      "mark_pair_count": 91,
+      "marks": [
+        0,
+        4,
+        6,
+        20,
+        35,
+        52,
+        59,
+        77,
+        78,
+        86,
+        89,
+        99,
+        122,
+        127
+      ],
+      "plotted_y": 22.4,
+      "series": "team",
+      "unique_positive_distance_count": 91
+    },
+    {
+      "D": 151,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k15",
+      "k": 15,
+      "mark_pair_count": 105,
+      "marks": [
+        0,
+        4,
+        20,
+        30,
+        57,
+        59,
+        62,
+        76,
+        100,
+        111,
+        123,
+        136,
+        144,
+        145,
+        151
+      ],
+      "plotted_y": 21.4,
+      "series": "team",
+      "unique_positive_distance_count": 105
+    },
+    {
+      "D": 177,
+      "check": "exact-golomb-ok",
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "team-opt-k16",
+      "k": 16,
+      "mark_pair_count": 120,
+      "marks": [
+        0,
+        1,
+        4,
+        11,
+        26,
+        32,
+        56,
+        68,
+        76,
+        115,
+        117,
+        134,
+        150,
+        163,
+        168,
+        177
+      ],
+      "plotted_y": 20.4,
+      "series": "team",
+      "unique_positive_distance_count": 120
+    },
+    {
+      "D": 329,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q19",
+      "k": 19,
+      "mark_pair_count": 171,
+      "marks": [
+        0,
+        5,
+        30,
+        32,
+        73,
+        84,
+        87,
+        88,
+        96,
+        106,
+        122,
+        135,
+        181,
+        234,
+        251,
+        258,
+        279,
+        323,
+        329
+      ],
+      "plotted_y": 5.3,
+      "q": 19,
+      "series": "bose",
+      "unique_positive_distance_count": 171
+    },
+    {
+      "D": 473,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q23",
+      "k": 23,
+      "mark_pair_count": 253,
+      "marks": [
+        0,
+        7,
+        18,
+        44,
+        76,
+        78,
+        118,
+        119,
+        141,
+        169,
+        200,
+        205,
+        208,
+        221,
+        225,
+        235,
+        254,
+        363,
+        375,
+        420,
+        458,
+        467,
+        473
+      ],
+      "plotted_y": 4.3,
+      "q": 23,
+      "series": "bose",
+      "unique_positive_distance_count": 253
+    },
+    {
+      "D": 756,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q29",
+      "k": 29,
+      "mark_pair_count": 406,
+      "marks": [
+        0,
+        19,
+        98,
+        99,
+        160,
+        166,
+        192,
+        214,
+        231,
+        238,
+        242,
+        247,
+        267,
+        344,
+        356,
+        359,
+        393,
+        401,
+        403,
+        444,
+        467,
+        530,
+        625,
+        652,
+        665,
+        683,
+        721,
+        735,
+        756
+      ],
+      "plotted_y": 3.3,
+      "q": 29,
+      "series": "bose",
+      "unique_positive_distance_count": 406
+    },
+    {
+      "D": 901,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q31",
+      "k": 31,
+      "mark_pair_count": 465,
+      "marks": [
+        0,
+        39,
+        80,
+        117,
+        141,
+        188,
+        201,
+        230,
+        307,
+        345,
+        372,
+        407,
+        417,
+        504,
+        547,
+        622,
+        630,
+        642,
+        658,
+        698,
+        712,
+        715,
+        716,
+        721,
+        746,
+        765,
+        767,
+        868,
+        879,
+        894,
+        901
+      ],
+      "plotted_y": 2.3,
+      "q": 31,
+      "series": "bose",
+      "unique_positive_distance_count": 465
+    },
+    {
+      "D": 1217,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q37",
+      "k": 37,
+      "mark_pair_count": 666,
+      "marks": [
+        0,
+        79,
+        145,
+        182,
+        214,
+        240,
+        268,
+        330,
+        377,
+        379,
+        389,
+        397,
+        398,
+        402,
+        462,
+        489,
+        504,
+        602,
+        635,
+        680,
+        691,
+        743,
+        773,
+        813,
+        844,
+        847,
+        861,
+        890,
+        897,
+        941,
+        1016,
+        1040,
+        1121,
+        1160,
+        1176,
+        1182,
+        1217
+      ],
+      "plotted_y": 1.2999999999999998,
+      "q": 37,
+      "series": "bose",
+      "unique_positive_distance_count": 666
+    },
+    {
+      "D": 1563,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q41",
+      "k": 41,
+      "mark_pair_count": 820,
+      "marks": [
+        0,
+        44,
+        63,
+        143,
+        178,
+        191,
+        202,
+        216,
+        291,
+        299,
+        351,
+        381,
+        608,
+        648,
+        744,
+        793,
+        802,
+        822,
+        825,
+        829,
+        920,
+        988,
+        1022,
+        1034,
+        1044,
+        1075,
+        1091,
+        1108,
+        1145,
+        1163,
+        1184,
+        1309,
+        1314,
+        1315,
+        1376,
+        1419,
+        1421,
+        1447,
+        1498,
+        1513,
+        1563
+      ],
+      "plotted_y": 0.2999999999999998,
+      "q": 41,
+      "series": "bose",
+      "unique_positive_distance_count": 820
+    },
+    {
+      "D": 1803,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q43",
+      "k": 43,
+      "mark_pair_count": 903,
+      "marks": [
+        0,
+        12,
+        70,
+        119,
+        143,
+        243,
+        266,
+        391,
+        421,
+        456,
+        457,
+        482,
+        490,
+        499,
+        519,
+        537,
+        550,
+        591,
+        596,
+        717,
+        749,
+        788,
+        799,
+        802,
+        932,
+        951,
+        953,
+        1089,
+        1172,
+        1176,
+        1317,
+        1357,
+        1413,
+        1499,
+        1526,
+        1574,
+        1602,
+        1676,
+        1686,
+        1692,
+        1781,
+        1796,
+        1803
+      ],
+      "plotted_y": -0.7000000000000002,
+      "q": 43,
+      "series": "bose",
+      "unique_positive_distance_count": 903
+    },
+    {
+      "D": 2175,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q47",
+      "k": 47,
+      "mark_pair_count": 1081,
+      "marks": [
+        0,
+        134,
+        187,
+        203,
+        227,
+        262,
+        271,
+        277,
+        285,
+        289,
+        341,
+        466,
+        569,
+        664,
+        692,
+        786,
+        793,
+        906,
+        925,
+        1036,
+        1155,
+        1212,
+        1244,
+        1246,
+        1329,
+        1396,
+        1406,
+        1409,
+        1469,
+        1514,
+        1575,
+        1611,
+        1640,
+        1641,
+        1662,
+        1682,
+        1687,
+        1786,
+        1797,
+        1823,
+        1840,
+        1878,
+        1956,
+        1987,
+        2087,
+        2136,
+        2175
+      ],
+      "plotted_y": -1.7000000000000002,
+      "q": 47,
+      "series": "bose",
+      "unique_positive_distance_count": 1081
+    },
+    {
+      "D": 2757,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q53",
+      "k": 53,
+      "mark_pair_count": 1378,
+      "marks": [
+        0,
+        56,
+        63,
+        75,
+        86,
+        132,
+        148,
+        214,
+        220,
+        304,
+        314,
+        363,
+        467,
+        481,
+        494,
+        509,
+        678,
+        703,
+        853,
+        884,
+        965,
+        986,
+        989,
+        994,
+        1044,
+        1085,
+        1087,
+        1105,
+        1165,
+        1182,
+        1229,
+        1312,
+        1415,
+        1437,
+        1441,
+        1485,
+        1550,
+        1602,
+        1639,
+        1754,
+        1794,
+        1828,
+        1881,
+        2051,
+        2229,
+        2264,
+        2296,
+        2297,
+        2335,
+        2589,
+        2598,
+        2634,
+        2757
+      ],
+      "plotted_y": -2.7,
+      "q": 53,
+      "series": "bose",
+      "unique_positive_distance_count": 1378
+    },
+    {
+      "D": 3398,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "bose-cut-q59",
+      "k": 59,
+      "mark_pair_count": 1711,
+      "marks": [
+        0,
+        12,
+        211,
+        255,
+        404,
+        528,
+        636,
+        676,
+        832,
+        992,
+        1037,
+        1070,
+        1135,
+        1160,
+        1199,
+        1201,
+        1206,
+        1262,
+        1376,
+        1423,
+        1485,
+        1493,
+        1511,
+        1528,
+        1597,
+        1650,
+        1674,
+        1747,
+        1775,
+        1847,
+        1858,
+        1868,
+        2005,
+        2217,
+        2247,
+        2253,
+        2285,
+        2301,
+        2304,
+        2419,
+        2486,
+        2538,
+        2560,
+        2561,
+        2619,
+        2714,
+        2751,
+        2764,
+        2806,
+        2902,
+        3154,
+        3169,
+        3183,
+        3203,
+        3282,
+        3309,
+        3313,
+        3389,
+        3398
+      ],
+      "plotted_y": -3.7,
+      "q": 59,
+      "series": "bose",
+      "unique_positive_distance_count": 1711
+    },
+    {
+      "D": 375,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q19",
+      "k": 20,
+      "mark_pair_count": 190,
+      "marks": [
+        0,
+        5,
+        9,
+        74,
+        88,
+        123,
+        174,
+        186,
+        187,
+        218,
+        226,
+        228,
+        244,
+        247,
+        264,
+        271,
+        294,
+        319,
+        353,
+        375
+      ],
+      "plotted_y": 17.3,
+      "q": 19,
+      "series": "singer",
+      "unique_positive_distance_count": 190
+    },
+    {
+      "D": 552,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q23",
+      "k": 24,
+      "mark_pair_count": 276,
+      "marks": [
+        0,
+        5,
+        34,
+        47,
+        50,
+        134,
+        204,
+        245,
+        247,
+        270,
+        277,
+        303,
+        314,
+        366,
+        375,
+        385,
+        393,
+        397,
+        421,
+        461,
+        478,
+        499,
+        538,
+        552
+      ],
+      "plotted_y": 16.3,
+      "q": 23,
+      "series": "singer",
+      "unique_positive_distance_count": 276
+    },
+    {
+      "D": 870,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q29",
+      "k": 30,
+      "mark_pair_count": 435,
+      "marks": [
+        0,
+        35,
+        41,
+        57,
+        116,
+        192,
+        195,
+        206,
+        226,
+        259,
+        269,
+        277,
+        286,
+        315,
+        381,
+        436,
+        459,
+        509,
+        561,
+        633,
+        657,
+        725,
+        740,
+        744,
+        765,
+        770,
+        772,
+        809,
+        858,
+        870
+      ],
+      "plotted_y": 15.3,
+      "q": 29,
+      "series": "singer",
+      "unique_positive_distance_count": 435
+    },
+    {
+      "D": 953,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q31",
+      "k": 32,
+      "mark_pair_count": 496,
+      "marks": [
+        0,
+        18,
+        38,
+        92,
+        123,
+        198,
+        203,
+        249,
+        274,
+        353,
+        398,
+        440,
+        466,
+        468,
+        495,
+        529,
+        552,
+        559,
+        562,
+        568,
+        576,
+        611,
+        612,
+        624,
+        745,
+        749,
+        764,
+        786,
+        852,
+        863,
+        884,
+        953
+      ],
+      "plotted_y": 14.3,
+      "q": 31,
+      "series": "singer",
+      "unique_positive_distance_count": 496
+    },
+    {
+      "D": 1361,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q37",
+      "k": 38,
+      "mark_pair_count": 703,
+      "marks": [
+        0,
+        85,
+        92,
+        121,
+        142,
+        164,
+        165,
+        168,
+        181,
+        229,
+        287,
+        298,
+        339,
+        354,
+        364,
+        388,
+        459,
+        490,
+        558,
+        715,
+        745,
+        790,
+        796,
+        808,
+        894,
+        899,
+        908,
+        936,
+        1047,
+        1049,
+        1176,
+        1209,
+        1229,
+        1264,
+        1283,
+        1291,
+        1323,
+        1361
+      ],
+      "plotted_y": 13.3,
+      "q": 37,
+      "series": "singer",
+      "unique_positive_distance_count": 703
+    },
+    {
+      "D": 1722,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q41",
+      "k": 42,
+      "mark_pair_count": 861,
+      "marks": [
+        0,
+        16,
+        160,
+        217,
+        231,
+        250,
+        390,
+        408,
+        440,
+        452,
+        544,
+        579,
+        590,
+        616,
+        619,
+        693,
+        727,
+        736,
+        803,
+        858,
+        862,
+        868,
+        889,
+        931,
+        955,
+        983,
+        991,
+        1013,
+        1036,
+        1061,
+        1074,
+        1125,
+        1362,
+        1369,
+        1416,
+        1418,
+        1457,
+        1525,
+        1623,
+        1638,
+        1643,
+        1722
+      ],
+      "plotted_y": 12.3,
+      "q": 41,
+      "series": "singer",
+      "unique_positive_distance_count": 861
+    },
+    {
+      "D": 1863,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q43",
+      "k": 44,
+      "mark_pair_count": 946,
+      "marks": [
+        0,
+        31,
+        60,
+        188,
+        191,
+        241,
+        246,
+        344,
+        357,
+        364,
+        466,
+        653,
+        674,
+        710,
+        733,
+        773,
+        858,
+        877,
+        905,
+        1026,
+        1032,
+        1041,
+        1075,
+        1114,
+        1156,
+        1233,
+        1268,
+        1375,
+        1468,
+        1516,
+        1534,
+        1538,
+        1603,
+        1605,
+        1613,
+        1629,
+        1630,
+        1667,
+        1681,
+        1713,
+        1807,
+        1819,
+        1852,
+        1863
+      ],
+      "plotted_y": 11.3,
+      "q": 43,
+      "series": "singer",
+      "unique_positive_distance_count": 946
+    },
+    {
+      "D": 2184,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q47",
+      "k": 48,
+      "mark_pair_count": 1128,
+      "marks": [
+        0,
+        20,
+        101,
+        171,
+        302,
+        353,
+        571,
+        587,
+        595,
+        610,
+        639,
+        681,
+        682,
+        716,
+        842,
+        902,
+        909,
+        955,
+        957,
+        1037,
+        1075,
+        1087,
+        1093,
+        1251,
+        1298,
+        1347,
+        1410,
+        1494,
+        1515,
+        1534,
+        1551,
+        1556,
+        1560,
+        1634,
+        1648,
+        1659,
+        1713,
+        1723,
+        1750,
+        1782,
+        1840,
+        1925,
+        1938,
+        2047,
+        2077,
+        2080,
+        2108,
+        2184
+      ],
+      "plotted_y": 10.3,
+      "q": 47,
+      "series": "singer",
+      "unique_positive_distance_count": 1128
+    },
+    {
+      "D": 2862,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q53",
+      "k": 54,
+      "mark_pair_count": 1431,
+      "marks": [
+        0,
+        24,
+        35,
+        39,
+        57,
+        126,
+        234,
+        244,
+        343,
+        348,
+        398,
+        432,
+        459,
+        476,
+        513,
+        522,
+        601,
+        644,
+        660,
+        901,
+        1148,
+        1151,
+        1216,
+        1291,
+        1355,
+        1387,
+        1432,
+        1440,
+        1453,
+        1598,
+        1680,
+        1708,
+        1727,
+        1800,
+        1871,
+        1978,
+        2026,
+        2038,
+        2064,
+        2131,
+        2138,
+        2161,
+        2244,
+        2320,
+        2361,
+        2390,
+        2392,
+        2441,
+        2493,
+        2706,
+        2712,
+        2726,
+        2768,
+        2862
+      ],
+      "plotted_y": 9.3,
+      "q": 53,
+      "series": "singer",
+      "unique_positive_distance_count": 1431
+    },
+    {
+      "D": 3540,
+      "collision_arc_count": 0,
+      "collision_arcs": [],
+      "family": "singer-cut-q59",
+      "k": 60,
+      "mark_pair_count": 1770,
+      "marks": [
+        0,
+        129,
+        249,
+        340,
+        407,
+        458,
+        472,
+        593,
+        661,
+        859,
+        946,
+        955,
+        1012,
+        1030,
+        1083,
+        1086,
+        1093,
+        1116,
+        1124,
+        1163,
+        1176,
+        1268,
+        1326,
+        1376,
+        1395,
+        1411,
+        1435,
+        1440,
+        1483,
+        1594,
+        1750,
+        1767,
+        1771,
+        1886,
+        1962,
+        1964,
+        1996,
+        2008,
+        2156,
+        2184,
+        2297,
+        2346,
+        2400,
+        2542,
+        2676,
+        2691,
+        2773,
+        2793,
+        2815,
+        2938,
+        2999,
+        3054,
+        3235,
+        3241,
+        3336,
+        3415,
+        3442,
+        3504,
+        3515,
+        3540
+      ],
+      "plotted_y": 8.3,
+      "q": 59,
+      "series": "singer",
+      "unique_positive_distance_count": 1770
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+# CAPACITY_GAP_08_OPENMATH_log.txt
+# Open Math run of RUN ORDERS v1.1 ORDER 1 (+ ORDER 4 replays). Coordinator: Open Math agent, session so-i-do-a-60bb.
+# Credit: the gap-conditioned ("where the marks sit") rows, the moving-cut idea, the Face Lab, One Tree,
+# One Ball and the Sidon Reciprocal Atlas are Jeromie Beasley's.
+# Machine: Linux VM, 4 cores, 15 GB RAM (Run A's 32 GB+ requirement NOT met; see report).
+# All times wall clock. Python 3.12, NumPy, g++ from the VM image; QuickJS 1.19.4 (pip) for the node-script replays.
+
+## Scripts run (SHA-256)
+6e802e59800270df3bd5585ecd943eaf282f89f4758c1e60fb08a2d81e5ec4c9  CAPACITY_GAP_07.py   (Drive original, unchanged)
+1249a23ccf768e7dc717399a626d5091ce0b217d2ce81482c16b2f77ab42cf0a  CAPACITY_GAP_08.py   (Drive original, unchanged; NOT run at 15 marks: see report)
+18f85b3ceedc959558eb7b8218dc2c7e7a0febfa591f458bc44608651e0ac7b6  gap_disk_audit.cpp   (Dot's disk-backed exact global engine, Drive id 18tVlCkHQFz8R_Wuy9ue3P8IBfKayJddh)
+acb35bdb64f19964eb730f2107028156e43ff7d113017bffe0db71549ec3da45  run_gap07_counts.py
+0aa7b8687fa5b141bf6461e017ee60e70ad2d6b8676652759e8aa97af3c295ca  run_gap08_sample.py
+115a98126a82109f9823b4c7e33a8243a4f612a209952b10cd042fb32924d341  run_gap_shuffle.py
+85e068628979092ba50993a79f19c544ae0a5538ecc128167041da42aeb520a7  SCOUT_FP_PARITY.py   (Drive original, unchanged; calibration)
+ae6a270ebc4900c6a8151c56141f88da141685827a8c7fdff1df633d35a91667  third_read.js        (Drive original, unchanged)
+b328ee92579e312f126170f926080a7f523ca9f4f5f565aa8e827fe5f29c2467  verify_ordered_light_v1_1.js (Drive original, unchanged)
+
+## Calibration (house rule: calibration first)
+[1] CAPACITY_GAP_07.py unchanged, whole 9-row run: 5m26s wall, 223 MB max RSS, exit 0.
+    CAPACITY_GAP_07_pairs_k14.csv      -> byte-identical to the Drive original (sha256 5ef73ec5…92354)
+    CAPACITY_GAP_07_shuffled_k14.csv   -> byte-identical to the Drive original (sha256 972fcead…4d0d)
+    => ORDER 1 calibration PASSED; ORDER 4.1 PASSED.
+[2] run_gap07_counts.py (Dot's C++ engine vs archived CSV, 9 rows x 16 cells): 4.0s.
+    144/144 count cells MATCH; optimal-control survival asserted after every closure step.
+[3] SCOUT_FP_PARITY.py calibration: run(6,16)=(15,0), run(7,24)=(1771,41), run(8,33)=(201376,565) MATCH;
+    run(9,43) = (26978328 lists, 4588 positive, killed {2:4081, 3:415, 5:63, 7:23, 11:5, 23:1}, alive [])
+    in 412s — every number equals the declared calibration. Positive controls passed every prime.
+    => ORDER 2 calibration PASSED. (k=10 main run launched separately; SCOUT_FP_PARITY_k10_OPENMATH.json
+    will be posted when it completes.)
+
+## 15-mark control fiber (D=151, central triple 62-76-100)
+$ ./gap_disk_v2 15 151 62 76 100 control    16.4s wall
+7904486,7821129,1994089,482750,146501,49977,14529,3868,1,1,1,1,1,1,1,1
+candidates=7,904,486  window_only=7,821,129  survivors from pair 7 = 1 (the optimal ruler alone)
+The engine raises/returns nonzero if the control ruler is ever deleted; exit 0 = the optimal ruler
+survived every closure step. (The original in-memory script died at this fiber's 4M cap BEFORE any
+pair step - confirmed against CAPACITY_GAP_08_log.txt.)
+
+## 15-mark seeded sample (seed 2026, sample rule kept: first 8 eligible fibers with <= 3,000,000 candidates)
+$ python3 run_gap08_sample.py    2m42s wall
+1 (52, 63, 80) skip 3913133
+2 (73, 90, 111) 2831754,2775289,706203,116913,29223,8834,0,... first_empty 5
+3 (83, 87, 116) 1588089,1506286,343866,51856,10058,0,... first_empty 4
+4 (38, 67, 87) 2320095,2302132,423796,90651,22380,4219,0,... first_empty 5
+5 (61, 79, 93) skip 5294296
+6 (66, 85, 103) skip 4860479
+7 (62, 86, 111) 2342211,2288624,556531,107559,25520,7107,0,... first_empty 5
+9 (65, 84, 99) skip 4141359
+10 (66, 67, 87) skip 7203559
+11 (58, 62, 72) skip 3694557
+12 (82, 86, 101) 2662847,2642215,781737,183050,53748,18690,4555,0,... first_empty 6
+13 (33, 60, 89) 2338954,2314097,360695,73201,13835,0,... first_empty 4
+14 (65, 81, 103) skip 4035469
+15 (63, 70, 83) skip 7133717
+16 (56, 68, 98) 2017072,1993289,489114,117590,34459,10703,2291,0,... first_empty 6
+17 (45, 71, 84) skip 3860866
+18 (66, 83, 104) 2942760,2913831,759596,152369,44420,13366,2734,0,... first_empty 6
+eligible 8 above_six 0 of 8 kill_line NOT_MET
+
+## Shuffled controls (window + first 4 gap keys independently permuted, seed 99, original NumPy schedule)
+$ python3 run_gap_shuffle.py 14   26s  -> all 8 rows MATCH the archived CAPACITY_GAP_07_shuffled_k14.csv
+$ python3 run_gap_shuffle.py 15   7m47s
+positive control 7904486 7821122
+(73, 90, 111) 2831754 2775261
+(83, 87, 116) 1588089 1506243
+(38, 67, 87) 2320095 2302114
+(62, 86, 111) 2342211 2288624
+(82, 86, 101) 2662847 2642193
+(33, 60, 89) 2338954 2314097
+(56, 68, 98) 2017072 1993289
+(66, 83, 104) 2942760 2913823
+(The four cells Dot's 8:39pm file left pending are completed here; the four overlapping cells and the
+control equal Dot's posted values exactly. Real pair rows empty the fibers to 0; the shuffled
+partitions leave >= 99.99% of candidates alive on every fiber.)
+
+## ORDER 4 replays (see REPLAYS_OPENMATH_v1.md for expected-vs-got tables)
+$ python3 om_third_read_driver.py            (QuickJS; node not installed in this VM)
+  RUN1 (18..24): total=1462 diff=7 base=35 step=42 oracle=21057      MATCH
+  RUN2 (25..31): total=16366 some=3840 baseSome=2548 step=4681 base=3083 diff=1428 oracle=572444  MATCH
+$ python3 om_verify_ordered_light_driver.py  (QuickJS with fs/vm/assert shims)
+  {"horizons": 8822, "oracleTrialTriples": 291126, "translatedWitnessChecks": 80848, "DOMHarness": "passed"}

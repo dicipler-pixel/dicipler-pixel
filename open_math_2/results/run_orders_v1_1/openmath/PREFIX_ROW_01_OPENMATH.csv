@@ -1,0 +1,10 @@
+fiber,baseline_pairs_to_empty,treatment_pairs_to_empty,shuffled_prefix_pairs_to_empty,verdict
+control D=127 (52-59-77),not emptied,,,WORSE
+37-69-80,3,2,3,IMPROVES
+40-51-84,4,3,3,IMPROVES
+43-56-73,4,3,4,IMPROVES
+46-50-79,3,2,3,IMPROVES
+49-66-87,3,2,3,IMPROVES
+52-67-75,4,2,3,IMPROVES
+53-57-86,3,2,3,IMPROVES
+54-61-87,3,2,3,IMPROVES

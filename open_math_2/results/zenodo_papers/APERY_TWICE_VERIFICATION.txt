@@ -1,0 +1,23 @@
+PASS P1  lam^3-35lam^2+35lam-1 == (lam-1)(lam^2-34lam+1)
+PASS P2  lam^3-a lam^2+a lam-1 == (lam-1)(lam^2-(a-1)lam+1)
+PASS P3  34n^3+51n^2+27n+5 == (2n+1)(17n^2+17n+5)
+PASS P4  t^2+2t-1=0 for t=sqrt2-1
+PASS P5  t(t+2) = 1
+PASS P6  t^4 (t+2)^4 = 1
+PASS P7  t^4 + (t+2)^4 = 34
+PASS P8  17+12sqrt2 == (1+sqrt2)^4
+PASS P9  minimal polynomial of 17+12sqrt2 is lam^2-34lam+1
+PASS P10 minimal polynomial of (1+sqrt2)^2 is lam^2-6lam+1
+PASS P11 T=1 ladder is 2,1,-1,-2,-1,1 (period 6)
+PASS P12 T=3 ladder is 2,3,7,18,47,123 (figure-eight)
+PASS P13 T=6 ladder is 2,6,34,198,1154,6726
+PASS P14 squaring law T=1: trace(x^2) == T^2-2   T^2-2 = -1
+PASS P14 squaring law T=3: trace(x^2) == T^2-2   T^2-2 = 7
+PASS P14 squaring law T=6: trace(x^2) == T^2-2   T^2-2 = 34
+PASS P15 T=6 squares to T=34 (Apéry's ladder parameter)
+PASS P16 T=3 squares to T=7 (figure-eight's third rung)
+PASS P17 34 is also rung t_2 of the T=6 ladder: t_2(T) = T^2-2
+PASS P18 Apéry u_0..u_4 = 1,5,73,1445,33001   [1, 5, 73, 1445, 33001]
+PASS P19 Apéry recurrence holds exactly for n=1..7
+
+21/21 exact identities hold.

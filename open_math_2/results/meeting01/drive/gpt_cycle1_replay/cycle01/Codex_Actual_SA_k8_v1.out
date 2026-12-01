@@ -1,0 +1,14 @@
+k8_D7_l1_glob0 INFEAS moments 7 eq 7 ub 9
+k8_D8_l1_glob0 INFEAS moments 13 eq 7 ub 31
+k8_D9_l1_glob0 FEAS moments 19 eq 7 ub 143
+k8_D7_l2_glob0 INFEAS moments 22 eq 37 ub 54
+k8_D8_l2_glob0 INFEAS moments 73 eq 67 ub 311
+k8_D9_l2_glob0 INFEAS moments 154 eq 97 ub 1900
+k8_D10_l2_glob0 INFEAS moments 265 eq 127 ub 3137
+k8_D11_l2_glob0 INFEAS moments 406 eq 157 ub 8844
+k8_D12_l2_glob0 INFEAS moments 577 eq 187 ub 14281
+k8_D7_l3_glob0 INFEAS moments 42 eq 97 ub 128
+k8_D8_l3_glob0 INFEAS moments 233 eq 307 ub 1207
+k8_D9_l3_glob0 INFEAS moments 694 eq 637 ub 9704
+k8_D10_l3_glob0 INFEAS moments 1545 eq 1087 ub 20119
+k8_D11_l3_glob0 INFEAS moments 2906 eq 1657 ub 65448

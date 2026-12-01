@@ -1,0 +1,505 @@
+{
+  "deliverable": "A3 — THE RULER ATLAS",
+  "render": {
+    "width": 1080,
+    "height": 1350,
+    "dpi": 100,
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "backend": "Agg",
+    "new_files_only": true
+  },
+  "project_root": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo",
+  "inputs": [
+    {
+      "key": "holdout",
+      "path": "results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/holdout_rulers.json",
+      "absolute_path": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/holdout_rulers.json",
+      "sha256": "6536962c9fd9e24ba0688d40f37db3b944969d1e91988724659ccdd8d2802297"
+    },
+    {
+      "key": "ledger",
+      "path": "results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/try4_crowding_ledger.csv",
+      "absolute_path": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/try4_crowding_ledger.csv",
+      "sha256": "7073fdf130dd37a47ab25c96f9bd070258da8f1ddbadfbaea1d36da34cf02112"
+    },
+    {
+      "key": "eye2",
+      "path": "results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/eye2_readings.json",
+      "absolute_path": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/SINGER_BOSE_HOLDOUT/eye2_readings.json",
+      "sha256": "73097149f98225d83aa3204b8060adea667e4c4b9140d25cb2eafe7900b7f61c"
+    },
+    {
+      "key": "s8",
+      "path": ".ultramath/smx1u3jh7/m1/S8_pairs.csv",
+      "absolute_path": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/.ultramath/smx1u3jh7/m1/S8_pairs.csv",
+      "sha256": "3c00832752bd321d8ba54fbaa1a3fa0ce086268aa34ed3de4ca56e3b8be733ba"
+    },
+    {
+      "key": "face_lab",
+      "path": "results/run_orders_v1_1/staged/Face_Lab_Ordered_Light_v1_1.html",
+      "absolute_path": "/workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/staged/Face_Lab_Ordered_Light_v1_1.html",
+      "sha256": "8cb6bd1cadf2c7a0f6909bd779afa29d4f4bf1bdec4893dbe272e01b6f4368db"
+    }
+  ],
+  "source_scope_note": "Face_Lab_Ordered_Light_v1_1.html is a supplemental named input required specifically for the owner's Claim B arrays; it is hashed and its coordinates are replayed, never transcribed by hand.",
+  "channels": {
+    "holdout_and_optima": "hue=sign(Rt-L); positive-count brightness=log(c), c=L+Rt; c=0 hollow",
+    "claim_b": "hue=ruler A/B; positive brightness=log(new return count); zero hollow",
+    "orange": "exact discrete law panels only; no smoothing or fitted curve"
+  },
+  "plates": [
+    {
+      "plate": "singer",
+      "image": "A3_singer_ruler_atlas.png",
+      "state": {
+        "D": 3540,
+        "k": 60,
+        "radius": 464,
+        "q": 59
+      },
+      "curve_points": [
+        {
+          "k": 20,
+          "D": 375
+        },
+        {
+          "k": 24,
+          "D": 552
+        },
+        {
+          "k": 30,
+          "D": 870
+        },
+        {
+          "k": 32,
+          "D": 953
+        },
+        {
+          "k": 38,
+          "D": 1361
+        },
+        {
+          "k": 42,
+          "D": 1722
+        },
+        {
+          "k": 44,
+          "D": 1863
+        },
+        {
+          "k": 48,
+          "D": 2184
+        },
+        {
+          "k": 54,
+          "D": 2862
+        },
+        {
+          "k": 60,
+          "D": 3540
+        }
+      ],
+      "crowding_count_max": 22
+    },
+    {
+      "plate": "bose",
+      "image": "A3_bose_ruler_atlas.png",
+      "state": {
+        "D": 3398,
+        "k": 59,
+        "radius": 453,
+        "q": 59
+      },
+      "curve_points": [
+        {
+          "k": 19,
+          "D": 329
+        },
+        {
+          "k": 23,
+          "D": 473
+        },
+        {
+          "k": 29,
+          "D": 756
+        },
+        {
+          "k": 31,
+          "D": 901
+        },
+        {
+          "k": 37,
+          "D": 1217
+        },
+        {
+          "k": 41,
+          "D": 1563
+        },
+        {
+          "k": 43,
+          "D": 1803
+        },
+        {
+          "k": 47,
+          "D": 2175
+        },
+        {
+          "k": 53,
+          "D": 2757
+        },
+        {
+          "k": 59,
+          "D": 3398
+        }
+      ],
+      "crowding_count_max": 22
+    },
+    {
+      "plate": "optima",
+      "image": "A3_optima_ruler_atlas.png",
+      "state": {
+        "D": 177,
+        "k": 16,
+        "radius": 11
+      },
+      "curve_points": [
+        {
+          "k": 8,
+          "D": 34
+        },
+        {
+          "k": 9,
+          "D": 44
+        },
+        {
+          "k": 10,
+          "D": 55
+        },
+        {
+          "k": 11,
+          "D": 72
+        },
+        {
+          "k": 12,
+          "D": 85
+        },
+        {
+          "k": 13,
+          "D": 106
+        },
+        {
+          "k": 14,
+          "D": 127
+        },
+        {
+          "k": 15,
+          "D": 151
+        },
+        {
+          "k": 16,
+          "D": 177
+        }
+      ],
+      "crowding_count_max": 3
+    },
+    {
+      "plate": "claim_b",
+      "image": "A3_claim_b_first_repeat.png",
+      "state": {
+        "shared_tags": 36,
+        "first_repeat_coordinates": [
+          8,
+          9
+        ]
+      },
+      "first_repeat": [
+        {
+          "label": "A",
+          "coordinate": 8,
+          "step": 4,
+          "collisions": [
+            {
+              "delay": 7,
+              "previous_pair": [
+                0,
+                7
+              ],
+              "new_pair": [
+                1,
+                8
+              ]
+            },
+            {
+              "delay": 1,
+              "previous_pair": [
+                0,
+                1
+              ],
+              "new_pair": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "coordinate": 9,
+          "step": 4,
+          "collisions": [
+            {
+              "delay": 7,
+              "previous_pair": [
+                0,
+                7
+              ],
+              "new_pair": [
+                2,
+                9
+              ]
+            },
+            {
+              "delay": 2,
+              "previous_pair": [
+                0,
+                2
+              ],
+              "new_pair": [
+                7,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "curve_points": [
+        {
+          "j": 0,
+          "new_returns": 0
+        },
+        {
+          "j": 1,
+          "new_returns": 1
+        },
+        {
+          "j": 2,
+          "new_returns": 2
+        },
+        {
+          "j": 3,
+          "new_returns": 3
+        },
+        {
+          "j": 4,
+          "new_returns": 4
+        },
+        {
+          "j": 5,
+          "new_returns": 5
+        },
+        {
+          "j": 6,
+          "new_returns": 6
+        },
+        {
+          "j": 7,
+          "new_returns": 7
+        },
+        {
+          "j": 8,
+          "new_returns": 8
+        }
+      ],
+      "new_return_count_max": 8
+    }
+  ],
+  "claim_b_tags_equal": true,
+  "claim_b_tag_count": 36,
+  "claim_b_shared_tags": [
+    {
+      "rank": 1,
+      "delay": 1
+    },
+    {
+      "rank": 1,
+      "delay": 1
+    },
+    {
+      "rank": 1,
+      "delay": 1
+    },
+    {
+      "rank": 1,
+      "delay": 2
+    },
+    {
+      "rank": 1,
+      "delay": 2
+    },
+    {
+      "rank": 1,
+      "delay": 2
+    },
+    {
+      "rank": 1,
+      "delay": 4
+    },
+    {
+      "rank": 1,
+      "delay": 8
+    },
+    {
+      "rank": 2,
+      "delay": 3
+    },
+    {
+      "rank": 2,
+      "delay": 3
+    },
+    {
+      "rank": 2,
+      "delay": 3
+    },
+    {
+      "rank": 2,
+      "delay": 5
+    },
+    {
+      "rank": 2,
+      "delay": 6
+    },
+    {
+      "rank": 2,
+      "delay": 9
+    },
+    {
+      "rank": 2,
+      "delay": 10
+    },
+    {
+      "rank": 3,
+      "delay": 7
+    },
+    {
+      "rank": 3,
+      "delay": 7
+    },
+    {
+      "rank": 3,
+      "delay": 7
+    },
+    {
+      "rank": 3,
+      "delay": 11
+    },
+    {
+      "rank": 3,
+      "delay": 11
+    },
+    {
+      "rank": 3,
+      "delay": 11
+    },
+    {
+      "rank": 4,
+      "delay": 8
+    },
+    {
+      "rank": 4,
+      "delay": 9
+    },
+    {
+      "rank": 4,
+      "delay": 12
+    },
+    {
+      "rank": 4,
+      "delay": 13
+    },
+    {
+      "rank": 4,
+      "delay": 15
+    },
+    {
+      "rank": 5,
+      "delay": 10
+    },
+    {
+      "rank": 5,
+      "delay": 14
+    },
+    {
+      "rank": 5,
+      "delay": 16
+    },
+    {
+      "rank": 5,
+      "delay": 17
+    },
+    {
+      "rank": 6,
+      "delay": 18
+    },
+    {
+      "rank": 6,
+      "delay": 18
+    },
+    {
+      "rank": 6,
+      "delay": 18
+    },
+    {
+      "rank": 7,
+      "delay": 19
+    },
+    {
+      "rank": 7,
+      "delay": 20
+    },
+    {
+      "rank": 8,
+      "delay": 21
+    }
+  ],
+  "plotted_value_csv": "A3_plotted_values.csv",
+  "plotted_value_rows": 900,
+  "checks": [
+    "20/20 holdout mark arrays equal the selected-radius ledger arrays",
+    "20/20 holdout rulers have all pair differences distinct",
+    "392 Singer + 382 Bose selected mark rows: imbalance=Rt-L and count=L+Rt",
+    "108/108 optimum PRIMARY mark rows loaded and cross-checked",
+    "36/36 Claim B (rank,delay) tags match; ordered first repeats are 8 and 9",
+    "All four source plates exactly 1080x1350 pixels"
+  ],
+  "output_sha256": [
+    {
+      "path": "results/figures/atlas/A3_singer_ruler_atlas.png",
+      "sha256": "47cc0b2639876d04ea5042280c9b7d8e59f8fdea48c44a379d4352f3d9d4834c"
+    },
+    {
+      "path": "results/figures/atlas/A3_bose_ruler_atlas.png",
+      "sha256": "0990aa6df6c61bcbeaad3a8cfed808a8683fb3487ff803c3302349a369adcb0b"
+    },
+    {
+      "path": "results/figures/atlas/A3_optima_ruler_atlas.png",
+      "sha256": "cb245b9f862a79b0a24e8b0bd31c9351b86bd8be40700cbbb322d828b6cba585"
+    },
+    {
+      "path": "results/figures/atlas/A3_claim_b_first_repeat.png",
+      "sha256": "6cdbcc817236f72b4ef91a874156f97593035bdff45c4297ec69995475c2b4fb"
+    },
+    {
+      "path": "results/figures/atlas/A3_ruler_atlas_contact.png",
+      "sha256": "74d8be42102298f4144222273501adf12329aa90ef551cc8c68091bd8c12884e"
+    },
+    {
+      "path": "results/figures/atlas/A3_plotted_values.csv",
+      "sha256": "cf19b01064c85b6e94c51e364fbd9b0004cea477aca33209dbd0d34ddeb6da79"
+    },
+    {
+      "path": "results/figures/atlas/A3_ruler_atlas.py",
+      "sha256": "9f095a106f3d920103c73c01d3c9b764bb99f675ee88455f216d898a7e7ac26e"
+    }
+  ]
+}

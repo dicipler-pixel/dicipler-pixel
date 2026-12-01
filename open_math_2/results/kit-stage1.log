@@ -1,0 +1,82 @@
+# Kit + Atlas stage-1 execution log
+# Run by the assistant directly (no swarm), 2026-11-27. Every command shown with its output.
+
+## A. One Tree, Every Shape — rebuild
+$ cd ".scratch/otes/One_Tree_Every_Shape_v2_rebuild/page"
+$ python3 build_v2.py One_Tree_Every_Shape_v1.html v2_eyes.js data.json One_Tree_Every_Shape_v2_rebuilt.html
+wrote One_Tree_Every_Shape_v2_rebuilt.html 724179
+$ cmp One_Tree_Every_Shape_v2_rebuilt.html One_Tree_Every_Shape_v2.html
+BYTE-IDENTICAL        # exactly as the kit's REBUILD.md promises
+
+## B. One Tree, Every Shape — SHAPE-AUDIT-01 re-run (all six tests, live)
+$ cd "../records/poincare-diamond/shape-audit"
+$ python3 shape_audit.py
+A1 rim-to-edge worst error:  3-gon 6.9e-31, 4-gon 2.0e-31, 5-gon 3.9e-31, 6-gon 3.9e-31  → all pass
+A2 two-sided angle error:    1.3e-19 / 7.8e-20 / 9.3e-20 / 5.6e-20 rad                   → all pass
+A3 which shapes are point-independent: triangle 9.000000 and tetrahedron 13.333333 only;
+   square/pentagon/hexagon/cube/octahedron/dodecahedron/icosahedron all vary with the point  → matches prediction
+A4 "One Tree, Every Shape" tree-carried test (level-1/2/3 edge lengths in the solid's own reading):
+   tetrahedron 1.609/1.609-1.965/0.719-2.840, worst sideways bend 0.044
+   cube        1.609/1.134-1.609/0.641-1.609, worst 0.036
+   octahedron  1.609/1.609-1.965/0.719-2.840, worst 0.044
+   dodecahedron 1.609/1.609-2.124/0.739-2.613, worst 0.049
+   icosahedron 1.609/1.191-1.609/0.752-2.383, worst 0.047
+   → the ball's uniform ln 5 = 1.6094 edge lengths do NOT survive the carry into any non-simplex solid
+A5 tetrahedron peel step: distances unchanged to 1.3e-13, length 1/2 ln z, adds to 1.4e-12,
+   loop A B A^-1 B^-1 closes to 2.7e-13 for z = 2,3,5,wall,7,50 → no wall
+   places reached by 0..4 steps:  ball tree [1,7,37,187,937],  tetrahedron grid [1,9,35,91,189]
+A6 two-books identity: worst average deviation 0.0e+00 everywhere; out 0.9163 vs back 0.1823/0.4700
+
+## C. Operator-First Atlas v5 — final-page WEB extraction
+$ python3 - <<'PY'  (reads attachments/so-i-do-a-60bb/operator_first_atlas_continuous_v5-2.html)
+const D= found at byte 3057037, D ends at 3152205, raw length 95161 (html-unescape then json.loads)
+writes results/atlas_web.json
+D.stats = {bridges: 211, internal: 37, crossing: 174, links: 638, joins: 53,
+           grades: {T:153, V:34, D:6, C:10, H:8}}
+D.nodes = 211 bridges;  D.links = 638 link threads between them
+strata pair counts (top): L3→L7:13, L5→L7:12, L1→L2:10, L4→L5:10, L1→L7:10, L2→L7:9, L1→L1:9
+
+## D. Which Atlas routes actually apply to the cyclic Sidon problem
+Ran a keyword sweep over all 211 node "hero" strings (Sidon/tree/rank/kernel/metric/distance/
+packing/code/difference/cut/projective/finite field/F2/matrix/count/finite/combinator/golomb/
+cyclic/modular/permutation/edge/vertex/graph/subgroup/singer/distinct):
+45 nodes matched. Of those, the ones genuinely relevant to this problem are:
+
+  B  77 [C] L4→L6  "The dictionary's extremal limit is a packing number."
+      → matches: the counting bound B(v) = max{k : k(k-1) <= v-1} IS a packing number.
+        This is the Atlas-side name for the same extremal-limit idea that drives our whole
+        defect question. Applicable.
+  B  37 [T] L4→L7  "A finite count makes it finite."
+      → matches: our finite exact certificates (witnesses + complete UNSAT) are exactly
+        "a finite count makes it finite". Applicable.
+  B 104 [T] L5→L0  "Silence is certified by finitely many moments."
+      → matches: the mod-9 second-moment obstruction that killed 18-mark diameter ≤153 is
+        precisely "silence certified by finitely many moments". Applicable.
+  B 159 [T] L5→L5  "A path ledger is a potential exactly when every loop is silent."
+      → matches: this is the shape of our tree-metric vs cut argument (a cut metric is
+        laminar-consistent exactly when the cycle conditions are silent). Applicable but
+        weaker here — our failures are about cyclic wrapping, not loop silence.
+  B 116 [T] L4→L1  "A permutation count is a projector distance."
+      → adjacent only: useful when a Sidon set is re-expressed as a packing in a
+        projector/association-scheme language. Not directly applicable.
+  B 138 [T] L4→L4  "Join edges force thickness three: C7[K4] is not biplanar."
+      → structural analogy only (join/edge obstruction). Not directly applicable.
+  B 146 [T] L4→L5  "The permutation coboundary constant of the complete complex is k/3."
+      → adjacent only.
+  B 193 [T] L3→L5  "On an odd ring the two books take turns..."
+      → analogous to odd-modulus structure, but different mechanism. Not directly applicable.
+  B 198 [T] L7→L5  "At a good prime the Frobenius edge keeps ap^2 and erases its sign..."
+      → adjacent only (good primes, cyclic structure).
+Links between relevant nodes (from D.links): (94,116),(115,71),(115,34),(116,37),(171,34),
+(123,1),(123,124),(124,123),(126,104),(129,85),(130,131),(131,130),(131,1),(139,24),
+(135,104),(138,115),(142,43),(146,94),(161,104),(1,91), ... total 41 such threads.
+
+## E. Honest scope statement
+The Atlas is an operator-theoretic map (L0 Calibration through L7 Realizations). The cyclic
+Sidon problem is a combinatorial-design problem. Three Atlas bridges map cleanly onto our
+arguments (B77 = packing bound, B37 = finite certificate, B104 = finite moment obstruction)
+and one maps onto the tree-vs-cut route we already used (B159). No Atlas bridge carries a
+proof of anything about cyclic Sidon sets, and none of the L6 Volume / L7 Realizations
+material applies. The kit's A4 tree-carried test is a real measurement but concerns Hilbert
+geometry of solids, not modular Sidon sets; its value here is the discipline of its kill-line
+convention, which we adopt.

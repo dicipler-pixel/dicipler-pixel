@@ -1,0 +1,4 @@
+global (8,32) lower 94608 94579 736281
+global (8,33) pass 21 one-event overload 6412/59147 2
+conditional (8,33) excluded 906192 8238 1 global dirty penalty 16783
+all saved rational and integer certificates pass

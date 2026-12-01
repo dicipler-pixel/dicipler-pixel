@@ -1,0 +1,208 @@
+{
+ "singer-q19": {
+  "k": 20,
+  "D": 375,
+  "w": 1,
+  "NC": 117,
+  "equal_frac": 0.21367521367521367,
+  "mean_span_diff": 1.7606837606837606,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null,
+  "random_greedy_equal_frac": null,
+  "random_greedy_mean_span_diff": null
+ },
+ "singer-q23": {
+  "k": 24,
+  "D": 552,
+  "w": 1,
+  "NC": 153,
+  "equal_frac": 0.23529411764705882,
+  "mean_span_diff": 1.803921568627451,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null,
+  "random_greedy_equal_frac": null,
+  "random_greedy_mean_span_diff": null
+ },
+ "singer-q29": {
+  "k": 30,
+  "D": 870,
+  "w": 1,
+  "NC": 240,
+  "equal_frac": 0.2,
+  "mean_span_diff": 1.8541666666666667,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null,
+  "random_greedy_equal_frac": null,
+  "random_greedy_mean_span_diff": null
+ },
+ "singer-q31": {
+  "k": 32,
+  "D": 953,
+  "w": 1,
+  "NC": 349,
+  "equal_frac": 0.1518624641833811,
+  "mean_span_diff": 2.226361031518625,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "singer-q37": {
+  "k": 38,
+  "D": 1361,
+  "w": 1,
+  "NC": 447,
+  "equal_frac": 0.17225950782997762,
+  "mean_span_diff": 2.111856823266219,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "singer-q41": {
+  "k": 42,
+  "D": 1722,
+  "w": 1,
+  "NC": 602,
+  "equal_frac": 0.17109634551495018,
+  "mean_span_diff": 2.659468438538206,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "singer-q43": {
+  "k": 44,
+  "D": 1863,
+  "w": 1,
+  "NC": 586,
+  "equal_frac": 0.20477815699658702,
+  "mean_span_diff": 2.2781569965870307,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "singer-q47": {
+  "k": 48,
+  "D": 2184,
+  "w": 1,
+  "NC": 801,
+  "equal_frac": 0.13857677902621723,
+  "mean_span_diff": 2.595505617977528,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "singer-q53": {
+  "k": 54,
+  "D": 2862,
+  "w": 1,
+  "NC": 850,
+  "equal_frac": 0.18235294117647058,
+  "mean_span_diff": 2.16,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "singer-q59": {
+  "k": 60,
+  "D": 3540,
+  "w": 1,
+  "NC": 1167,
+  "equal_frac": 0.12596401028277635,
+  "mean_span_diff": 3.372750642673522,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q19": {
+  "k": 19,
+  "D": 329,
+  "w": 1,
+  "NC": 108,
+  "equal_frac": 0.2222222222222222,
+  "mean_span_diff": 1.6666666666666667,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q23": {
+  "k": 23,
+  "D": 473,
+  "w": 1,
+  "NC": 164,
+  "equal_frac": 0.23780487804878048,
+  "mean_span_diff": 1.8780487804878048,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q29": {
+  "k": 29,
+  "D": 756,
+  "w": 1,
+  "NC": 283,
+  "equal_frac": 0.2049469964664311,
+  "mean_span_diff": 2.0,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q31": {
+  "k": 31,
+  "D": 901,
+  "w": 1,
+  "NC": 293,
+  "equal_frac": 0.17064846416382254,
+  "mean_span_diff": 2.242320819112628,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q37": {
+  "k": 37,
+  "D": 1217,
+  "w": 1,
+  "NC": 489,
+  "equal_frac": 0.21267893660531698,
+  "mean_span_diff": 1.6114519427402862,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q41": {
+  "k": 41,
+  "D": 1563,
+  "w": 1,
+  "NC": 544,
+  "equal_frac": 0.1948529411764706,
+  "mean_span_diff": 2.2886029411764706,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q43": {
+  "k": 43,
+  "D": 1803,
+  "w": 1,
+  "NC": 547,
+  "equal_frac": 0.1663619744058501,
+  "mean_span_diff": 2.436928702010969,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q47": {
+  "k": 47,
+  "D": 2175,
+  "w": 1,
+  "NC": 682,
+  "equal_frac": 0.15395894428152493,
+  "mean_span_diff": 2.7067448680351904,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q53": {
+  "k": 53,
+  "D": 2757,
+  "w": 1,
+  "NC": 940,
+  "equal_frac": 0.15212765957446808,
+  "mean_span_diff": 3.0127659574468084,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ },
+ "bose-q59": {
+  "k": 59,
+  "D": 3398,
+  "w": 1,
+  "NC": 1185,
+  "equal_frac": 0.17721518987341772,
+  "mean_span_diff": 2.6,
+  "random_equal_frac": null,
+  "random_mean_span_diff": null
+ }
+}

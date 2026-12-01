@@ -1,0 +1,5 @@
+rank window 0 separation 1 k 7 D 3000 atoms 44 mark events 19 every atom non-Sidon
+rank window 1 separation 2 k 8 D 7400 atoms 44 mark events 20 every atom non-Sidon
+rank window 2 separation 3 k 9 D 18000 atoms 44 mark events 21 every atom non-Sidon
+rank window 3 separation 4 k 10 D 43200 atoms 44 mark events 22 every atom non-Sidon
+rank window 7 separation 8 k 14 D 640000 atoms 44 mark events 26 every atom non-Sidon

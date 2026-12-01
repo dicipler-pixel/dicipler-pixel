@@ -1,0 +1,74 @@
+# Erdős #30 | GAP-07 replay and exact global GAP-08 run
+29 November 2026 UTC. Dot replay of the team's Drive source. The gap-conditioned rows and moving-cut idea are Jeromie Beasley's. The original order, code and archived controls are preserved.
+
+## Result
+- GAP-07: a separately implemented C++ enumerator and two-pass global closure reproduced every one of the 144 numeric cells across eight test cases and the optimal control. The same implementation reproduced all eight shuffled-control rows using the original NumPy shuffle schedule. A separate unchanged Python run reproduced both original CSVs byte for byte.
+- GAP-08: the 15-mark positive-control fiber at diameter 151 contained 7,904,486 candidates; the exact global run left just the known optimal ruler from pair 7 onwards. Fresh disk-backed control timing: elapsed_s=16.80 maxrss_kib=8448. The original Drive run stopped before pair testing at its four-million-candidate ceiling.
+- At diameter 150, all eight eligible seed-2026 fibers emptied in four to six pairs. eligible 8 above_six 0 of 8 kill_line NOT_MET. The three-million threshold was kept as a sample selection rule (not as a positive-control memory cap). This does not decide the skipped fibers, all 15-mark rulers by this method, or a uniform bound.
+
+| Fiber | Candidates | Window rows only | Pairs to empty | Survivors with four shuffled pairs |
+|---|---:|---:|---:|---:|
+| control D=151 (62-76-100) | 7,904,486 | 7,821,129 | not emptied | 7,821,122 |
+| 73-90-111 | 2,831,754 | 2,775,289 | 5 | 2,775,261 |
+| 83-87-116 | 1,588,089 | 1,506,286 | 4 | 1,506,243 |
+| 38-67-87 | 2,320,095 | 2,302,132 | 5 | 2,302,114 |
+| 62-86-111 | 2,342,211 | 2,288,624 | 5 | 2,288,624 |
+| 82-86-101 | 2,662,847 | 2,642,215 | 6 | pending |
+| 33-60-89 | 2,338,954 | 2,314,097 | 4 | pending |
+| 56-68-98 | 2,017,072 | 1,993,289 | 6 | pending |
+| 66-83-104 | 2,942,760 | 2,913,831 | 6 | pending |
+
+Seeded GAP-08 shuffled controls completed for 4 of 8 test fibers, plus the positive control. A pending control does not change the real-pair counts shown above.
+
+Seeded draws skipped by the original sample size rule (generation continued here long enough to count them):
+- draw 1, (52, 63, 80): 3,913,133
+- draw 5, (61, 79, 93): 5,294,296
+- draw 6, (66, 85, 103): 4,860,479
+- draw 9, (65, 84, 99): 4,141,359
+- draw 10, (66, 67, 87): 7,203,559
+- draw 11, (58, 62, 72): 3,694,557
+- draw 14, (65, 81, 103): 4,035,469
+- draw 15, (63, 70, 83): 7,133,717
+- draw 17, (45, 71, 84): 3,860,866
+
+
+## Why the replay is exact
+Each pass tests all original event keys on the previous round's survivors. One scan forms supplier masks; a second drops candidates that have an unsupported repeat. Repeating gives the greatest fixed point contained in the starting set, not the least. The same final set results from sound, exhaustive in-place deletion, but a mixed-state scan does not reproduce the published round trace. The split-by-gaps fallback is a different, stronger elimination: a piece loses outside suppliers. Its first success cannot count as a success for the global test.
+
+## Drive originals
+GAP-08 original script SHA-256: 1249a23ccf768e7dc717399a626d5091ce0b217d2ce81482c16b2f77ab42cf0a.
+- GAP-07 Python: https://drive.google.com/file/d/1TiJsway-zqlIB8ZaHpXm_QHKn0uDI86L/view
+- GAP-07 real CSV: https://drive.google.com/file/d/1rff0tDJvT9bk_nzQGaYZZ83HzkanBBhB/view
+- GAP-07 shuffled CSV: https://drive.google.com/file/d/1IdU8I6CNnW9sSdkun8RmK3uOwPC5x3zc/view
+- GAP-08 Python: https://drive.google.com/file/d/1zMF3ALOrPGznj3XeRVJvKH6kdjiQCKPz/view
+
+## Replay sources and commands
+- C++ engine: https://drive.google.com/file/d/18tVlCkHQFz8R_Wuy9ue3P8IBfKayJddh/view?usp=drivesdk
+- GAP-07 count audit: https://drive.google.com/file/d/1v5xKNiKk9DVOveF3Mbuc7BRbByeQ5mk5/view?usp=drivesdk
+- GAP-08 sample driver: https://drive.google.com/file/d/1H4vfBOUuAqeFyACX2VF4yrMRkq0t-7D6/view?usp=drivesdk
+- Shuffle replay: https://drive.google.com/file/d/1lbeO93tzyRKVC5pT_Wm_ZCCpX5fC9tYS/view?usp=drivesdk
+
+Put the two original GAP-07 CSVs under original/. Run from a directory on a real disk (not a RAM-backed temporary mount). Python 3.12.14, NumPy 2.3.5, GCC 14.2.0 on Linux used here.
+
+```sh
+g++ -O3 -Wall -std=c++17 gap_disk_audit.cpp -o gap_disk_v2
+python run_gap07_counts.py
+python run_gap_shuffle.py 14
+./gap_disk_v2 15 151 62 76 100 control
+python run_gap08_sample.py > gap08_exact_sample.log
+python run_gap_shuffle.py 15
+```
+
+SHA-256:
+- `6e802e59800270df3bd5585ecd943eaf282f89f4758c1e60fb08a2d81e5ec4c9`  CAPACITY_GAP_07.py
+- `5ef73ec56dc53ffb157d6cdb0e24458cee7fe3a457b247b1b62c7e088bf92354`  CAPACITY_GAP_07_pairs_k14.csv
+- `972fceade6aa31445cad41380b18b8d92ac68ae51986a26dca1345dccd8e4d0d`  CAPACITY_GAP_07_shuffled_k14.csv
+- `18f85b3ceedc959558eb7b8218dc2c7e7a0febfa591f458bc44608651e0ac7b6`  gap_disk_audit.cpp
+- `acb35bdb64f19964eb730f2107028156e43ff7d113017bffe0db71549ec3da45`  run_gap07_counts.py
+- `0aa7b8687fa5b141bf6461e017ee60e70ad2d6b8676652759e8aa97af3c295ca`  run_gap08_sample.py
+- `115a98126a82109f9823b4c7e33a8243a4f612a209952b10cd042fb32924d341`  run_gap_shuffle.py
+- `47f7242840c1e68ea48bfd5118684efd66d743ae279dc75ae7f34d83410c6960`  CAPACITY_GAP_08_GLOBAL_DISK_REPLAY_2026-11-29.csv
+
+**Ask:** An independent worker can rerun the Drive sources and replay scripts; compare the ordered-light prefix rows only after freezing a like-for-like baseline.
+
+**For Jeromie:** The memory wall is gone for this test. Your gap rows still clear all eight sampled cases at 15 marks, but this is calibration, not a bound for every ruler size.

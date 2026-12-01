@@ -1,0 +1,1417 @@
+{
+  "canvas": {
+    "axes": false,
+    "curve_sample_rule": "numpy.linspace over the display crop; rendering samples, not observed data",
+    "curve_samples": 720,
+    "display_crop_H": [
+      1.0,
+      67.0
+    ],
+    "display_crop_r": [
+      2.0,
+      12.0
+    ],
+    "engine": "matplotlib Agg",
+    "jitter": false
+  },
+  "coordinate_groups": [
+    {
+      "H": 32,
+      "case_count": 2,
+      "constructed": false,
+      "k_values": [
+        3
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "singer-cut-q2",
+          "k": 3,
+          "r_majority": 2,
+          "rad": 1,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q2",
+          "k": 3,
+          "r_majority": 2,
+          "rad": 1,
+          "variant": "signed_opposite"
+        }
+      ],
+      "r_majority": 2,
+      "rad_values": [
+        1
+      ],
+      "ring_line_weight_points": 0.6,
+      "variant_names": [
+        "signed",
+        "signed_opposite"
+      ]
+    },
+    {
+      "H": 32,
+      "case_count": 8,
+      "constructed": false,
+      "k_values": [
+        3,
+        4,
+        6
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "singer-cut-q2",
+          "k": 3,
+          "r_majority": 3,
+          "rad": 1,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q2",
+          "k": 3,
+          "r_majority": 3,
+          "rad": 1,
+          "variant": "opposite"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q3",
+          "k": 4,
+          "r_majority": 3,
+          "rad": 2,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q3",
+          "k": 4,
+          "r_majority": 3,
+          "rad": 2,
+          "variant": "opposite"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q3",
+          "k": 4,
+          "r_majority": 3,
+          "rad": 2,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q3",
+          "k": 4,
+          "r_majority": 3,
+          "rad": 2,
+          "variant": "signed_opposite"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q5",
+          "k": 6,
+          "r_majority": 3,
+          "rad": 3,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q5",
+          "k": 6,
+          "r_majority": 3,
+          "rad": 3,
+          "variant": "opposite"
+        }
+      ],
+      "r_majority": 3,
+      "rad_values": [
+        1,
+        2,
+        3
+      ],
+      "ring_line_weight_points": 2.4,
+      "variant_names": [
+        "opposite",
+        "signed",
+        "signed_opposite",
+        "standard"
+      ]
+    },
+    {
+      "H": 32,
+      "case_count": 4,
+      "constructed": false,
+      "k_values": [
+        6,
+        8
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "team-opt-k8",
+          "k": 8,
+          "r_majority": 5,
+          "rad": 4,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k8",
+          "k": 8,
+          "r_majority": 5,
+          "rad": 4,
+          "variant": "opposite"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q5",
+          "k": 6,
+          "r_majority": 5,
+          "rad": 3,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "singer-cut-q5",
+          "k": 6,
+          "r_majority": 5,
+          "rad": 3,
+          "variant": "signed_opposite"
+        }
+      ],
+      "r_majority": 5,
+      "rad_values": [
+        3,
+        4
+      ],
+      "ring_line_weight_points": 1.2,
+      "variant_names": [
+        "opposite",
+        "signed",
+        "signed_opposite",
+        "standard"
+      ]
+    },
+    {
+      "H": 32,
+      "case_count": 4,
+      "constructed": false,
+      "k_values": [
+        8,
+        9
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "team-opt-k8",
+          "k": 8,
+          "r_majority": 6,
+          "rad": 4,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k8",
+          "k": 8,
+          "r_majority": 6,
+          "rad": 4,
+          "variant": "signed_opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k9",
+          "k": 9,
+          "r_majority": 6,
+          "rad": 4,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k9",
+          "k": 9,
+          "r_majority": 6,
+          "rad": 4,
+          "variant": "signed_opposite"
+        }
+      ],
+      "r_majority": 6,
+      "rad_values": [
+        4
+      ],
+      "ring_line_weight_points": 1.2,
+      "variant_names": [
+        "signed",
+        "signed_opposite"
+      ]
+    },
+    {
+      "H": 32,
+      "case_count": 6,
+      "constructed": false,
+      "k_values": [
+        10,
+        11,
+        13
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "team-opt-k10",
+          "k": 10,
+          "r_majority": 7,
+          "rad": 5,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k10",
+          "k": 10,
+          "r_majority": 7,
+          "rad": 5,
+          "variant": "signed_opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k11",
+          "k": 11,
+          "r_majority": 7,
+          "rad": 6,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k11",
+          "k": 11,
+          "r_majority": 7,
+          "rad": 6,
+          "variant": "opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k13",
+          "k": 13,
+          "r_majority": 7,
+          "rad": 8,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k13",
+          "k": 13,
+          "r_majority": 7,
+          "rad": 8,
+          "variant": "opposite"
+        }
+      ],
+      "r_majority": 7,
+      "rad_values": [
+        5,
+        6,
+        8
+      ],
+      "ring_line_weight_points": 1.8,
+      "variant_names": [
+        "opposite",
+        "signed",
+        "signed_opposite",
+        "standard"
+      ]
+    },
+    {
+      "H": 32,
+      "case_count": 14,
+      "constructed": false,
+      "k_values": [
+        9,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "team-opt-k9",
+          "k": 9,
+          "r_majority": 8,
+          "rad": 4,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k9",
+          "k": 9,
+          "r_majority": 8,
+          "rad": 4,
+          "variant": "opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k10",
+          "k": 10,
+          "r_majority": 8,
+          "rad": 5,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k10",
+          "k": 10,
+          "r_majority": 8,
+          "rad": 5,
+          "variant": "opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k11",
+          "k": 11,
+          "r_majority": 8,
+          "rad": 6,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k11",
+          "k": 11,
+          "r_majority": 8,
+          "rad": 6,
+          "variant": "signed_opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k12",
+          "k": 12,
+          "r_majority": 8,
+          "rad": 7,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k12",
+          "k": 12,
+          "r_majority": 8,
+          "rad": 7,
+          "variant": "opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k12",
+          "k": 12,
+          "r_majority": 8,
+          "rad": 7,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k12",
+          "k": 12,
+          "r_majority": 8,
+          "rad": 7,
+          "variant": "signed_opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k14",
+          "k": 14,
+          "r_majority": 8,
+          "rad": 9,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k14",
+          "k": 14,
+          "r_majority": 8,
+          "rad": 9,
+          "variant": "opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k15",
+          "k": 15,
+          "r_majority": 8,
+          "rad": 10,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k15",
+          "k": 15,
+          "r_majority": 8,
+          "rad": 10,
+          "variant": "opposite"
+        }
+      ],
+      "r_majority": 8,
+      "rad_values": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "ring_line_weight_points": 4.2,
+      "variant_names": [
+        "opposite",
+        "signed",
+        "signed_opposite",
+        "standard"
+      ]
+    },
+    {
+      "H": 32,
+      "case_count": 2,
+      "constructed": true,
+      "k_values": [
+        13
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "team-opt-k13",
+          "k": 13,
+          "r_majority": 9,
+          "rad": 8,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k13",
+          "k": 13,
+          "r_majority": 9,
+          "rad": 8,
+          "variant": "signed_opposite"
+        }
+      ],
+      "r_majority": 9,
+      "rad_values": [
+        8
+      ],
+      "ring_line_weight_points": 0.6,
+      "variant_names": [
+        "signed",
+        "signed_opposite"
+      ]
+    },
+    {
+      "H": 32,
+      "case_count": 6,
+      "constructed": true,
+      "k_values": [
+        14,
+        15,
+        16
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "team-opt-k14",
+          "k": 14,
+          "r_majority": 10,
+          "rad": 9,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k14",
+          "k": 14,
+          "r_majority": 10,
+          "rad": 9,
+          "variant": "signed_opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k15",
+          "k": 15,
+          "r_majority": 10,
+          "rad": 10,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k15",
+          "k": 15,
+          "r_majority": 10,
+          "rad": 10,
+          "variant": "signed_opposite"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k16",
+          "k": 16,
+          "r_majority": 10,
+          "rad": 11,
+          "variant": "signed"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k16",
+          "k": 16,
+          "r_majority": 10,
+          "rad": 11,
+          "variant": "signed_opposite"
+        }
+      ],
+      "r_majority": 10,
+      "rad_values": [
+        9,
+        10,
+        11
+      ],
+      "ring_line_weight_points": 1.8,
+      "variant_names": [
+        "signed",
+        "signed_opposite"
+      ]
+    },
+    {
+      "H": 32,
+      "case_count": 2,
+      "constructed": true,
+      "k_values": [
+        16
+      ],
+      "members": [
+        {
+          "H": 32,
+          "family": "team-opt-k16",
+          "k": 16,
+          "r_majority": 11,
+          "rad": 11,
+          "variant": "standard"
+        },
+        {
+          "H": 32,
+          "family": "team-opt-k16",
+          "k": 16,
+          "r_majority": 11,
+          "rad": 11,
+          "variant": "opposite"
+        }
+      ],
+      "r_majority": 11,
+      "rad_values": [
+        11
+      ],
+      "ring_line_weight_points": 0.6,
+      "variant_names": [
+        "opposite",
+        "standard"
+      ]
+    }
+  ],
+  "counts": {
+    "constructed": 10,
+    "finite_variants": 48,
+    "outside_hypotheses": 38,
+    "unique_coordinate_groups": 9
+  },
+  "definitions": {
+    "adversary": "POST-HOC quota-respecting pair-channel allocation; relaxation-feasible, not asserted ruler-realizable",
+    "boundary": "H = C(r,2)+1 = r(r-1)/2+1; hypothesis (16a) is C(r,2) >= H-1",
+    "case_points": "one emitted point artist per finite variant at its exact (r,H); overlaps are exact, never jittered",
+    "position": "each group's exact centre is (r,H); coincident positions are not jittered",
+    "r": "POST_HOC_adversarial_allocation.majority_count; checked equal to max(G_count,L_count)",
+    "ring_line_weight": "0.30 points per co-located variant; summary rings supplement, never replace, case points",
+    "second_gate": "rad <= H-1; checked exactly for every variant and printed by coordinate group"
+  },
+  "finite_variants": [
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k8",
+      "k": 8,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 5,
+      "rad": 4,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 10,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k8",
+      "k": 8,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 5,
+      "rad": 4,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 10,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k8",
+      "k": 8,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 6,
+      "rad": 4,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 15,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k8",
+      "k": 8,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 6,
+      "rad": 4,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 15,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k9",
+      "k": 9,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 4,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k9",
+      "k": 9,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 4,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k9",
+      "k": 9,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 6,
+      "rad": 4,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 15,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k9",
+      "k": 9,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 6,
+      "rad": 4,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 15,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k10",
+      "k": 10,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 5,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k10",
+      "k": 10,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 5,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k10",
+      "k": 10,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 7,
+      "rad": 5,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 21,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k10",
+      "k": 10,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 7,
+      "rad": 5,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 21,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k11",
+      "k": 11,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 7,
+      "rad": 6,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 21,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k11",
+      "k": 11,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 7,
+      "rad": 6,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 21,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k11",
+      "k": 11,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 6,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k11",
+      "k": 11,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 6,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k12",
+      "k": 12,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 7,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k12",
+      "k": 12,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 7,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k12",
+      "k": 12,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 7,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k12",
+      "k": 12,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 7,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k13",
+      "k": 13,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 7,
+      "rad": 8,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 21,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k13",
+      "k": 13,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 7,
+      "rad": 8,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 21,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "45311622257389088169741/31250000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k13",
+      "k": 13,
+      "last_separation": 78,
+      "majority_label": "L",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 9,
+      "rad": 8,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 36,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "2379747347121524548721/1562500000000000000000",
+      "constructed": true,
+      "family": "team-opt-k13",
+      "k": 13,
+      "last_separation": 78,
+      "majority_label": "G",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 9,
+      "rad": 8,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 36,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k14",
+      "k": 14,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 9,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k14",
+      "k": 14,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 9,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "92586294110169457233659/62500000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k14",
+      "k": 14,
+      "last_separation": 91,
+      "majority_label": "L",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 10,
+      "rad": 9,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 45,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "196589211645545928490713/125000000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k14",
+      "k": 14,
+      "last_separation": 91,
+      "majority_label": "G",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 10,
+      "rad": 9,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 45,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k15",
+      "k": 15,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 10,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "team-opt-k15",
+      "k": 15,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 8,
+      "rad": 10,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 28,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "191382012096162879060351/125000000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k15",
+      "k": 15,
+      "last_separation": 105,
+      "majority_label": "L",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 10,
+      "rad": 10,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 45,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "200515310836328490279067/125000000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k15",
+      "k": 15,
+      "last_separation": 105,
+      "majority_label": "G",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 10,
+      "rad": 10,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 45,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "39061622257389088169741/25000000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k16",
+      "k": 16,
+      "last_separation": 120,
+      "majority_label": "L",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 11,
+      "rad": 11,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 55,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "2067247347121524548721/1250000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k16",
+      "k": 16,
+      "last_separation": 120,
+      "majority_label": "G",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 11,
+      "rad": 11,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 55,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "24698929496498355456673/15625000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k16",
+      "k": 16,
+      "last_separation": 120,
+      "majority_label": "L",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 10,
+      "rad": 11,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 45,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "pair-channel relaxation allocation, not a ruler",
+      "allocation_value_V": "204441410027111052067421/125000000000000000000000",
+      "constructed": true,
+      "family": "team-opt-k16",
+      "k": 16,
+      "last_separation": 120,
+      "majority_label": "G",
+      "pair_gate_C_r_2_at_least_H_minus_1": true,
+      "r_majority": 10,
+      "rad": 11,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 45,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q2",
+      "k": 3,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 3,
+      "rad": 1,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 3,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q2",
+      "k": 3,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 3,
+      "rad": 1,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 3,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q2",
+      "k": 3,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 2,
+      "rad": 1,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 1,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q2",
+      "k": 3,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 2,
+      "rad": 1,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 1,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q3",
+      "k": 4,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 3,
+      "rad": 2,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 3,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q3",
+      "k": 4,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 3,
+      "rad": 2,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 3,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q3",
+      "k": 4,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 3,
+      "rad": 2,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 3,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q3",
+      "k": 4,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 3,
+      "rad": 2,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 3,
+      "variant": "signed_opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q5",
+      "k": 6,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 3,
+      "rad": 3,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 3,
+      "variant": "standard"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q5",
+      "k": 6,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 3,
+      "rad": 3,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 3,
+      "variant": "opposite"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q5",
+      "k": 6,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 5,
+      "rad": 3,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 10,
+      "variant": "signed"
+    },
+    {
+      "H": 32,
+      "allocation_scope": "finite hypotheses C(majority,2)>=H-1 and rad<=H-1 not both met",
+      "allocation_value_V": null,
+      "constructed": false,
+      "family": "singer-cut-q5",
+      "k": 6,
+      "last_separation": null,
+      "majority_label": null,
+      "pair_gate_C_r_2_at_least_H_minus_1": false,
+      "r_majority": 5,
+      "rad": 3,
+      "rad_gate_at_most_H_minus_1": true,
+      "same_majority_pairs_C_r_2": 10,
+      "variant": "signed_opposite"
+    }
+  ],
+  "inputs": [
+    {
+      "bytes": 11498,
+      "path": ".ultramath/smx1zmf8u/m1/S9_certificate.json",
+      "sha256": "b55113f99b2ad69e210280e851c6d803edc91991905aa2f7457e613f6851774c"
+    },
+    {
+      "bytes": 50354,
+      "path": ".ultramath/smx1zmf8u/m1/S9_replay.json",
+      "sha256": "2789688baf70c85e2d82959675aa44d77f3c86ddede486080aec7b930b11a1d6"
+    },
+    {
+      "bytes": 16403,
+      "path": ".ultramath/smx1zmf8u/m1/MEETING_S9_deriver.md",
+      "sha256": "b94bc40d7afb69324c08aad80b74d2290eac50c4f981057d13e32f4b7c53c075"
+    }
+  ],
+  "parameters": {
+    "H": 32,
+    "H_minus_1": 31,
+    "L": 4,
+    "h": 1,
+    "m": 32
+  },
+  "schema": "G4 S9 no-go geometry values v1"
+}

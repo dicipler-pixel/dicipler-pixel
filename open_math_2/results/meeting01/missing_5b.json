@@ -1,0 +1,429 @@
+[
+ {
+  "name": "golomb_optimal_k4",
+  "k": 4,
+  "D": 6,
+  "w": 8,
+  "missing": 2
+ },
+ {
+  "name": "golomb_optimal_k5",
+  "k": 5,
+  "D": 11,
+  "w": 11,
+  "missing": 1
+ },
+ {
+  "name": "golomb_optimal_k6",
+  "k": 6,
+  "D": 17,
+  "w": 15,
+  "missing": 2
+ },
+ {
+  "name": "golomb_optimal_k7",
+  "k": 7,
+  "D": 25,
+  "w": 19,
+  "missing": 3
+ },
+ {
+  "name": "golomb_optimal_k8",
+  "k": 8,
+  "D": 34,
+  "w": 23,
+  "missing": 2
+ },
+ {
+  "name": "golomb_optimal_k9",
+  "k": 9,
+  "D": 44,
+  "w": 27,
+  "missing": 2
+ },
+ {
+  "name": "golomb_optimal_k10",
+  "k": 10,
+  "D": 55,
+  "w": 32,
+  "missing": 0
+ },
+ {
+  "name": "golomb_optimal_k11",
+  "k": 11,
+  "D": 72,
+  "w": 36,
+  "missing": 4
+ },
+ {
+  "name": "golomb_optimal_k12",
+  "k": 12,
+  "D": 85,
+  "w": 42,
+  "missing": 0
+ },
+ {
+  "name": "golomb_optimal_k13",
+  "k": 13,
+  "D": 106,
+  "w": 47,
+  "missing": 3
+ },
+ {
+  "name": "golomb_optimal_k14",
+  "k": 14,
+  "D": 127,
+  "w": 52,
+  "missing": 0
+ },
+ {
+  "name": "golomb_optimal_k15",
+  "k": 15,
+  "D": 151,
+  "w": 58,
+  "missing": 4
+ },
+ {
+  "name": "golomb_optimal_k16",
+  "k": 16,
+  "D": 177,
+  "w": 64,
+  "missing": 6
+ },
+ {
+  "name": "singer_cut_q7",
+  "k": 8,
+  "D": 35,
+  "w": 23,
+  "missing": 1
+ },
+ {
+  "name": "bose_cut_q7",
+  "k": 7,
+  "D": 28,
+  "w": 19,
+  "missing": 2
+ },
+ {
+  "name": "ruzsa_cut_p7",
+  "k": 6,
+  "D": 20,
+  "w": 15,
+  "missing": 4
+ },
+ {
+  "name": "singer_cut_q11",
+  "k": 12,
+  "D": 85,
+  "w": 42,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q11",
+  "k": 11,
+  "D": 74,
+  "w": 36,
+  "missing": 3
+ },
+ {
+  "name": "ruzsa_cut_p11",
+  "k": 10,
+  "D": 78,
+  "w": 32,
+  "missing": 6
+ },
+ {
+  "name": "singer_cut_q13",
+  "k": 14,
+  "D": 127,
+  "w": 52,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q13",
+  "k": 13,
+  "D": 111,
+  "w": 47,
+  "missing": 3
+ },
+ {
+  "name": "ruzsa_cut_p13",
+  "k": 12,
+  "D": 112,
+  "w": 42,
+  "missing": 6
+ },
+ {
+  "name": "singer_cut_q17",
+  "k": 18,
+  "D": 216,
+  "w": 76,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q17",
+  "k": 17,
+  "D": 199,
+  "w": 70,
+  "missing": 3
+ },
+ {
+  "name": "ruzsa_cut_p17",
+  "k": 16,
+  "D": 194,
+  "w": 64,
+  "missing": 7
+ },
+ {
+  "name": "singer_cut_q19",
+  "k": 20,
+  "D": 283,
+  "w": 89,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q19",
+  "k": 19,
+  "D": 257,
+  "w": 83,
+  "missing": 4
+ },
+ {
+  "name": "ruzsa_cut_p19",
+  "k": 18,
+  "D": 265,
+  "w": 76,
+  "missing": 8
+ },
+ {
+  "name": "singer_cut_q23",
+  "k": 24,
+  "D": 425,
+  "w": 118,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q23",
+  "k": 23,
+  "D": 388,
+  "w": 110,
+  "missing": 4
+ },
+ {
+  "name": "ruzsa_cut_p23",
+  "k": 22,
+  "D": 392,
+  "w": 103,
+  "missing": 8
+ },
+ {
+  "name": "singer_cut_q29",
+  "k": 30,
+  "D": 680,
+  "w": 164,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q29",
+  "k": 29,
+  "D": 639,
+  "w": 156,
+  "missing": 5
+ },
+ {
+  "name": "ruzsa_cut_p29",
+  "k": 28,
+  "D": 607,
+  "w": 148,
+  "missing": 10
+ },
+ {
+  "name": "singer_cut_q31",
+  "k": 32,
+  "D": 784,
+  "w": 181,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q31",
+  "k": 31,
+  "D": 765,
+  "w": 173,
+  "missing": 5
+ },
+ {
+  "name": "ruzsa_cut_p31",
+  "k": 30,
+  "D": 737,
+  "w": 164,
+  "missing": 10
+ },
+ {
+  "name": "singer_cut_q37",
+  "k": 38,
+  "D": 1146,
+  "w": 234,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q37",
+  "k": 37,
+  "D": 1118,
+  "w": 225,
+  "missing": 5
+ },
+ {
+  "name": "ruzsa_cut_p37",
+  "k": 36,
+  "D": 1148,
+  "w": 216,
+  "missing": 13
+ },
+ {
+  "name": "singer_cut_q41",
+  "k": 42,
+  "D": 1397,
+  "w": 272,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q41",
+  "k": 41,
+  "D": 1373,
+  "w": 263,
+  "missing": 6
+ },
+ {
+  "name": "ruzsa_cut_p41",
+  "k": 40,
+  "D": 1318,
+  "w": 253,
+  "missing": 12
+ },
+ {
+  "name": "singer_cut_q43",
+  "k": 44,
+  "D": 1596,
+  "w": 292,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q43",
+  "k": 43,
+  "D": 1507,
+  "w": 282,
+  "missing": 6
+ },
+ {
+  "name": "ruzsa_cut_p43",
+  "k": 42,
+  "D": 1610,
+  "w": 272,
+  "missing": 13
+ },
+ {
+  "name": "singer_cut_q47",
+  "k": 48,
+  "D": 1915,
+  "w": 333,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q47",
+  "k": 47,
+  "D": 1804,
+  "w": 322,
+  "missing": 6
+ },
+ {
+  "name": "ruzsa_cut_p47",
+  "k": 46,
+  "D": 1877,
+  "w": 312,
+  "missing": 14
+ },
+ {
+  "name": "singer_cut_q53",
+  "k": 54,
+  "D": 2373,
+  "w": 397,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q53",
+  "k": 53,
+  "D": 2379,
+  "w": 386,
+  "missing": 7
+ },
+ {
+  "name": "ruzsa_cut_p53",
+  "k": 52,
+  "D": 2399,
+  "w": 375,
+  "missing": 16
+ },
+ {
+  "name": "singer_cut_q59",
+  "k": 60,
+  "D": 3019,
+  "w": 465,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q59",
+  "k": 59,
+  "D": 3041,
+  "w": 453,
+  "missing": 8
+ },
+ {
+  "name": "ruzsa_cut_p59",
+  "k": 58,
+  "D": 3071,
+  "w": 442,
+  "missing": 23
+ },
+ {
+  "name": "singer_cut_q61",
+  "k": 62,
+  "D": 3215,
+  "w": 488,
+  "missing": 0
+ },
+ {
+  "name": "bose_cut_q61",
+  "k": 61,
+  "D": 3134,
+  "w": 476,
+  "missing": 7
+ },
+ {
+  "name": "ruzsa_cut_p61",
+  "k": 60,
+  "D": 3194,
+  "w": 465,
+  "missing": 14
+ },
+ {
+  "name": "cyclic16_cut_312",
+  "k": 16,
+  "D": 203,
+  "w": 64,
+  "missing": 11
+ },
+ {
+  "name": "cyclic16_cut_314",
+  "k": 16,
+  "D": 205,
+  "w": 64,
+  "missing": 12
+ },
+ {
+  "name": "cyclic16_cut_319",
+  "k": 16,
+  "D": 214,
+  "w": 64,
+  "missing": 11
+ }
+]

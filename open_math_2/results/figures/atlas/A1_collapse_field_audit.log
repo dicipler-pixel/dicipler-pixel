@@ -1,0 +1,71 @@
+INPUT PROVENANCE (path + SHA-256)
+INPUT_SHA256 results/run_orders_v1_1/GAP_09_pairs_k16.csv c845da9333ed8ab5428817075305d09e88309834b86184b35d1cd83dae13a331
+measurements: /workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/GAP_09_pairs_k16.csv
+  SHA-256 c845da9333ed8ab5428817075305d09e88309834b86184b35d1cd83dae13a331
+INPUT_SHA256 results/run_orders_v1_1/GAP_09_PREDECLARATION.md 22bafb2bf53d66bbeb5eafaa6ca27fedbb9e58475befaaf77068cf3254ee9797
+run_metadata: /workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/GAP_09_PREDECLARATION.md
+  SHA-256 22bafb2bf53d66bbeb5eafaa6ca27fedbb9e58475befaaf77068cf3254ee9797
+INPUT_SHA256 results/run_orders_v1_1/staged/gap_disk_audit.cpp 18f85b3ceedc959558eb7b8218dc2c7e7a0febfa591f458bc44608651e0ac7b6
+engine_source: /workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/results/run_orders_v1_1/staged/gap_disk_audit.cpp
+  SHA-256 18f85b3ceedc959558eb7b8218dc2c7e7a0febfa591f458bc44608651e0ac7b6
+EXACT ARRAYS
+{
+  "stages": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "survivors": [
+    306138011,
+    98804071,
+    32040166,
+    11638725,
+    4318150,
+    1492761,
+    506746,
+    223675,
+    94391,
+    38479,
+    13354,
+    6240,
+    2462,
+    0,
+    0
+  ],
+  "eliminated_at_stage": [
+    201214,
+    207333940,
+    66763905,
+    20401441,
+    7320575,
+    2825389,
+    986015,
+    283071,
+    129284,
+    55912,
+    25125,
+    7114,
+    3778,
+    2462,
+    0
+  ]
+}
+OUTPUT: /workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/.ultramath/smx31xy47/m1/.scratch/a1_final_rebuild3/A1_collapse_field.png
+  SHA-256 34be40a01b547e177cc8908b93663b46f2996e62c740fbabd7f462b77ba3ec79
+OUTPUT: /workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/.ultramath/smx31xy47/m1/.scratch/a1_final_rebuild3/A1_collapse_field_plotted_values.json
+  SHA-256 0f1c79e9ad69c19afae94c8a1fdc82bda2c8e360c8f5b1bbe58c18d4ce9b95d1
+OUTPUT: /workspace/nucleus/work/projects/p-b822acadbb554b2aba63f3d8b5fe05a2/repo/.ultramath/smx31xy47/m1/.scratch/a1_final_rebuild3/A1_collapse_field_caption.md
+  SHA-256 8ab167794e50050ae91f1ee9d631989bf9e1b8fb687d735aabd19e20ffbb0353
+Verified PNG: 1080x1350; black ground; first zero 13; selected count 13354.

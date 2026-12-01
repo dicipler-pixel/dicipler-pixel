@@ -1,0 +1,3 @@
+D 32 atoms 3396
+distinct conditional rows 95632
+UNKNOWN mixture The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

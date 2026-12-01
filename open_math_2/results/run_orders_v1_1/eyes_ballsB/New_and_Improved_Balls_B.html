@@ -1,0 +1,581 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New and Improved Balls · Jeromie Beasley</title>
+<style>
+:root{color-scheme:dark;--bg:#05070b;--fg:#dfe7ef;--mut:#93a3b4;--line:#1f2a38;--gold:#f2c14e;--aqua:#63d3ff;--coral:#ff8d7c;--green:#3fbf80;--violet:#b48cff}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font:13.5px/1.45 "DejaVu Sans",system-ui,sans-serif;overflow:hidden}
+#stage{position:fixed;inset:0;touch-action:none;cursor:grab;display:block;width:100%;height:100%}
+#smith{position:fixed;right:14px;bottom:14px;width:230px;height:230px;background:rgba(9,13,20,.88);border:1px solid var(--line);border-radius:8px}
+.panel{position:fixed;top:10px;left:10px;width:372px;max-height:calc(100% - 20px);overflow:auto;background:rgba(9,13,20,.93);border:1px solid var(--line);border-radius:8px;padding:13px;box-sizing:border-box;display:grid;gap:9px}
+body.clean .panel,body.clean #smith{display:none}.show{position:fixed;right:12px;top:12px;display:none}body.clean .show{display:block}
+h1{font-size:15px;letter-spacing:.05em;text-transform:uppercase;margin:0}.by{font-size:11px;color:var(--mut)}
+button,select,input{font:inherit;color:var(--fg);background:#101824;border:1px solid #2a3a4e;border-radius:5px;padding:4px 7px}
+button{cursor:pointer}.eyes{display:grid;gap:4px}.eyes button{text-align:left;font-size:12.5px}.eyes button.on{border-color:var(--gold);color:var(--gold)}
+.ctl{display:grid;gap:6px}.ctl label{display:grid;grid-template-columns:1fr auto;gap:2px 8px;font-size:12px;color:var(--mut);align-items:center}
+.ctl label input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--aqua)}.ctl label select,.ctl label input[type=text]{grid-column:1/-1}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.what{color:#b4c0cc;margin:0;font-size:12.5px}.why{color:#d9c9a0;margin:0;font-size:12.5px;border-left:2px solid var(--gold);padding-left:8px}
+.rd{font-size:11.5px;line-height:1.55;border-top:1px solid var(--line);padding-top:6px;color:var(--mut);font-variant-numeric:tabular-nums}
+.rd div{display:flex;justify-content:space-between;gap:10px}.rd b{color:var(--fg);font-weight:400;text-align:right}
+.cal{font-size:11.5px;color:#9fd9b8;border-left:2px solid var(--green);padding-left:8px;line-height:1.5;font-variant-numeric:tabular-nums}
+.cal .bad{color:var(--coral)}.key{font-size:11px;color:var(--mut)}.key i{display:inline-block;width:9px;height:9px;border-radius:5px;margin:0 3px 0 8px;vertical-align:-1px}
+#tablebox{position:fixed;left:394px;top:10px;right:10px;max-height:calc(100% - 20px);overflow:auto;background:rgba(9,13,20,.97);border:1px solid var(--line);border-radius:8px;padding:14px;display:none;font-size:12.5px}
+#tablebox table{border-collapse:collapse;font-variant-numeric:tabular-nums}#tablebox td,#tablebox th{padding:3px 10px;border-bottom:1px solid #18222e;text-align:right}#tablebox td:first-child,#tablebox th:first-child{text-align:left}
+.foot{font-size:10.5px;color:#6f7f90}
+@media(max-width:700px){.panel{top:auto;bottom:6px;left:6px;right:6px;width:auto;max-height:48%}#smith{width:150px;height:150px;top:8px;bottom:auto}#tablebox{left:6px}}
+</style></head><body>
+<canvas id="stage"></canvas><canvas id="smith" aria-label="Smith disk of the current face"></canvas>
+<div class="panel">
+ <div><h1>New and Improved Balls</h1><div class="by">Jeromie Beasley · the ball menu, the faces, the tree, the field and the twin prime ball</div></div>
+ <div class="eyes" id="eyes"></div>
+ <p class="what" id="what"></p><p class="why" id="why"></p>
+ <div class="ctl" id="ctl"></div>
+ <div class="key" id="key"></div>
+ <div class="rd" id="rd"></div>
+ <div class="cal" id="cal"></div>
+ <div class="row"><button id="play">Pause</button><button id="clean">Clean view</button><button id="tbl" style="display:none">Table of all balls</button></div>
+ <div class="by">Drag to turn (or move the field). Scroll or pinch to zoom; the zoom shows as a percent.</div>
+ <div class="foot">Every idea on this page is Jeromie Beasley's. Builder B version, built with AI assistance. Every number is computed in the page from his definitions; the same numbers were checked first in Python and node (verify folder).</div>
+</div>
+<button class="show" id="back">show panel</button>
+<div id="tablebox"></div>
+<script>window.ADAPTIVE34={"vertices": [[-1.0, -0.31662479, 0.0], [-1.0, 0.0, -0.31662479], [-1.0, 0.0, 0.31662479], [-1.0, 0.31662479, 0.0], [-0.951205614, -0.463007948, 0.0], [-0.951205614, 0.0, -0.463007948], [-0.951205614, 0.0, 0.463007948], [-0.951205614, 0.463007948, 0.0], [-0.792286991, -0.621926571, -0.317837245], [-0.792286991, -0.621926571, 0.317837245], [-0.792286991, -0.317837245, -0.621926571], [-0.792286991, -0.317837245, 0.621926571], [-0.792286991, 0.317837245, -0.621926571], [-0.792286991, 0.317837245, 0.621926571], [-0.792286991, 0.621926571, -0.317837245], [-0.792286991, 0.621926571, 0.317837245], [-0.621926571, -0.317837245, -0.792286991], [-0.621926571, -0.317837245, 0.792286991], [-0.317837245, -1.096376317, -0.317837245], [-0.317837245, -1.096376317, 0.317837245], [-0.317837245, -0.621926571, -0.792286991], [-0.317837245, -0.621926571, 0.792286991], [-0.317837245, 0.317837245, -1.096376317], [-0.317837245, 0.317837245, 1.096376317], [-0.317837245, 1.096376317, -0.317837245], [-0.317837245, 1.096376317, 0.317837245], [-0.308671966, 0.308671966, -1.105541597], [-0.308671966, 0.308671966, 1.105541597], [0.0, -1.414213562, 0.0], [0.0, 1.414213562, 0.0], [0.308671966, -0.308671966, -1.105541597], [0.308671966, -0.308671966, 1.105541597], [0.317837245, -1.096376317, -0.317837245], [0.317837245, -1.096376317, 0.317837245], [0.317837245, -0.317837245, -1.096376317], [0.317837245, -0.317837245, 1.096376317], [0.317837245, 0.621926571, -0.792286991], [0.317837245, 0.621926571, 0.792286991], [0.317837245, 1.096376317, -0.317837245], [0.317837245, 1.096376317, 0.317837245], [0.621926571, 0.317837245, -0.792286991], [0.621926571, 0.317837245, 0.792286991], [0.792286991, -0.621926571, -0.317837245], [0.792286991, -0.621926571, 0.317837245], [0.792286991, -0.317837245, -0.621926571], [0.792286991, -0.317837245, 0.621926571], [0.792286991, 0.317837245, -0.621926571], [0.792286991, 0.317837245, 0.621926571], [0.792286991, 0.621926571, -0.317837245], [0.792286991, 0.621926571, 0.317837245], [0.951205614, -0.463007948, 0.0], [0.951205614, 0.0, -0.463007948], [0.951205614, 0.0, 0.463007948], [0.951205614, 0.463007948, 0.0], [1.0, -0.31662479, 0.0], [1.0, 0.0, -0.31662479], [1.0, 0.0, 0.31662479], [1.0, 0.31662479, 0.0]], "faces": [[38, 36, 26, 22, 24, 29], [29, 25, 23, 27, 37, 39], [30, 26, 36, 40], [41, 37, 27, 31], [44, 42, 32, 34], [35, 33, 43, 45], [46, 40, 36, 38, 48], [49, 39, 37, 41, 47], [43, 33, 28, 32, 42, 50], [51, 44, 34, 30, 40, 46], [47, 41, 31, 35, 45, 52], [48, 38, 29, 39, 49, 53], [54, 50, 42, 44, 51, 55], [56, 52, 45, 43, 50, 54], [55, 51, 46, 48, 53, 57], [57, 53, 49, 47, 52, 56], [56, 54, 55, 57], [31, 21, 19, 28, 33, 35], [34, 32, 28, 18, 20, 30], [27, 17, 21, 31], [30, 20, 16, 26], [25, 15, 13, 23], [22, 12, 14, 24], [17, 11, 9, 19, 21], [20, 18, 8, 10, 16], [24, 14, 7, 15, 25, 29], [27, 23, 13, 6, 11, 17], [16, 10, 5, 12, 22, 26], [19, 9, 4, 8, 18, 28], [7, 3, 2, 6, 13, 15], [14, 12, 5, 1, 3, 7], [6, 2, 0, 4, 9, 11], [10, 8, 4, 0, 1, 5], [1, 0, 2, 3]]};window.PYREC={"ball_table": [["Tetrahedron", 4, 14.89, 73.21, 2630], ["Cube", 6, 41.42, 73.21, 742], ["Octahedron", 8, 14.89, 73.21, 2630], ["Dodecahedron", 12, 7.76, 25.84, 0], ["Icosahedron", 20, 4.98, 9.54, 2630], ["Icosahedron 80 faces", 80, 0.56, 5.99, 2630], ["Icosahedron 320 faces", 320, 0.14, 1.46, 2630], ["Icosahedron 1280 faces", 1280, 0.11, 0.36, 2630], ["Ruler-aligned 34 faces", 34, 0.0, 0.0, 12178], ["Rhombic dodecahedron (diamond faces)", 12, 17.26, 41.42, 5028], ["Cube + octahedron directions (14)", 14, 10.55, 22.47, 3372], ["Cube + octahedron + diamond directions (26)", 26, 0.0, 10.55, 8400], ["Soccer ball: icosahedron + dodecahedron (32)", 32, 2.75, 7.05, 2630], ["Tree ball, ratio 5, two levels", 30, 9.43, 34.03, 742], ["Tree ball, ratio 7, two levels", 30, 14.73, 40.52, 742], ["Tree ball, ratio 5, three levels", 174, 2.63, 22.24, 742]], "twin": {"pairs": 3802, "kept": 1099, "changed": 2702, "true_held": 2701, "true_open": 0, "true_band": 0, "gmax": 0.05928273645414926}, "checks": {"A1 Face Lab table reproduced (max abs difference in percentage points)": [0.004919243112297522, true], "B1 34-face normals parallel to collision walls": [2.9976021664879227e-15, 1.0], "B2 34-face solid is convex (largest vertex outside a face plane)": [5.000000413701855e-10, true], "E1 inscribed chart: rim touches the face edges (worst slack)": [2.220446049250313e-16, 1.0], "E2 stretched chart: rim lands on the face boundary (worst miss)": [1.1102230246251565e-16, 1.0], "E3 stretched chart: point read back off the face (worst round trip)": [8.08254562088053e-16, 1.0], "E4 angle-keeping chart (regular faces): rim lands on boundary, relative miss": [1.894310788250092e-06, 1.0], "E5 angle-keeping chart keeps right angles (rad)": [3.643019219623511e-11, 1.0], "F1 Fresnel = one peel step of the transverse impedance ratio (TE and TM)": [4.577566798522237e-16, 1.0], "F2 reflected + transmitted = 1": [6.661338147750939e-16, 1.0], "F3 Brewster: the TM face vanishes": [4.5947555240226524e-14, 1.0], "F4 past critical the point rides the Smith rim": [3.3306690738754696e-16, 1.0], "F5 normal incidence on a face of ratio z reads minus the peel step of z": [1.1102230246251565e-16, 1.0], "G1 the view from every next ball is the same tree (relative miss, 3 edges deep, z = 3, 5, wall, 7, 9)": [4.736951571734002e-15, 1.0], "G2 the next ball sits exactly on the level-1 shell": [1.1102230246251565e-16, 1.0], "G3 Thomas turn for perpendicular steps: tan(turn/2) = Gamma1 * Gamma2": [2.0750068330244176e-13, true], "G4 the loop of two perpendicular steps closes exactly when sinh(r1/2) sinh(r2/2) < 1 (mismatches in 2000)": [0.0, true]}};</script>
+<script id="math">
+/* SCRIPT: new_improved_balls_math_v1 — the math of Jeromie Beasley's New and Improved Balls.
+   Every rule here is from his own files: the peel step and the wall, the Face Lab test, the Smith and Snell readers,
+   One Tree One Ball, the ball builds. Pure functions only; the page and the node checks both call these. */
+'use strict';
+const BM = (() => {
+const M = {};
+/* ---------- numbers ---------- */
+const add=(a,b)=>a.map((x,i)=>x+b[i]), sub=(a,b)=>a.map((x,i)=>x-b[i]), mul=(a,t)=>a.map(x=>x*t),
+  dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0), norm=a=>Math.hypot(...a), unit=a=>mul(a,1/norm(a)),
+  cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+Object.assign(M,{add,sub,mul,dot,norm,unit,cross});
+const cadd=(a,b)=>[a[0]+b[0],a[1]+b[1]], csub=(a,b)=>[a[0]-b[0],a[1]-b[1]], cmul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],
+  cdiv=(a,b)=>{const d=b[0]*b[0]+b[1]*b[1];return [(a[0]*b[0]+a[1]*b[1])/d,(a[1]*b[0]-a[0]*b[1])/d];}, cabs=a=>Math.hypot(a[0],a[1]),
+  csqrt=a=>{const r=cabs(a),re=Math.sqrt((r+a[0])/2),im=Math.sqrt(Math.max(0,(r-a[0])/2));return [re,a[1]<0?-im:im];};
+Object.assign(M,{cadd,csub,cmul,cdiv,cabs,csqrt});
+/* ---------- the peel step, peel addition, the wall ---------- */
+M.G = z => (z-1)/(z+1);                       // Gamma(z) = (z - 1)/(z + 1)
+M.op = (a,b) => (a+b)/(1+a*b);                // peel addition
+M.om = (a,b) => (a-b)/(1-a*b);                // peel subtraction: the difference between two faces
+M.WALL = 3+2*Math.SQRT2;                      // z at the wall, Gamma^2 = 1/2
+M.shell = (z,L) => M.G(Math.pow(z,L));        // level shells: Gamma_L = (z^L - 1)/(z^L + 1)
+M.cG = (a,b) => cdiv(csub(a,b),cadd(a,b));    // complex peel step of a ratio a/b
+/* Snell and Fresnel through transverse impedance (Smith-Snell record): Gamma = peel step of Z2/Z1 */
+M.fresnel = (n1,n2,deg) => {
+  const th=deg*Math.PI/180, ci=Math.cos(th), s=n1*Math.sin(th)/n2;
+  let ct = s<=1 ? [Math.sqrt(1-s*s),0] : [0,Math.sqrt(s*s-1)];
+  const TE=M.cG([n1*ci,0],mul(ct,n2)), TM=M.cG(mul(ct,n1),[n2*ci,0]);
+  return {s,ci,ct,TE,TM,tir:s>1};
+};
+M.snellBooks = (n1,n2,deg) => {      // returns worst of the calibration identities at this face
+  const f=M.fresnel(n1,n2,deg), ci=[f.ci,0], ct=f.ct;
+  const out={};
+  // TE: Z = 1/(n cos), TM: Z = cos/n.  Fresnel must equal the peel step of Z2/Z1.
+  const Z1e=cdiv([1,0],[n1*f.ci,0]), Z2e=cdiv([1,0],mul(ct,n2)), Z1m=[f.ci/n1,0], Z2m=mul(ct,1/n2);
+  const pe=M.cG(cdiv(Z2e,Z1e),[1,0]), pm=M.cG(cdiv(Z2m,Z1m),[1,0]);
+  out.fresnel=Math.max(cabs(csub(pe,f.TE)),cabs(csub(pm,f.TM)));
+  let books=0;
+  for (const [Z1,Z2,r] of [[Z1e,Z2e,f.TE],[Z1m,Z2m,f.TM]]) {
+    const Y1=cdiv([1,0],Z1), Y2=cdiv([1,0],Z2), t=cdiv(mul(Y1,2),cadd(Y1,Y2));
+    books=Math.max(books,Math.abs(cabs(r)**2 + (Y2[0]/Y1[0])*cabs(t)**2 - 1));
+  }
+  out.books=books;
+  out.rim = f.tir ? Math.max(Math.abs(cabs(f.TE)-1),Math.abs(cabs(f.TM)-1)) : 0;
+  return out;
+};
+/* ---------- the Face Lab test (his frame H, his walls) ---------- */
+M.H=[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]].map(a=>mul(a,.5));
+const intervals=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)intervals.push({i,j,m:[0,1,2,3].map(k=>+(i<=k&&k<j))});
+const walls=[];
+function insert(w,left,right){const n=[0,1,2].map(j=>dot(w,M.H.map(x=>x[j])));walls.push({w,n:unit(n),length:norm(n),left,right});}
+for(let i=0;i<intervals.length;i++)for(let j=i+1;j<intervals.length;j++){const a=intervals[i],b=intervals[j],w=sub(a.m,b.m);if(Math.min(...w)<0&&Math.max(...w)>0)insert(w,a,b);}
+for(let i=0;i<4;i++)insert([0,1,2,3].map(j=>+(i===j)),{i,j:i+1},null);
+M.walls=walls; M.intervals=intervals;
+M.gaps = marks => marks.slice(1).map((v,i)=>v-marks[i]);
+M.isSidon = marks => { const s=new Set(); for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){const d=marks[j]-marks[i]; if(s.has(d))return false; s.add(d);} return true; };
+M.wallRead = (g,dirs) => {          // exact nearest-wall distance, and the ball's sampled estimate (his formulas)
+  let ex=Infinity, est=Infinity, hit=null;
+  for (const w of walls) {
+    let best=0; for (const s of dirs){const c=Math.abs(dot(w.n,s)); if(c>best)best=c;}
+    const d=Math.abs(dot(w.w,g))/w.length; if(d<ex){ex=d;hit=w;} if(d/best<est)est=d/best;
+  }
+  return {exact:ex, est, hit};
+};
+M.gapVectors = (D0=11,D1=30) => { const out=[];
+  for(let D=D0;D<=D1;D++)for(let a=1;a<D;a++)for(let b=a+1;b<D;b++)for(let c=b+1;c<D;c++){const m=[0,a,b,c,D]; if(M.isSidon(m)) out.push(M.gaps(m));}
+  return out; };
+M.scoreBall = (dirs, GV) => { const ov=[]; let exactOn=0;
+  for (const g of GV){ const r=M.wallRead(g,dirs); const o=100*(r.est/r.exact-1); ov.push(o); if(Math.abs(r.est-r.exact)<=1e-12*r.exact) exactOn++; }
+  ov.sort((a,b)=>a-b); const n=ov.length, med=n%2?ov[(n-1)/2]:(ov[n/2-1]+ov[n/2])/2;
+  return {median:med, worst:ov[n-1], exactOn, n}; };
+/* ---------- solids ---------- */
+function hull(vertices){ const faces=new Map;
+  for(let i=0;i<vertices.length;i++)for(let j=0;j<i;j++)for(let k=0;k<j;k++){
+    let n=cross(sub(vertices[j],vertices[i]),sub(vertices[k],vertices[i]));if(norm(n)<1e-8)continue;n=unit(n);
+    if(dot(n,vertices[i])<0)n=mul(n,-1);const s=vertices.map(v=>dot(n,sub(v,vertices[i])));
+    if(s.some(x=>x>1e-8))continue;const idx=s.map((x,m)=>Math.abs(x)<1e-8?m:-1).filter(m=>m>=0);
+    if(faces.has(idx.join()))continue;
+    const center=mul(idx.map(m=>vertices[m]).reduce(add),1/idx.length),u=unit(sub(vertices[idx[0]],center)),v=cross(n,u),angle=m=>Math.atan2(dot(sub(vertices[m],center),v),dot(sub(vertices[m],center),u));
+    faces.set(idx.join(),{n,p:idx.sort((a,b)=>angle(a)-angle(b)).map(m=>vertices[m])});
+  } return [...faces.values()]; }
+function tri(a,b,c){let n=unit(cross(sub(b,a),sub(c,a)));if(dot(n,a)<0)n=mul(n,-1);return {n,p:[a,b,c]};}
+function split(faces){return faces.flatMap(({p:[a,b,c]})=>{const u=unit(add(a,b)),v=unit(add(b,c)),w=unit(add(c,a));return [tri(a,u,w),tri(b,v,u),tri(c,w,v),tri(u,v,w)]});}
+M.faceLabSolids = () => {
+  const phi=(1+Math.sqrt(5))/2,cube=[],ico=[],axes=[];
+  for(const x of [-1,1])for(const y of [-1,1]){for(const z of [-1,1])cube.push(unit([x,y,z]));ico.push(...[[0,x,y*phi],[y*phi,0,x],[x,y*phi,0]].map(unit));}
+  for(let i=0;i<3;i++)for(const v of [-1,1])axes.push([0,1,2].map(j=>j===i?v:0));
+  const f=hull(ico);const out=[hull(M.H.map(unit)),hull(cube),hull(axes),hull(f.map(q=>q.n)),f];
+  for(let i=0;i<3;i++)out.push(split(out.at(-1)));
+  return out; };
+/* a ball given only by its face directions: its solid has every face tangent to the unit ball (half-spaces s.x <= 1) */
+M.polar = dirs => { const S=dirs, n=S.length, V=[];
+  for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const cij=cross(S[i],S[j]); if(norm(cij)<1e-10)continue;
+    for(let k=j+1;k<n;k++){ const det=dot(cij,S[k]); if(Math.abs(det)<1e-10)continue;
+      // x = (Sj x Sk + Sk x Si + Si x Sj)/det  solves S.x = 1
+      const x=mul(add(add(cross(S[j],S[k]),cross(S[k],S[i])),cij),1/det);
+      let ok=true; for(const s of S){ if(dot(s,x)>1+1e-9){ok=false;break;} } if(!ok)continue;
+      if(V.every(y=>norm(sub(x,y))>1e-7)) V.push(x); } }
+  const faces=[]; for(const s of S){ const on=V.filter(v=>Math.abs(dot(v,s)-1)<1e-7); if(on.length<3)continue;
+    const c=mul(on.reduce(add),1/on.length), u=unit(sub(on[0],c)), w=cross(s,u);
+    on.sort((a,b)=>Math.atan2(dot(sub(a,c),w),dot(sub(a,c),u))-Math.atan2(dot(sub(b,c),w),dot(sub(b,c),u)));
+    faces.push({n:s,p:on}); }
+  const sc=Math.max(...V.map(norm)); return faces.map(f=>({n:f.n,p:f.p.map(v=>mul(v,1/sc))})); };
+M.counts = faces => { const key=v=>v.map(x=>x.toFixed(6)).join(','), Vs=new Set, Es=new Set, sides={};
+  for(const f of faces){ f.p.forEach((v,i)=>{Vs.add(key(v)); const a=key(v), b=key(f.p[(i+1)%f.p.length]); Es.add(a<b?a+'|'+b:b+'|'+a);}); sides[f.p.length]=(sides[f.p.length]||0)+1; }
+  return {V:Vs.size,E:Es.size,F:faces.length,sides}; };
+M.family = t => { const out=new Map; const perms=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+  for(const p of perms)for(const sx of [1,-1])for(const sy of [1,-1])for(const sz of [1,-1]){const v=[t[p[0]]*sx,t[p[1]]*sy,t[p[2]]*sz]; out.set(v.join(),unit(v));}
+  return [...out.values()]; };
+M.dedup = L => { const k=[]; for(const v of L) if(k.every(u=>norm(sub(u,v))>1e-9)) k.push(v); return k; };
+/* ---------- hyperboloid boosts (One Tree One Ball) ---------- */
+M.bv = (v,ax,r) => { const c=Math.cosh(r),s=Math.sinh(r),o=v.slice(); o[0]=c*v[0]+s*v[ax+1]; o[ax+1]=s*v[0]+c*v[ax+1]; return o; };
+M.O=[1,0,0,0];
+M.page = v => { const k=1/(1+v[0]); return [v[1]*k,v[2]*k,v[3]*k]; };       // Poincare ball position
+M.hd = (p,q) => Math.acosh(Math.max(1,p[0]*q[0]-p[1]*q[1]-p[2]*q[2]-p[3]*q[3]));
+M.treeWords = depth => { const out=[[]]; (function walk(w){ if(w.length===depth)return; for(let k=0;k<6;k++){ if(w.length&&(k^1)===w[w.length-1])continue; const w2=w.concat(k); out.push(w2); walk(w2);} })([]); return out; };
+M.treePoint = (w,r) => { let v=M.O; for(let i=w.length-1;i>=0;i--) v=M.bv(v,w[i]>>1,(w[i]&1?-1:1)*r); return v; };
+M.treeDirs = (z,depth) => { const r=Math.log(z); return M.dedup(M.treeWords(depth).slice(1).map(w=>unit(M.treePoint(w,r).slice(1)))); };
+/* infinite mirrors: stand on a neighbour, move it to the centre, and the tree 3 edges around it is the tree 3 edges around the centre */
+M.mirrorCheck = z => { const r=Math.log(z), W=M.treeWords(5), P=W.map(w=>M.treePoint(w,r)), base=[];
+  W.forEach((w,i)=>{ if(w.length<=3) base.push(P[i]); });
+  const td=(a,b)=>{let c=0;while(c<a.length&&c<b.length&&a[c]===b[c])c++;return a.length+b.length-2*c;};
+  let worst=0, countOK=true;
+  for(let step=0;step<6;step++){ const w0=[step], inv=v=>M.bv(v,step>>1,-(step&1?-1:1)*r), near=[];
+    W.forEach((w,i)=>{ if(td(w,w0)<=3) near.push(inv(P[i])); });
+    if(near.length!==base.length) countOK=false;
+    for(const a of near){ let m=Infinity; for(const b of base){ const d=Math.max(...a.map((x,i)=>Math.abs(x-b[i]))); if(d<m)m=d; } worst=Math.max(worst,m/Math.cosh(3*r)); } }
+  return {worst, countOK, n:base.length}; };
+/* 4x4 boosts for the loop and the Thomas turn */
+M.B4 = (ax,r) => { const A=[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]], c=Math.cosh(r), s=Math.sinh(r); A[0][0]=A[ax+1][ax+1]=c; A[0][ax+1]=A[ax+1][0]=s; return A; };
+M.mm = (A,B) => A.map((row,i)=>B[0].map((_,j)=>row.reduce((s,_,k)=>s+A[i][k]*B[k][j],0)));
+M.loopG = (r1,r2) => Math.sinh(r1/2)*Math.sinh(r2/2);     // loop of two perpendicular steps: held below 1, open above, in-between at 1
+M.loopTrace = (r1,r2) => { const C=M.mm(M.mm(M.B4(0,r1),M.B4(1,r2)),M.mm(M.B4(0,-r1),M.B4(1,-r2))); return C[0][0]+C[1][1]+C[2][2]+C[3][3]; };
+M.thomas = (r1,r2) => 2*Math.atan(Math.tanh(r1/2)*Math.tanh(r2/2));   // turn of the frame when the arm changes
+/* ---------- twin primes ---------- */
+M.twins = N => { const s=new Uint8Array(N+3),o=[]; for(let i=2;i*i<=N+2;i++) if(!s[i]) for(let j=i*i;j<=N+2;j+=i) s[j]=1; for(let a=11;a<N;a++) if(!s[a]&&!s[a+2]) o.push(a); return o; };
+M.axOf = a => ({1:0,7:1,9:2})[a%10];
+M.connector = (a,b) => ((b-a-2)%10)/2;                    // link colour class, as in his One Tree One Ball
+/* readings of each twin ball: what it is doing as it passes the chain on */
+M.twinReadings = (TW, mode, z, s, band) => {
+  const n=TW.length-2, out=[];
+  for(let k=1;k<=n;k++){
+    const aIn=M.axOf(TW[k]), aOut=M.axOf(TW[k+1]);
+    const rIn = mode==='ride'?Math.log(z):s*Math.log(TW[k]/TW[k-1]), rOut = mode==='ride'?Math.log(z):s*Math.log(TW[k+1]/TW[k]);
+    const turn = aIn!==aOut, g = M.loopG(rIn,rOut), Gm=Math.tanh(rOut/2);
+    let wall; if(!turn) wall='straight'; else if(Math.abs(Math.log(g))<band) wall='between'; else wall = g<1?'held':'open';
+    out.push({k, a:TW[k], turn, g, wall, thomas: turn?M.thomas(rIn,rOut):0, back:Gm*Gm, on:1-Gm*Gm});
+  }
+  return out; };
+/* ---------- charts on a face ---------- */
+M.face2d = f => { const P=f.p, c=mul(P.reduce(add),1/P.length), u=unit(sub(P[0],c)), v=cross(f.n,u);
+  let Q=P.map(p=>[dot(sub(p,c),u),dot(sub(p,c),v)]);
+  let area=0; for(let i=0;i<Q.length;i++){const a=Q[i],b=Q[(i+1)%Q.length];area+=a[0]*b[1]-b[0]*a[1];}
+  let vv=v; if(area<0){ vv=mul(v,-1); Q=Q.map(q=>[q[0],-q[1]]); }
+  return {Q,c,u,v:vv,to3:q=>add(c,add(mul(u,q[0]),mul(vv,q[1])))}; };
+M.edges = Q => Q.map((a,i)=>{ const b=Q[(i+1)%Q.length], t=[b[0]-a[0],b[1]-a[1]], L=Math.hypot(...t); let n=[t[1]/L,-t[0]/L]; if(n[0]*(-a[0])+n[1]*(-a[1])>0) n=[-n[0],-n[1]]; return {n,h:n[0]*a[0]+n[1]*a[1]}; });
+/* inscribed chart: the Smith disk as the largest circle inside the face; keeps every angle exactly */
+M.inscribed = Q => { const E=M.edges(Q), f=(x,y)=>Math.min(...E.map(e=>e.h-e.n[0]*x-e.n[1]*y));
+  const xs=Q.map(q=>q[0]), ys=Q.map(q=>q[1]);
+  const best=x=>{let lo=Math.min(...ys),hi=Math.max(...ys);for(let i=0;i<80;i++){const a=lo+(hi-lo)/3,b=hi-(hi-lo)/3;if(f(x,a)<f(x,b))lo=a;else hi=b;}const y=(lo+hi)/2;return [f(x,y),y];};
+  let lo=Math.min(...xs),hi=Math.max(...xs);for(let i=0;i<80;i++){const a=lo+(hi-lo)/3,b=hi-(hi-lo)/3;if(best(a)[0]<best(b)[0])lo=a;else hi=b;}
+  let x=(lo+hi)/2, [r,y]=[...best(x)];
+  // polish on the three edges it touches
+  const sl=E.map((e,i)=>[e.h-e.n[0]*x-e.n[1]*y-r,i]).sort((a,b)=>a[0]-b[0]);
+  const idx=sl.map(s=>s[1]), tries=[[0,1,2],[0,1,3],[0,2,3],[1,2,3]].filter(t=>t.every(i=>i<idx.length));
+  for(const t of tries){ const A=t.map(i=>[E[idx[i]].n[0],E[idx[i]].n[1],1]), b=t.map(i=>E[idx[i]].h);
+    const d=A[0][0]*(A[1][1]*A[2][2]-A[1][2]*A[2][1])-A[0][1]*(A[1][0]*A[2][2]-A[1][2]*A[2][0])+A[0][2]*(A[1][0]*A[2][1]-A[1][1]*A[2][0]);
+    if(Math.abs(d)<1e-12) continue;
+    const rep=(col)=>A.map((row,i)=>row.map((v,j)=>j===col?b[i]:v)), det3=B=>B[0][0]*(B[1][1]*B[2][2]-B[1][2]*B[2][1])-B[0][1]*(B[1][0]*B[2][2]-B[1][2]*B[2][0])+B[0][2]*(B[1][0]*B[2][1]-B[1][1]*B[2][0]);
+    const X=det3(rep(0))/d, Y=det3(rep(1))/d, R=det3(rep(2))/d;
+    if(R>=r-1e-9 && E.every(e=>e.h-e.n[0]*X-e.n[1]*Y-R>=-1e-12)){ x=X;y=Y;r=R;break; } }
+  return {c:[x,y], r, map:g=>[x+r*g[0], y+r*g[1]], slack:Math.min(...E.map(e=>e.h-e.n[0]*x-e.n[1]*y-r))}; };
+/* stretched chart: rays from the face centre, the disk rim stretched onto the face's own edges (fills any face) */
+M.rayBound = (Q,ang) => { const d=[Math.cos(ang),Math.sin(ang)]; let best=Infinity; for(const e of M.edges(Q)){ const den=e.n[0]*d[0]+e.n[1]*d[1]; if(den>1e-14) best=Math.min(best,e.h/den);} return best; };
+M.stretched = Q => ({ map:g=>{ const r=Math.hypot(g[0],g[1]); if(r<1e-15) return [0,0]; const a=Math.atan2(g[1],g[0]), b=M.rayBound(Q,a); return [r*b*Math.cos(a), r*b*Math.sin(a)]; },
+  back:q=>{ const a=Math.atan2(q[1],q[0]), b=M.rayBound(Q,a), r=Math.hypot(q[0],q[1])/b; return [r*Math.cos(a), r*Math.sin(a)]; } });
+/* angle-keeping chart: his Face Lab's numerical Schwarz-Christoffel map, for regular faces */
+M.isRegular = Q => { const L=Q.map((v,i)=>Math.hypot(v[0]-Q[(i+1)%Q.length][0],v[1]-Q[(i+1)%Q.length][1])), R=Q.map(q=>Math.hypot(...q));
+  return Math.max(...L)-Math.min(...L)<1e-6*Math.max(...L) && Math.max(...R)-Math.min(...R)<1e-6*Math.max(...R); };
+M.angleKeeping = (Q, steps=360) => { if(!M.isRegular(Q)) return null; const n=Q.length, ang=(n-2)/n;
+  const roots=[...Array(n)].map((_,k)=>[Math.cos(2*Math.PI*k/n),Math.sin(2*Math.PI*k/n)]);
+  function F(z,vertex=-1){
+    if(vertex===-1){const j=roots.findIndex(u=>Math.hypot(u[0]-z[0],u[1]-z[1])<1e-9);if(j>=0)return F(roots[j],j);}
+    const a=vertex<0?1:1/ang, r=[0,0];
+    for(let i=0;i<steps;i++){const u=(i+.5)/steps,delta=u**a,t=1-delta;let lm=0,arg=0;
+      for(let j=0;j<n;j++){ if(j===vertex){lm+=(ang-1)*Math.log(delta);continue;}
+        const x=cmul(z,[roots[j][0],-roots[j][1]]),re=1-t*x[0],im=-t*x[1];lm+=(ang-1)*Math.log(Math.hypot(re,im));arg+=(ang-1)*Math.atan2(im,re);}
+      const m=Math.exp(lm)*a*u**(a-1)/steps; r[0]+=m*Math.cos(arg); r[1]+=m*Math.sin(arg);}
+    return cmul(z,r); }
+  const f0=F(roots[0],0), f1=F(roots[1],1), P0=Q[0], P1=Q[1], d=[P1[0]-P0[0],P1[1]-P0[1]];
+  return { map:g=>{ const t=cdiv(csub(F(g),f0),csub(f1,f0)); return [P0[0]+d[0]*t[0]-d[1]*t[1], P0[1]+d[0]*t[1]+d[1]*t[0]]; } }; };
+/* Smith chart lines (resistance circles and reactance arcs) as lists of disk points */
+M.smithLines = () => { const L=[], N=72;
+  for(const r of [0,0.5,1,2]){ const c=r/(1+r), R=1/(1+r), pts=[]; for(let i=0;i<=N;i++){const a=2*Math.PI*i/N; pts.push([c+R*Math.cos(a), R*Math.sin(a)]);} L.push({kind:'r',v:r,pts}); }
+  for(const x of [0.5,1,2,-0.5,-1,-2]){ const pts=[]; for(let i=0;i<=N;i++){ const t=Math.tan((i/N-0.5)*Math.PI*0.999)*3, zz=[t<0?0:t,x]; // impedance r + i x with r from 0 up
+      const g=cdiv(csub(zz,[1,0]),cadd(zz,[1,0])); if(t>=0) pts.push(g);} L.push({kind:'x',v:x,pts}); }
+  const axis=[]; for(let i=0;i<=N;i++) axis.push([-1+2*i/N,0]); L.push({kind:'axis',pts:axis});
+  return L; };
+/* the wall a face looks at: the equal-distance wall best lined up with the face (Snell indices = its two leftover interval sums) */
+M.faceWall = (n, g) => { let best=-1, W=null; for(const w of walls){ if(!w.right) continue; const c=Math.abs(dot(w.n,n)); if(c>best){best=c;W=w;} }
+  const P=W.w.reduce((s,c,i)=>s+(c===1?g[i]:0),0), Qs=W.w.reduce((s,c,i)=>s+(c===-1?g[i]:0),0); return {W,P,Q:Qs,cos:best}; };
+/* calibration of every face of a ball: charts and Snell; returns worst errors */
+M.calibrate = (faces, rulerGaps, zOwn, opts={}) => {
+  const out={faces:faces.length, inscribed:0, stretchedRim:0, roundTrip:0, akRim:0, akAngle:0, akFaces:0, fresnel:0, books:0, rim:0, brewster:0, normal:0};
+  const maxAK = opts.maxAK ?? 12; let seed=7; const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647;};
+  const akDone=new Set;
+  faces.forEach((f,fi)=>{
+    const {Q}=M.face2d(f), ins=M.inscribed(Q); out.inscribed=Math.max(out.inscribed,Math.abs(ins.slack));
+    const st=M.stretched(Q), E=M.edges(Q);
+    for(let t=0;t<6;t++){ const a=rnd()*2*Math.PI, p=st.map([Math.cos(a),Math.sin(a)]);
+      out.stretchedRim=Math.max(out.stretchedRim, Math.min(...E.map(e=>Math.abs(e.h-e.n[0]*p[0]-e.n[1]*p[1]))));
+      const gm=[0.97*rnd()*Math.cos(a),0.97*rnd()*Math.sin(a)], q=st.map(gm), b=st.back(q); out.roundTrip=Math.max(out.roundTrip,Math.hypot(b[0]-gm[0],b[1]-gm[1])); }
+    const key=Q.length+':'+Math.hypot(...Q[0]).toFixed(4);
+    if(out.akFaces<maxAK && !akDone.has(key) && M.isRegular(Q)){ akDone.add(key); out.akFaces++; const ak=M.angleKeeping(Q), sz=Math.max(...Q.map(q=>Math.hypot(...q)));
+      for(let t=0;t<5;t++){ const a=0.1+t*1.2, p=ak.map([Math.cos(a),Math.sin(a)]); out.akRim=Math.max(out.akRim, Math.min(...E.map(e=>Math.abs(e.h-e.n[0]*p[0]-e.n[1]*p[1])))/sz); }
+      const z0=[0.3,0.2], h=1e-5, d1=csub(ak.map([z0[0]+h,z0[1]]),ak.map([z0[0]-h,z0[1]])), d2=csub(ak.map([z0[0],z0[1]+h]),ak.map([z0[0],z0[1]-h]));
+      out.akAngle=Math.max(out.akAngle, Math.abs(Math.abs(Math.atan2(...cdiv(d2,d1).slice().reverse()))-Math.PI/2)); }
+    const fw=M.faceWall(f.n, rulerGaps);
+    for(const [n1,n2] of [[fw.P,fw.Q],[1,zOwn]]){ if(!(n1>0&&n2>0)) continue;
+      for(let t=0;t<3;t++){ const deg=rnd()*89.9, b=M.snellBooks(n1,n2,deg); out.fresnel=Math.max(out.fresnel,b.fresnel); out.books=Math.max(out.books,b.books); out.rim=Math.max(out.rim,b.rim); }
+      if(n1!==n2){ const br=M.fresnel(n1,n2,Math.atan(n2/n1)*180/Math.PI); out.brewster=Math.max(out.brewster,cabs(br.TM)); }
+      out.normal=Math.max(out.normal, Math.abs(M.fresnel(n1,n2,0).TE[0]+M.G(n2/n1))); }
+  });
+  return out; };
+/* ---------- balls on the field ---------- */
+/* each ball: its own clock (phase lag to its neighbour), its own ratio z breathing with the clock (its ruler changes),
+   shells at the levels of its own z, faces between neighbours = peel step of the ratio of their z. */
+M.fieldInit = (layout, n) => { const balls=[], links=[];
+  if(layout==='flock'){ balls.push({x:0,y:0,ring:0}); for(let k=0;k<6;k++) balls.push({x:Math.cos(k*Math.PI/3),y:Math.sin(k*Math.PI/3),ring:1});
+    for(let k=1;k<=6;k++){ links.push([0,k]); links.push([k, k%6+1]); } }
+  else { for(let i=0;i<n;i++) balls.push({x:i,y:0,ring:i}); for(let i=0;i+1<n;i++) links.push([i,i+1]); }
+  balls.forEach((b,i)=>{ b.E = i===0?1:0; b.Q = i===0?1:0; b.vx=0; b.vy=0; });
+  return {balls,links,t:0}; };
+M.fieldStep = (S, dt, P) => {
+  // P: z0, A (breath depth), lag (rad), omega, roomFixed, sizeBreath, k (hand-off), kc (charge), fill0, R, gapScale, shape morph
+  S.t += dt; const t=S.t, B=S.balls;
+  B.forEach((b,i)=>{ const ph=P.omega*t - P.lag*b.ring; b.ph=ph; b.breath=Math.sin(ph); b.dbreath=Math.cos(ph); // breathing out when breath falls
+    b.z=Math.pow(P.z0, 1+P.A*b.breath); b.G=M.G(b.z); b.R=P.R*(1+P.sizeBreath*b.breath);
+    b.shells=[1,2,3].map(L=>M.shell(b.z,L)); b.out=Math.max(0,-b.dbreath); b.in=Math.max(0,b.dbreath); });
+  // gaps between walls: the clock ratio sets them (r = ln z), never a knob; the room may be fixed (pump) or free
+  const raw=S.links.map(([i,j])=>P.gapScale*0.5*(Math.log(B[i].z)+Math.log(B[j].z)));
+  let gaps=raw;
+  if(P.roomFixed){ const target=S.links.length*P.gapScale*Math.log(P.z0); const sumR=S.links.reduce((s,[i,j])=>s+B[i].R+B[j].R-2*P.R,0);
+    const avail=target - sumR, tot=raw.reduce((a,b)=>a+b,0); gaps=raw.map(g=>Math.max(0.02,g*avail/tot)); }
+  S.gaps=gaps;
+  // faces, loops, fills and the two hand-offs
+  S.faces=S.links.map(([i,j],k)=>{ const Gf=M.G(B[j].z/B[i].z), T=1-Gf*Gf, g=M.loopG(Math.log(B[i].z),Math.log(B[j].z)), fill=P.fill0*P.gapScale*Math.log(P.z0)/gaps[k];
+    return {i,j,G:Gf,T,R:Gf*Gf,loop:g,fill,carries:fill>=1/3, translate:Math.abs(M.op(B[i].G,Gf)-B[j].G)}; });
+  for(const f of S.faces){ const a=B[f.i], b=B[f.j];
+    // light: one breathes out, the next grabs while breathing in; only what the face lets through (1 - Gamma^2) crosses
+    let fl = P.k*dt*f.T*(a.E*a.out*b.in - b.E*b.out*a.in); fl=Math.max(-b.E,Math.min(a.E,fl)); a.E-=fl; b.E+=fl; f.flowE=fl;
+    // charge: only while the gap is filled past one third; either on the same breath as the light, or whenever it can (evens out)
+    let fq = !f.carries ? 0 : P.chargeMode==='fill' ? P.kc*dt*0.5*(a.Q-b.Q) : P.kc*dt*(a.Q*a.out*b.in - b.Q*b.out*a.in); fq=Math.max(-b.Q,Math.min(a.Q,fq)); a.Q-=fq; b.Q+=fq; f.flowQ=fq; }
+  // positions: row is laid out exactly; the flock pushes itself into place (each link wants wall-to-wall = its gap)
+  if(S.links.every(([i,j])=>j===i+1)){ let x=0; B.forEach((b,i)=>{ if(i>0) x+=B[i-1].R+gaps[i-1]+b.R; b.px=x; b.py=0; }); const mid=(B[0].px+B.at(-1).px)/2; B.forEach(b=>b.px-=mid); }
+  else { if(B[0].px===undefined) B.forEach(b=>{ const s=2*P.R+P.gapScale*Math.log(P.z0); b.px=b.x*s; b.py=b.y*s; });
+    for(let it=0;it<30;it++){ S.links.forEach(([i,j],k)=>{ const a=B[i],b=B[j], dx=b.px-a.px, dy=b.py-a.py, d=Math.hypot(dx,dy)||1e-9, want=a.R+b.R+gaps[k], e=(d-want)/d*0.25;
+      a.px+=dx*e; a.py+=dy*e; b.px-=dx*e; b.py-=dy*e; }); }
+    const cx=B.reduce((s,b)=>s+b.px,0)/B.length, cy=B.reduce((s,b)=>s+b.py,0)/B.length; B.forEach(b=>{b.px-=cx;b.py-=cy;}); }
+  S.totalE=B.reduce((s,b)=>s+b.E,0); S.totalQ=B.reduce((s,b)=>s+b.Q,0);
+  return S; };
+/* a shell outline that changes shape: circle morphed toward a polygon of n sides (radius along each direction) */
+M.morphRadius = (ang, nSides, m, rot=0) => { if(!nSides||m<=0) return 1; const k=Math.PI/nSides, a=((ang-rot)%(2*k)+2*k)%(2*k)-k, poly=Math.cos(k)/Math.cos(a); return (1-m)+m*poly; };
+return M;
+})();
+if (typeof module!=='undefined') module.exports=BM;
+
+</script>
+<script>
+/* SCRIPT: new_improved_balls_ui_v1 — eyes, controls and drawing for Jeromie Beasley's New and Improved Balls */
+(function(){'use strict';
+const M=BM, $=id=>document.getElementById(id), cv=$('stage'), cx=cv.getContext('2d'), sm=$('smith'), sx=sm.getContext('2d');
+const fmt=(x,n=4)=>Number.isFinite(x)?x.toFixed(n):'–', pct=x=>fmt(x,2)+'%', clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const COL={gold:'#f2c14e',aqua:'#63d3ff',coral:'#ff8d7c',green:'#3fbf80',violet:'#b48cff',white:'#dfe7ef',dim:'#55657a',blue:'#4d90ea'};
+const ARM=['#ff8d7c','#63d3ff','#f2c14e'], ARMN=['i','j','k'], LINK=['#3fbf80','#8e949c','#e8553f','#4d90ea','#f2eee2'], LINKN=['green','black','red','blue','white'];
+let W=0,H=0,DPR=1; function size(){DPR=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);
+  const r=sm.getBoundingClientRect();sm.width=r.width*DPR;sm.height=r.height*DPR;sx.setTransform(DPR,0,0,DPR,0,0);} addEventListener('resize',size); size();
+const panelW=()=>innerWidth>=700&&!document.body.classList.contains('clean')?392:0;
+/* ---------- view: turn, zoom as a percent, pan ---------- */
+const view={yaw:.6,pitch:.35,zoom:1,panx:0,pany:0,auto:true};
+let drag=null; cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY};view.auto=false;});
+cv.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag={x:e.clientX,y:e.clientY};
+  if(eye==='field'){view.panx+=dx;view.pany+=dy;}else{view.yaw+=dx*.008;view.pitch=clamp(view.pitch+dy*.008,-1.5,1.5);}});
+['pointerup','pointercancel'].forEach(t=>cv.addEventListener(t,()=>drag=null));
+cv.addEventListener('wheel',e=>{e.preventDefault();view.zoom=clamp(view.zoom*Math.exp(-e.deltaY*.001),.2,8);},{passive:false});
+function rot(v){const c=Math.cos(view.yaw),s=Math.sin(view.yaw),x=c*v[0]-s*v[2],z=s*v[0]+c*v[2],cp=Math.cos(view.pitch),sp=Math.sin(view.pitch);return [x,cp*v[1]-sp*z,sp*v[1]+cp*z];}
+function P3(v,scale){const a=rot(v),cxp=panelW()+(W-panelW())/2+view.panx,cyp=H/2+view.pany,s=scale*view.zoom;return [cxp+s*a[0],cyp-s*a[1],a[2]];}
+const baseScale=()=>Math.min(W-panelW(),H)*0.36;
+/* ---------- panel helpers ---------- */
+function controls(list){ $('ctl').innerHTML=''; for(const c of list){ const L=document.createElement('label');
+  if(c.type==='range'){ L.innerHTML=`${c.label} <output>${c.show?c.show(c.get()):c.get()}</output><input type="range" min="${c.min}" max="${c.max}" step="${c.step}" value="${c.get()}">`;
+    const inp=L.querySelector('input'),o=L.querySelector('output'); inp.oninput=()=>{c.set(+inp.value);o.textContent=c.show?c.show(+inp.value):inp.value;}; }
+  else if(c.type==='select'){ L.innerHTML=`${c.label}<select>${c.options.map((o,i)=>`<option value="${o[0]}">${o[1]}</option>`).join('')}</select>`; const s=L.querySelector('select'); s.value=c.get(); s.onchange=()=>c.set(s.value); }
+  else if(c.type==='text'){ L.innerHTML=`${c.label}<input type="text" value="${c.get()}">`; const s=L.querySelector('input'); s.onchange=()=>c.set(s.value); }
+  else if(c.type==='button'){ const b=document.createElement('button'); b.textContent=c.label; b.onclick=c.act; $('ctl').append(b); continue; }
+  else if(c.type==='check'){ L.style.gridTemplateColumns='auto 1fr'; L.innerHTML=`<input type="checkbox" ${c.get()?'checked':''}> ${c.label}`; const s=L.querySelector('input'); s.onchange=()=>c.set(s.checked); }
+  $('ctl').append(L); } }
+const rows=r=>{$('rd').innerHTML=r.map(x=>`<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');};
+const calLine=(name,v,line)=>`<div class="${v<line?'':'bad'}">${v<line?'✓':'✗'} ${name}: ${v.toExponential(1)}</div>`;
+/* ---------- the balls ---------- */
+const FL=M.faceLabSolids(), FLN=['Tetrahedron','Cube','Octahedron','Dodecahedron','Icosahedron','Icosahedron · 80 faces','Icosahedron · 320 faces','Icosahedron · 1280 faces'];
+const sc34=Math.max(...ADAPTIVE34.vertices.map(v=>Math.hypot(...v)));
+const F34=ADAPTIVE34.faces.map(ix=>{const p=ix.map(i=>M.mul(ADAPTIVE34.vertices[i],1/sc34));let n=M.unit(M.cross(M.sub(p[1],p[0]),M.sub(p[2],p[0])));if(M.dot(n,p[0])<0){n=M.mul(n,-1);p.reverse();}return {p,n};});
+const BALLS=[...FLN.map((k,i)=>({id:'fl'+i,name:k,kind:'Face Lab',faces:FL[i]})),{id:'r34',name:'Ruler-aligned · 34 faces (the weird diamond)',kind:'Face Lab',faces:F34},
+ {id:'rd12',name:'Rhombic dodecahedron · 12 diamond faces',kind:'new',dirs:()=>M.family([1,1,0])},
+ {id:'co14',name:'Cube + octahedron directions · 14 faces',kind:'new',dirs:()=>M.family([1,0,0]).concat(M.family([1,1,1]))},
+ {id:'cod26',name:'Cube + octahedron + diamond · 26 faces',kind:'new',dirs:()=>M.family([1,0,0]).concat(M.family([1,1,1]),M.family([1,1,0]))},
+ {id:'soc32',name:'Soccer ball · icosahedron + dodecahedron · 32 faces',kind:'new',dirs:()=>FL[4].map(f=>f.n).concat(FL[3].map(f=>f.n))},
+ {id:'tree',name:'Tree ball · faces aimed at the tree’s own balls (ratio z)',kind:'new',dirs:()=>M.treeDirs(menu.z,menu.levels)}];
+const menu={ball:'fl4',marks:[0,1,4,9,11],chart:'all',snell:'wall',z:5,levels:2,angle:35,pol:'Both',swap:false,face:-1,cal:null,faces:null,score:null};
+let buildKey='';
+function ballFaces(){ const b=BALLS.find(x=>x.id===menu.ball); const key=b.id+(b.id==='tree'?menu.z+':'+menu.levels:''); if(key!==buildKey){ buildKey=key; menu.faces=b.faces||M.polar(b.dirs()); menu.cal=null; menu.liveScore=null; } return menu.faces; }
+/* ---------- eye 1: the ball menu ---------- */
+function menuState(){ const faces=ballFaces(), g=M.gaps(menu.marks), dirs=faces.map(f=>f.n), r=M.wallRead(g,dirs);
+  let fi=menu.face; if(fi<0||fi>=faces.length){ let best=-1; faces.forEach((f,i)=>{const c=Math.abs(M.dot(f.n,r.hit.n)); if(c>best){best=c;fi=i;}}); }
+  const f=faces[fi], fw=M.faceWall(f.n,g); let n1,n2; if(menu.snell==='wall'){n1=fw.P;n2=fw.Q;}else{n1=1;n2=menu.z;} if(menu.swap)[n1,n2]=[n2,n1];
+  const opt=M.fresnel(n1,n2,menu.angle); return {faces,g,r,fi,f,fw,n1,n2,opt}; }
+function drawMenu(){ const S=menuState(), sc=baseScale(); const items=S.faces.map((f,i)=>[f,i,rot(f.n)[2]]).filter(x=>x[2]>-0.02).sort((a,b)=>a[2]-b[2]);
+  for(const [f,i,z] of items){ cx.beginPath(); f.p.forEach((v,j)=>{const q=P3(v,sc); j?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]);}); cx.closePath();
+    cx.fillStyle=i===S.fi?'rgba(68,99,91,.95)':`rgba(56,95,110,${.10+.42*Math.max(0,z)})`; cx.fill(); cx.lineWidth=S.faces.length>300?.4:.9; cx.strokeStyle=`rgba(130,180,190,${.25+.5*Math.max(0,z)})`; cx.stroke(); }
+  // the wall the ruler is nearest, and the face aimed at it
+  const dirLine=(v,c,ring)=>{const o=P3([0,0,0],sc),q=P3(M.mul(v,1.25),sc);cx.strokeStyle=c;cx.lineWidth=1.6;cx.setLineDash(rot(v)[2]<0?[4,4]:[]);cx.beginPath();cx.moveTo(o[0],o[1]);cx.lineTo(q[0],q[1]);cx.stroke();cx.setLineDash([]);cx.beginPath();cx.arc(q[0],q[1],ring?7:4,0,7);ring?(cx.strokeStyle=c,cx.stroke()):(cx.fillStyle=c,cx.fill());};
+  dirLine(M.mul(S.r.hit.n,M.dot(S.f.n,S.r.hit.n)<0?-1:1),COL.gold,false); dirLine(S.f.n,COL.aqua,true);
+  // Smith charts on the chosen face
+  if(rot(S.f.n)[2]>-0.05){ const fd=M.face2d(S.f), charts=[]; const want=menu.chart;
+    if(want==='ins'||want==='all') charts.push(['ins',M.inscribed(fd.Q).map,'rgba(242,193,78,.9)']);
+    if(want==='str'||want==='all') charts.push(['str',M.stretched(fd.Q).map,'rgba(99,211,255,.75)']);
+    if(want==='ak'||want==='all'){ const ak=M.angleKeeping(fd.Q,180); if(ak) charts.push(['ak',ak.map,'rgba(63,191,128,.85)']); }
+    const L=M.smithLines();
+    for(const [k,map,col] of charts){ cx.strokeStyle=col; cx.lineWidth=k==='ins'?1.1:.8; for(const l of L){ cx.beginPath(); l.pts.forEach((g,j)=>{ if(Math.hypot(...g)>1.0001)return; const q=P3(M.add(fd.to3(map(g)),M.mul(S.f.n,0.002)),sc); j?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]); }); cx.stroke(); }
+      for(const [pk,shape] of [['TE','dot'],['TM','ring']]){ if(menu.pol!=='Both'&&menu.pol!==pk)continue; const g=S.opt[pk], q=P3(M.add(fd.to3(map(g)),M.mul(S.f.n,0.004)),sc); cx.beginPath(); cx.arc(q[0],q[1],pk==='TE'?3.5:6,0,7); if(pk==='TE'){cx.fillStyle=COL.aqua;cx.fill();}else{cx.strokeStyle=COL.gold;cx.lineWidth=2;cx.stroke();} } } }
+  drawSmithInset([{G:S.opt.TE,label:'TE',c:COL.aqua,show:menu.pol!=='TM'},{G:S.opt.TM,label:'TM',c:COL.gold,ring:true,show:menu.pol!=='TE'}],'face '+(S.fi+1)+' · indices '+fmt(S.n1,3)+' → '+fmt(S.n2,3));
+  const c=M.counts(S.faces), fd=M.face2d(S.f), reg=M.isRegular(fd.Q);
+  rows([['ball',BALLS.find(b=>b.id===menu.ball).name],['vertices · edges · faces',c.V+' · '+c.E+' · '+c.F+'  (V − E + F = '+(c.V-c.E+c.F)+')'],['face shapes (sides: count)',Object.entries(c.sides).map(([k,v])=>k+': '+v).join(', ')],
+   ['ruler',menu.marks.join(', ')+(M.isSidon(menu.marks)?' · all 10 distances differ':' · a distance repeats')],['exact distance to the nearest wall',fmt(S.r.exact)],['this ball’s estimate',fmt(S.r.est)+(S.r.exact>0?'  ('+pct(100*(S.r.est/S.r.exact-1))+' over)':'')],
+   ['chosen face',(S.fi+1)+' of '+S.faces.length+' · '+fd.Q.length+' sides'+(reg?' · regular':' · not regular')],['wall this face looks at',S.fw.W.left?'('+menu.marks[S.fw.W.left.j]+' − '+menu.marks[S.fw.W.left.i]+') vs ('+menu.marks[S.fw.W.right.j]+' − '+menu.marks[S.fw.W.right.i]+')':'–'],
+   ['Snell indices '+(menu.snell==='wall'?'(leftover sums)':'(1 → z)'),fmt(S.n1,3)+' → '+fmt(S.n2,3)],['TE reflection Γ',fmt(S.opt.TE[0],4)+(S.opt.TE[1]>=0?' + ':' − ')+fmt(Math.abs(S.opt.TE[1]),4)+'i · R '+fmt(M.cabs(S.opt.TE)**2,4)],
+   ['TM reflection Γ',fmt(S.opt.TM[0],4)+(S.opt.TM[1]>=0?' + ':' − ')+fmt(Math.abs(S.opt.TM[1]),4)+'i · R '+fmt(M.cabs(S.opt.TM)**2,4)],['crossing',S.opt.tir?'total internal reflection: the point rides the rim':'transmitted at '+fmt(Math.asin(clamp(S.opt.s,-1,1))*180/Math.PI,2)+'°'],
+   ['angle-keeping chart on this face',reg?'yes (regular face)':'no: face not regular; inscribed and stretched charts carry it'],
+   ['live recount on all 12,178 rulers',menu.liveScore?('median '+pct(menu.liveScore.median)+' · worst '+pct(menu.liveScore.worst)+' · exact on '+menu.liveScore.exactOn):'press “Recount this ball”']]);
+  if(!menu.cal){ if(!menu.calPending){ menu.calPending=true; const fz=S.faces,gz=S.g,zz=menu.z; setTimeout(()=>{ menu.cal=M.calibrate(fz,gz,zz,{maxAK:8}); menu.calPending=false; },40); }
+    $('cal').innerHTML='<div>Calibrating every face of this ball…</div>'; return; }
+  const k=menu.cal; $('cal').innerHTML=`<div>Calibration of every face of this ball (${k.faces} faces, computed now):</div>`+calLine('inscribed chart touches the edges, never crosses',k.inscribed,1e-9)+calLine('stretched chart: rim lands on the face edge',k.stretchedRim,1e-12)+calLine('stretched chart: point read back off the face',k.roundTrip,1e-12)+
+   (k.akFaces?calLine('angle-keeping chart: rim on the edge ('+k.akFaces+' face shapes)',k.akRim,1e-5)+calLine('angle-keeping chart keeps right angles',k.akAngle,1e-6):'<div>angle-keeping chart: no regular faces on this ball</div>')+
+   calLine('Snell: Fresnel = one peel step of the transverse impedance ratio',k.fresnel,1e-12)+calLine('Snell: reflected + transmitted = 1',k.books,1e-12)+calLine('Snell: past critical the point rides the rim',k.rim,1e-12)+calLine('Snell: Brewster, the TM face vanishes',k.brewster,1e-12)+calLine('normal incidence reads minus the peel step of the index ratio',k.normal,1e-14); }
+function drawSmithInset(points,title){ const w=sm.clientWidth,h=sm.clientHeight; sx.clearRect(0,0,w,h); const c=[w/2,h/2+6],r=Math.min(w,h)*.38;
+  sx.strokeStyle='#3d5160'; sx.lineWidth=.8; for(const l of M.smithLines()){ sx.beginPath(); l.pts.forEach((g,j)=>{ if(Math.hypot(...g)>1.0001)return; const x=c[0]+r*g[0],y=c[1]-r*g[1]; j?sx.lineTo(x,y):sx.moveTo(x,y); }); sx.stroke(); }
+  sx.strokeStyle='#7f96a8'; sx.beginPath(); sx.arc(c[0],c[1],r,0,7); sx.stroke(); sx.strokeStyle='rgba(242,193,78,.35)'; sx.setLineDash([3,3]); sx.beginPath(); sx.arc(c[0],c[1],r*Math.SQRT1_2,0,7); sx.stroke(); sx.setLineDash([]);
+  sx.fillStyle='#93a3b4'; sx.font='10.5px system-ui'; sx.fillText(title,8,13); sx.fillText('dashed ring: the wall, |Γ|² = ½',8,h-6);
+  for(const p of points){ if(!p.show)continue; const x=c[0]+r*p.G[0],y=c[1]-r*p.G[1]; sx.beginPath(); sx.arc(x,y,p.ring?6:3.5,0,7); if(p.ring){sx.strokeStyle=p.c;sx.lineWidth=2;sx.stroke();}else{sx.fillStyle=p.c;sx.fill();} if(p.label){sx.fillStyle=p.c;sx.fillText(p.label,x+7,y-5);} } }
+/* ---------- eye 2: the 34-face ball explained ---------- */
+function wallLabel(w){ const s=I=>'(m'+I.j+' − m'+I.i+')'; return w.right? s(w.left)+' = '+s(w.right) : 'gap '+(w.left.i+1)+' closes (m'+w.left.j+' = m'+w.left.i+')'; }
+function face34(){ const out=F34.map(f=>{ const hits=M.walls.filter(w=>1-Math.abs(M.dot(w.n,f.n))<1e-9); const kinds=new Set(hits.map(w=>w.right?'pair':'gap')); return {f,hits,kind:kinds.size>1?'both':[...kinds][0]}; }); return out; }
+let F34info=null;
+function drawDiamond(){ if(!F34info)F34info=face34(); const sc=baseScale(), col={pair:'rgba(242,193,78,',gap:'rgba(255,141,124,',both:'rgba(180,140,255,'};
+  const items=F34info.map((x,i)=>[x,i,rot(x.f.n)[2]]).filter(x=>x[2]>-0.02).sort((a,b)=>a[2]-b[2]);
+  for(const [x,i,z] of items){ cx.beginPath(); x.f.p.forEach((v,j)=>{const q=P3(v,sc); j?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]);}); cx.closePath(); cx.fillStyle=col[x.kind]+(.18+.5*Math.max(0,z))+')'; cx.fill(); cx.strokeStyle='rgba(220,230,240,'+(.3+.5*Math.max(0,z))+')'; cx.lineWidth=1; cx.stroke(); }
+  const c=M.counts(F34), axes=new Map; F34info.forEach(x=>{ const k=x.hits.map(wallLabel).join(' and '); axes.set(k,x.kind); });
+  rows([['vertices · edges · faces',c.V+' · '+c.E+' · '+c.F+' · V − E + F = '+(c.V-c.E+c.F)],['face shapes',Object.entries(c.sides).map(([k,v])=>v+' with '+k+' sides').join(', ')],['opposite face pairs (axes)',F34.length/2],
+    ['faces facing an equal-distance wall (gold)',F34info.filter(x=>x.kind==='pair').length],['faces facing a gap-collapse wall (coral)',F34info.filter(x=>x.kind==='gap').length],['faces facing both at once (violet)',F34info.filter(x=>x.kind==='both').length],
+    ...[...axes.entries()].slice(0,17).map(([k,v],i)=>['axis '+(i+1),k])]);
+  $('cal').innerHTML=`<div>Checked now:</div>`+calLine('every face is square-on to a collision wall (1 − |cos|)',Math.max(...F34info.map(x=>Math.min(...M.walls.map(w=>1-Math.abs(M.dot(w.n,x.f.n)))))),1e-9); drawSmithInset([],'—'); }
+/* ---------- eye 3: one tree, one ball ---------- */
+const tree={z:5,depth:3,k:6,t:0,TW:null,mirror:null,mz:0};
+function geo(p,q,S){ const ip=p[0]*q[0]-p[1]*q[1]-p[2]*q[2]-p[3]*q[3], d=Math.acosh(Math.max(1,ip)), o=[]; for(let j=0;j<=S;j++){ const t=j/S; if(d<1e-9){o.push(p);continue;} const a=Math.sinh((1-t)*d)/Math.sinh(d), b=Math.sinh(t*d)/Math.sinh(d); o.push(p.map((x,i)=>a*x+b*q[i])); } return o; }
+let treeCache={key:'',words:null,pts:null};
+function treePts(){ const key=tree.z+':'+tree.depth; if(treeCache.key!==key){ const r=Math.log(tree.z), words=M.treeWords(tree.depth); treeCache={key,words,pts:words.map(w=>M.treePoint(w,r)),idx:new Map(words.map((w,i)=>[w.join(','),i]))}; } return treeCache; }
+function drawTree(dt){ if(!tree.TW) tree.TW=M.twins(400000); const TW=tree.TW, r=Math.log(tree.z), sc=baseScale()*1.25, T=treePts();
+  if(play){ tree.t+=dt/1.8; if(tree.t>=1){tree.t-=1;tree.k++; if(tree.k>TW.length-8)tree.k=6;} }
+  const k=tree.k, ax=M.axOf(TW[k+1]), fr=(x=>x*x*(3-2*x))(clamp((tree.t-.25)/.75,0,1)), mv=v=>M.bv(v,ax,-fr*r), Pg=v=>M.mul(M.page(mv(v)),1);
+  // ball and level shells of this ball
+  const o=P3([0,0,0],sc); cx.strokeStyle='rgba(60,90,130,.6)'; cx.lineWidth=1; cx.beginPath(); cx.arc(o[0],o[1],sc*view.zoom,0,7); cx.stroke();
+  for(let L=1;L<=3;L++){ cx.strokeStyle='rgba(242,193,78,'+(.45-.1*L)+')'; cx.setLineDash([3,4]); cx.beginPath(); cx.arc(o[0],o[1],sc*view.zoom*M.shell(tree.z,L),0,7); cx.stroke(); cx.setLineDash([]); }
+  // the tree, seen from the ball we stand on
+  T.words.forEach((w,i)=>{ if(!w.length)return; const parent=T.pts[T.idx.get(w.slice(0,-1).join(','))], p=T.pts[i], g=geo(parent,p,5).map(Pg), c=ARM[w[w.length-1]>>1], f=Math.pow(.6,w.length-1);
+    cx.strokeStyle=c; cx.globalAlpha=.25+.6*f; cx.lineWidth=.6+1.2*f; cx.beginPath(); g.forEach((v,j)=>{const q=P3(v,sc); j?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]);}); cx.stroke(); }); cx.globalAlpha=1;
+  // the chain: the next five pairs ahead and five behind, all as seen from here
+  const fut=[M.O], past=[M.O]; for(let m=1;m<=5;m++){ let v=M.O; for(let i=m;i>=1;i--) v=M.bv(v,M.axOf(TW[k+i]),r); fut.push(v); }
+  for(let m=1;m<=5;m++){ let v=M.O; for(let i=m-1;i>=0;i--) v=M.bv(v,M.axOf(TW[k-i]),-r); past.push(v); }
+  const edge=(p,q,c)=>{ const g=geo(p,q,10).map(Pg); cx.strokeStyle=c; cx.lineWidth=3; cx.beginPath(); g.forEach((v,j)=>{const s=P3(v,sc); j?cx.lineTo(s[0],s[1]):cx.moveTo(s[0],s[1]);}); cx.stroke(); };
+  for(let m=0;m<5;m++) edge(fut[m],fut[m+1],LINK[M.connector(TW[k+m],TW[k+m+1])]); for(let m=0;m<5;m++) edge(past[m],past[m+1],LINK[M.connector(TW[k-m-1],TW[k-m])]);
+  const ball=(v,label,cur)=>{ const p=Pg(v), f=1-M.dot(p,p), s=P3(p,sc); cx.beginPath(); cx.arc(s[0],s[1],3+14*f,0,7); cx.fillStyle=cur?'#6a5210':'#16263a'; cx.fill(); cx.strokeStyle=cur?COL.gold:'#9fb3c8'; cx.lineWidth=1.2; cx.stroke(); if(f>.12){ cx.fillStyle='#dfe7ef'; cx.font=(10+5*f)+'px system-ui'; cx.fillText(label,s[0]+6+10*f,s[1]-6-6*f); } };
+  fut.forEach((v,m)=>ball(v,TW[k+m]+', '+(TW[k+m]+2),m===0)); past.slice(1).forEach((v,m)=>ball(v,TW[k-m-1]+', '+(TW[k-m-1]+2),false));
+  if(tree.mz!==tree.z){ tree.mirror=M.mirrorCheck(tree.z); tree.mz=tree.z; }
+  const turn=M.axOf(TW[k])!==ax, g=M.loopG(r,r);
+  rows([['this ball',TW[k]+', '+(TW[k]+2)],['next ball',TW[k+1]+', '+(TW[k+1]+2)],['end digit → arm',(TW[k+1]%10)+' → '+ARMN[ax]],['link colour (connector '+(TW[k+1]-TW[k]-2)+')',LINKN[M.connector(TW[k],TW[k+1])]],
+    ['one step','one edge of the tree, length ln '+tree.z+' = '+fmt(r)],['the next ball sits on level shell 1','radius (z − 1)/(z + 1) = '+fmt(M.G(tree.z))],['level shells 1, 2, 3',[1,2,3].map(L=>fmt(M.shell(tree.z,L))).join(', ')],
+    ['this step',turn?'turns the frame by '+fmt(M.thomas(r,r)*180/Math.PI,3)+'°':'keeps the arm: runs straight'],['loop of two turning steps',g<1-1e-12?'held (closes): g = '+fmt(g):g>1+1e-12?'open (runs to the rim): g = '+fmt(g):'at the wall: g = 1'],
+    ['same tree from every ball (computed now)',tree.mirror.countOK?'yes: '+tree.mirror.n+' balls, 3 edges deep, worst miss '+tree.mirror.worst.toExponential(1):'NO']]);
+  $('cal').innerHTML='<div>Checked now, in the page:</div>'+calLine('the view from each of the six next balls is the same tree (relative miss)',tree.mirror.countOK?tree.mirror.worst:1,1e-10)+calLine('the next ball sits exactly on level shell 1',Math.abs(Math.hypot(...M.page(M.bv(M.O,0,r)))-M.G(tree.z)),1e-14);
+  drawSmithInset([{G:[M.G(tree.z),0],label:'one step',c:COL.gold,show:true},{G:[M.G(tree.z**2),0],label:'two',c:COL.coral,ring:true,show:true}],'the step as a face: Γ = (z − 1)/(z + 1)'); }
+/* ---------- eye 4: balls on the field ---------- */
+const field={layout:'row3',room:true,sizeBreath:false,shape:'morph',z0:5,A:0.35,lag:1.0,speed:1,charge:'breath',route:'outer',angle:30,S:null,photon:{seg:0,s:0}};
+function fieldParams(){ return {z0:field.z0,A:field.A,lag:field.lag,omega:1.2,roomFixed:field.room,sizeBreath:field.sizeBreath?0.08:0,k:3,kc:3,fill0:0.33,R:1,gapScale:0.6,chargeMode:field.charge}; }
+function fieldReset(){ const n=field.layout==='row5'?5:3; field.S=M.fieldInit(field.layout==='flock'?'flock':'row',n); M.fieldStep(field.S,0,fieldParams()); field.photon={link:0,phase:'ball',s:0,dir:1,at:0}; }
+const SHAPES={round:0,triangle:3,diamond:4,square:4,pentagon:5,hexagon:6};
+const SROT={round:0,triangle:Math.PI/2,diamond:0,square:Math.PI/4,pentagon:Math.PI/2,hexagon:0};
+function shellShape(b,i){ const per=['triangle','diamond','pentagon','hexagon','square','triangle','hexagon'];
+  if(field.shape==='round') return {n:0,m:0,rot:0}; if(field.shape==='each') { const s=per[i%per.length]; return {n:SHAPES[s],m:.55,rot:SROT[s]}; }
+  if(field.shape==='morph'){ const s=per[i%per.length]; return {n:SHAPES[s],m:.5+.5*Math.sin(b.ph+Math.PI/2),rot:SROT[s]}; }
+  return {n:SHAPES[field.shape],m:.6,rot:SROT[field.shape]}; }
+function outline(b,i,rad){ const sh=shellShape(b,i), pts=[]; for(let a=0;a<=96;a++){ const t=a/96*2*Math.PI, R=rad*M.morphRadius(t,sh.n,sh.m,sh.rot); pts.push([b.px+R*Math.cos(t),b.py+R*Math.sin(t)]); } return pts; }
+function routePoints(S){ // the signal's path: through each ball on its outer layer (curved), jumping to the next ball's outer layer; or the opposite, straight through the inner layers
+  const B=S.balls, pts=[]; const order=B.map((_,i)=>i);
+  for(let q=0;q<order.length;q++){ const i=order[q], b=B[i], prev=q>0?B[order[q-1]]:null, next=q+1<order.length?B[order[q+1]]:null;
+    const shellR=b.R*b.shells[2], aIn=prev?Math.atan2(prev.py-b.py,prev.px-b.px):(next?Math.atan2(next.py-b.py,next.px-b.px)+Math.PI:Math.PI), aOut=next?Math.atan2(next.py-b.py,next.px-b.px):aIn+Math.PI;
+    if(field.route==='outer'){ let d=aOut-aIn; d=((d%(2*Math.PI))+2*Math.PI)%(2*Math.PI); if(q%2===1) d=d-2*Math.PI; const sh=shellShape(b,i);
+      for(let s=0;s<=24;s++){ const t=aIn+d*s/24, R=shellR*M.morphRadius(t,sh.n,sh.m,sh.rot); pts.push([b.px+R*Math.cos(t),b.py+R*Math.sin(t)]); } }
+    else { pts.push([b.px+shellR*Math.cos(aIn),b.py+shellR*Math.sin(aIn)]); pts.push([b.px,b.py]); pts.push([b.px+shellR*Math.cos(aOut),b.py+shellR*Math.sin(aOut)]); } }
+  return pts; }
+function drawField(dt){ if(!field.S) fieldReset(); const S=field.S, P=fieldParams(); if(play){ const n=Math.max(1,Math.round(dt*field.speed/0.004)); for(let i=0;i<n;i++) M.fieldStep(S,dt*field.speed/n,P); } else M.fieldStep(S,0,P);
+  const B=S.balls, span=Math.max(...B.map(b=>Math.abs(b.px)+b.R),...B.map(b=>Math.abs(b.py)+b.R))*1.15, sc=Math.min(W-panelW(),H)*0.46/span*view.zoom, ox=panelW()+(W-panelW())/2+view.panx, oy=H/2+view.pany;
+  const T=p=>[ox+sc*p[0],oy-sc*p[1]], path=(pts,close)=>{cx.beginPath();pts.forEach((p,j)=>{const q=T(p);j?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]);});if(close)cx.closePath();};
+  // electrons filling the gaps (the sea); count follows the fill
+  S.faces.forEach((f,k)=>{ const a=B[f.i], b=B[f.j], dx=b.px-a.px, dy=b.py-a.py, d=Math.hypot(dx,dy), ux=dx/d, uy=dy/d, gap=d-a.R-b.R, n=Math.min(60,Math.round(10*f.fill/0.33*Math.min(1,gap/0.2+0.3))); let seed=k*97+13;
+    for(let e=0;e<n;e++){ seed=(seed*16807)%2147483647; const s=seed/2147483647; seed=(seed*16807)%2147483647; const w=(seed/2147483647-.5); const along=a.R+gap*(.1+.8*s), side=w*0.9*Math.min(a.R,b.R);
+      const p=[a.px+ux*along-uy*side+0.03*Math.sin(S.t*3+e), a.py+uy*along+ux*side+0.03*Math.cos(S.t*2.3+e)], q=T(p); cx.beginPath(); cx.arc(q[0],q[1],2.2,0,7); cx.fillStyle=f.carries?'rgba(99,160,255,.9)':'rgba(99,160,255,.35)'; cx.fill(); }
+    // the face between them: colour by what it lets through (1 − Γ²)
+    const pa=[a.px+ux*a.R,a.py+uy*a.R], pb=[b.px-ux*b.R,b.py-uy*b.R], qa=T(pa), qb=T(pb); cx.strokeStyle=`rgba(242,193,78,${.25+.75*f.T})`; cx.lineWidth=1+3*f.T; cx.beginPath(); cx.moveTo(qa[0],qa[1]); cx.lineTo(qb[0],qb[1]); cx.stroke();
+    const mid=T([(pa[0]+pb[0])/2,(pa[1]+pb[1])/2]); cx.fillStyle=f.loop<1?'#9fd9b8':'#ff8d7c'; cx.font='10.5px system-ui'; cx.fillText('Γ '+fmt(f.G,3),mid[0]-16,mid[1]-10); });
+  // the balls: wall (moving with the breath), three level shells of each ball's own ruler, proton at the centre
+  B.forEach((b,i)=>{ const glow=Math.min(1,b.E*1.6); const g=cx.createRadialGradient(...T([b.px,b.py]),0,...T([b.px,b.py]),sc*b.R); g.addColorStop(0,`rgba(255,240,190,${.08+.5*glow})`); g.addColorStop(1,'rgba(255,240,190,0)');
+    path(outline(b,i,b.R),true); cx.fillStyle=g; cx.fill(); cx.strokeStyle='rgba(160,190,220,.85)'; cx.lineWidth=1.6; cx.stroke();
+    b.shells.forEach((G,L)=>{ path(outline(b,i,b.R*G),true); cx.strokeStyle=`rgba(242,193,78,${.75-.18*L})`; cx.lineWidth=L===2?1.6:1; cx.setLineDash(L===2?[]:[3,3]); cx.stroke(); cx.setLineDash([]); });
+    path(outline(b,i,b.R*1.04),true); cx.strokeStyle=`rgba(77,144,234,${Math.min(1,b.Q*1.5)})`; cx.lineWidth=3; cx.stroke();
+    const c=T([b.px,b.py]); cx.beginPath(); cx.arc(c[0],c[1],3,0,7); cx.fillStyle='#ff8d7c'; cx.fill(); cx.fillStyle='#cfd8e2'; cx.font='11px system-ui'; cx.fillText('z '+fmt(b.z,2),c[0]-14,c[1]+sc*b.R+14); });
+  // the signal riding the outer layer, jumping ball to ball
+  const rp=routePoints(S); let L=0; const seg=[]; for(let j=1;j<rp.length;j++){ const d=Math.hypot(rp[j][0]-rp[j-1][0],rp[j][1]-rp[j-1][1]); seg.push(d); L+=d; }
+  path(rp,false); cx.strokeStyle='rgba(255,255,255,.18)'; cx.lineWidth=1; cx.setLineDash([2,5]); cx.stroke(); cx.setLineDash([]);
+  if(play) field.photon.at=(field.photon.at+dt*field.speed*0.8)%L; let a=field.photon.at, j=0; while(j<seg.length&&a>seg[j]){a-=seg[j];j++;} if(j<seg.length){ const t=a/seg[j], p=[rp[j][0]+t*(rp[j+1][0]-rp[j][0]),rp[j][1]+t*(rp[j+1][1]-rp[j][1])], q=T(p); cx.beginPath(); cx.arc(q[0],q[1],5,0,7); cx.fillStyle='#ffffff'; cx.shadowColor='#fff'; cx.shadowBlur=12; cx.fill(); cx.shadowBlur=0; }
+  // readouts
+  const r=[['time',fmt(S.t,1)],['light held by each ball',B.map(b=>fmt(b.E,3)).join(' · ')],['charge held by each ball',B.map(b=>fmt(b.Q,3)).join(' · ')],['total light · total charge (kept)',fmt(S.totalE,12)+' · '+fmt(S.totalQ,12)],
+    ['each ball’s ratio z (its ruler)',B.map(b=>fmt(b.z,3)).join(' · ')],['each ball’s outer shell (level 3)',B.map(b=>fmt(b.shells[2],4)).join(' · ')]];
+  S.faces.slice(0,6).forEach((f,k)=>r.push(['face '+(f.i+1)+'→'+(f.j+1)+': Γ · lets through · gap · fill',fmt(f.G,3)+' · '+fmt(f.T,3)+' · '+fmt(S.gaps[k],3)+' · '+fmt(f.fill,3)+(f.carries?' carries':' holds')]));
+  S.faces.slice(0,6).forEach(f=>r.push(['loop '+(f.i+1)+'–'+(f.j+1)+' (two balls’ steps at a right angle)',f.loop<1?'held, g = '+fmt(f.loop,3):'open, g = '+fmt(f.loop,3)]));
+  r.push(['signal route',field.route==='outer'?'outer layer of each ball, jumping to the next ball’s outer layer':'opposite: straight through the inner layers'],['route length now',fmt(L,3)]);
+  rows(r);
+  const tr=Math.max(...S.faces.map(f=>f.translate)); let fr=0; for(const f of S.faces){ const b=M.snellBooks(1,B[f.j].z/B[f.i].z,field.angle); fr=Math.max(fr,b.fresnel,b.books); }
+  $('cal').innerHTML='<div>Checked every frame:</div>'+calLine('translate one ball’s face into the next: Γ(z₁) ⊕ face = Γ(z₂)',tr,1e-12)+calLine('Snell on every face between balls: Fresnel = peel step, R + T = 1',fr,1e-12)+calLine('light is kept (total − 1)',Math.abs(S.totalE-1),1e-12)+calLine('charge is kept (total − 1)',Math.abs(S.totalQ-1),1e-12);
+  const pts=S.faces.slice(0,4).flatMap((f,k)=>{ const o=M.fresnel(1,B[f.j].z/B[f.i].z,field.angle); return [{G:o.TE,c:['#63d3ff','#3fbf80','#b48cff','#ff8d7c'][k],label:(f.i+1)+'→'+(f.j+1),show:true},{G:o.TM,c:['#63d3ff','#3fbf80','#b48cff','#ff8d7c'][k],ring:true,show:true}]; });
+  drawSmithInset(pts,'faces between balls at '+field.angle+'° (dot TE, ring TM)'); }
+/* ---------- eye 5: the twin prime ball, ground or light ---------- */
+const twin={mode:'true',z:5,s:null,band:0.1,reading:'wall',opposite:false,n:600,TW:null,R:null,key:''};
+function twinAuto(){ const TW=twin.TW||(twin.TW=M.twins(400000)); const gs=[]; for(let k=1;k<Math.min(twin.n,TW.length-2);k++){ if(M.axOf(TW[k])!==M.axOf(TW[k+1])) gs.push([Math.log(TW[k]/TW[k-1]),Math.log(TW[k+1]/TW[k])]); }
+  let lo=1,hi=50000; for(let i=0;i<80;i++){ const m=(lo+hi)/2, v=gs.map(([a,b])=>M.loopG(m*a,m*b)).sort((x,y)=>x-y)[gs.length>>1]; if(v<1) lo=m; else hi=m; } return +((lo+hi)/2).toFixed(3); }
+function twinCompute(){ if(!twin.TW) twin.TW=M.twins(400000); if(twin.s===null) twin.s=twinAuto(); const key=[twin.mode,twin.z,twin.s,twin.band].join(':'); if(key!==twin.key){ twin.key=key; twin.R=M.twinReadings(twin.TW,twin.mode,twin.z,twin.s,twin.band); } return twin.R; }
+function twinClass(x){ const g=twin.opposite; // returns [label, colour]
+  if(twin.reading==='wall'){ if(x.wall==='straight') return ['straight run (no loop)','#8e949c']; if(x.wall==='between') return ['in-between (at the wall)','#b48cff']; const ground=x.wall==='held'; return (ground!==g)?['ground (held, closes)','#4d90ea']:['light (open, runs to the rim)','#f2c14e']; }
+  if(twin.reading==='turn'){ const ground=x.turn; return (ground!==g)?['ground (turns, held in a ring)','#4d90ea']:['light (runs straight)','#f2c14e']; }
+  const L=g?x.back:x.on, lab=Math.abs(L-0.5)<0.05?'half and half (in-between)':(L>0.5?(g?'mostly comes back (ground, opposite)':'mostly goes on (light)'):(g?'mostly goes on (light, opposite)':'mostly comes back (ground)'));
+  return [lab, `rgb(${Math.round(77+(242-77)*L)},${Math.round(144+(193-144)*L)},${Math.round(234+(78-234)*L)})`]; }
+function drawTwin(){ const R=twinCompute(), TW=twin.TW, n=Math.min(twin.n,R.length), sc=baseScale()*1.25;
+  const o=P3([0,0,0],sc); cx.strokeStyle='rgba(60,90,130,.6)'; cx.beginPath(); cx.arc(o[0],o[1],sc*view.zoom,0,7); cx.stroke();
+  for(let L=1;L<=3;L++){ cx.strokeStyle='rgba(242,193,78,.18)'; cx.setLineDash([3,4]); cx.beginPath(); cx.arc(o[0],o[1],sc*view.zoom*M.shell(5,L),0,7); cx.stroke(); cx.setLineDash([]); }
+  // walk the chain with its own steps
+  let Gm=[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]]; const pts=[M.page([1,0,0,0])];
+  // the picture is the chain at its own size (his whole-chain eye: each step its own ratio a'/a); the colours are the reading at the chosen field
+  for(let j=0;j<n;j++){ const ax=M.axOf(TW[j+1]), rr=Math.log(TW[j+1]/TW[j]), c=Math.cosh(rr), s=Math.sinh(rr);
+    for(let i=0;i<4;i++){ const g0=Gm[i][0], ga=Gm[i][ax+1]; Gm[i][0]=c*g0+s*ga; Gm[i][ax+1]=s*g0+c*ga; } pts.push(M.page([Gm[0][0],Gm[1][0],Gm[2][0],Gm[3][0]])); }
+  cx.lineWidth=1.2; for(let j=0;j<n;j++){ const a=P3(pts[j],sc), b=P3(pts[j+1],sc); cx.strokeStyle=LINK[M.connector(TW[j],TW[j+1])]; cx.globalAlpha=.55; cx.beginPath(); cx.moveTo(a[0],a[1]); cx.lineTo(b[0],b[1]); cx.stroke(); } cx.globalAlpha=1;
+  const tally=new Map; let sumOn=0;
+  for(let j=1;j<=n;j++){ const x=R[j-1], [lab,col]=twinClass(x); tally.set(lab,(tally.get(lab)||0)+1); sumOn+=x.on; const p=P3(pts[j],sc), f=1-M.dot(pts[j],pts[j]); cx.beginPath(); cx.arc(p[0],p[1],1.6+5*f,0,7); cx.fillStyle=col; cx.fill(); }
+  // strip: the chain ball by ball
+  const x0=panelW()+20, w=Math.max(120,W-panelW()-40-250), y0=H-34; const per=Math.max(.6,w/n); for(let j=0;j<n;j++){ cx.fillStyle=twinClass(R[j])[1]; cx.fillRect(x0+j*per,y0,Math.max(.6,per-.2),16); }
+  cx.fillStyle='#93a3b4'; cx.font='11px system-ui'; cx.fillText('the chain ball by ball, from 11 (left) to '+TW[n]+' (right)',x0,y0-6);
+  const turns=R.slice(0,n).filter(x=>x.turn), meanTurn=turns.reduce((s,x)=>s+x.thomas,0)/Math.max(1,turns.length)*180/Math.PI;
+  const rr=twin.mode==='ride'?Math.log(twin.z):null;
+  rows([['balls read',n+' (twin starts 11 to '+TW[n]+')'],['steps',twin.mode==='ride'?'one tree edge each, ratio '+twin.z:'each ball’s own ratio a′/a, scaled by '+twin.s],...[...tally.entries()].map(([k,v])=>[k,v+'  ('+fmt(100*v/n,1)+'%)']),
+    ['picture','the chain at its own size; colours = this reading'],['mean turn where the arm changes',fmt(meanTurn,3)+'°'],['what comes back · what goes on (mean over balls)',fmt(1-sumOn/n,4)+' · '+fmt(sumOn/n,4)],
+    ...(rr!==null?[['loop of two turning steps: g',fmt(M.loopG(rr,rr),4)+(Math.abs(M.loopG(rr,rr)-1)<1e-9?' (the wall)':M.loopG(rr,rr)<1?' (held)':' (open)')],['trace of that loop (4 = in-between)',fmt(M.loopTrace(rr,rr),6)]]:[])]);
+  $('cal').innerHTML='<div>Checked now:</div>'+calLine('twin pairs counted = Python record ('+PYREC.twin.pairs+')',Math.abs(TW.length-PYREC.twin.pairs),0.5)+calLine('loop at the wall has g = 1 exactly',Math.abs(M.loopG(Math.log(M.WALL),Math.log(M.WALL))-1),1e-14)+calLine('loop at the wall has trace 4 (the in-between)',Math.abs(M.loopTrace(Math.log(M.WALL),Math.log(M.WALL))-4),1e-9);
+  const last=R[n-1]; drawSmithInset([{G:[Math.sqrt(last.back),0],label:'last step',c:COL.gold,show:true}],'a twin step as a face: back Γ², on 1 − Γ²'); }
+/* ---------- the eyes ---------- */
+const EYES=[
+ {id:'menu',title:'1 · The ball menu (more options, not less)',what:'Every ball is a set of faces. Pick one, pick a five-mark ruler, and the ball reads how far the ruler is from its nearest collision wall, his Face Lab way. Nine are his Face Lab balls; seven are new: a diamond-faced ball, three mixed-direction balls, a soccer ball, and a tree ball whose faces aim at the balls of his own tree (they move when the ratio z moves). Every face carries a Smith chart and a Snell reading, and every face is calibrated live (green box).',
+  why:'His words: “see what balls are best each one is dif and we needed more options not less so we make more”, and “they have to be calibrated smith and snell charts for the new faces”.',draw:drawMenu,
+  ctl:()=>[{type:'select',label:'Ball',options:BALLS.map(b=>[b.id,b.name]),get:()=>menu.ball,set:v=>{menu.ball=v;menu.face=-1;show('menu');}},
+   ...(menu.ball==='tree'?[{type:'range',label:'Tree ratio z (the field; also the own-ratio Snell)',min:2,max:9,step:.25,get:()=>menu.z,set:v=>{menu.z=v;},show:v=>v+(Math.abs(v-M.WALL)<.15?' (wall)':'')},{type:'select',label:'Tree levels',options:[['2','two levels (30 faces)'],['3','three levels (174 faces, slower)']],get:()=>String(menu.levels),set:v=>{menu.levels=+v;}}]:[]),
+   {type:'text',label:'Five increasing marks',get:()=>menu.marks.join(', '),set:v=>{const m=v.split(/[\s,]+/).map(Number);if(m.length===5&&m.every((x,i)=>Number.isInteger(x)&&(!i||x>m[i-1]))){menu.marks=m;menu.cal=null;}}},
+   {type:'select',label:'Smith chart on the face',options:[['all','all three charts'],['ins','inscribed circle (keeps every angle, leaves the corners)'],['ak','angle-keeping, filling the face (regular faces)'],['str','stretched (fills any face)']],get:()=>menu.chart,set:v=>menu.chart=v},
+   {type:'select',label:'Snell indices',options:[['wall','from the wall this face looks at (Face Lab way)'],['z','from the ball’s own ratio: 1 → z']],get:()=>menu.snell,set:v=>menu.snell=v},
+   ...(menu.ball==='tree'?[]:[{type:'range',label:'Ratio z (own-ratio Snell)',min:1.2,max:9,step:.1,get:()=>menu.z,set:v=>{menu.z=v;menu.cal=null;}}]),
+   {type:'range',label:'Incidence angle',min:0,max:89.9,step:.1,get:()=>menu.angle,set:v=>menu.angle=v,show:v=>v+'°'},
+   {type:'select',label:'Polarization',options:[['Both','TE and TM'],['TE','TE'],['TM','TM']],get:()=>menu.pol,set:v=>menu.pol=v},
+   {type:'check',label:'swap the two media',get:()=>menu.swap,set:v=>menu.swap=v},
+   {type:'range',label:'Face (0 = the face aimed at the nearest wall)',min:0,max:ballFaces().length,step:1,get:()=>menu.face+1,set:v=>menu.face=v-1},
+   {type:'button',label:'Recount this ball on all 12,178 rulers',act:()=>{const GV=window.__GV||(window.__GV=M.gapVectors());menu.liveScore=M.scoreBall(ballFaces().map(f=>f.n),GV);}}],
+  key:'<i style="background:#f2c14e"></i>wall the ruler is nearest <i style="background:#63d3ff"></i>face aimed at it · charts: <i style="background:#f2c14e"></i>inscribed <i style="background:#3fbf80"></i>angle-keeping <i style="background:#63d3ff"></i>stretched · dot TE, ring TM'},
+ {id:'diamond',title:'2 · The 34-face “weird diamond”: a real shape?',what:'Yes. It is a closed convex solid: 58 corners, 90 edges, 34 faces (Euler’s count V − E + F = 2 holds). It comes in 17 pairs of opposite faces, and every face sits square-on to one of the ruler’s collision walls: gold faces face a wall where two distances would become equal, coral faces a wall where a gap would close, violet faces face both at once (two walls share a direction). That is why it measures every five-mark ruler exactly: some face always points straight at the nearest wall.',
+  why:'His question: “what is the last one the 35 face woierd diamond is that an actual shape we measeure i need to better understand this to help”. It has 34 faces, not 35.',draw:drawDiamond,ctl:()=>[],key:'<i style="background:#f2c14e"></i>equal-distance wall <i style="background:#ff8d7c"></i>gap-collapse wall <i style="background:#b48cff"></i>both'},
+ {id:'tree',title:'3 · One tree, one ball: the infinite mirrors',what:'His One Tree, One Ball, rebuilt from its own rule: Garrett’s tree of peel steps fills the ball, the twin-prime chain is one path in it, and the view rides from ball to ball. When the chain steps, the whole tree slides by one peel step, and what you see from the new ball is the same tree. The page checks this now (green box). The next ball always sits on level shell 1, and the jump to it is a curved path through the shell layers.',
+  why:'His words: “so important to revisit the one tree one ball work … it is how we sty in a layer of sorts and never know what is what its like the infinte mirriors”.',draw:drawTree,
+  ctl:()=>[{type:'range',label:'Peel ratio of the tree (z)',min:3,max:9,step:.25,get:()=>tree.z,set:v=>tree.z=v,show:v=>v+(Math.abs(v-M.WALL)<.15?' (wall)':'')},{type:'select',label:'Tree depth drawn',options:[['2','2'],['3','3'],['4','4 (dense)']],get:()=>String(tree.depth),set:v=>tree.depth=+v}],
+  key:'arms <i style="background:#ff8d7c"></i>i <i style="background:#63d3ff"></i>j <i style="background:#f2c14e"></i>k · links <i style="background:#3fbf80"></i>green <i style="background:#8e949c"></i>black <i style="background:#e8553f"></i>red <i style="background:#4d90ea"></i>blue <i style="background:#f2eee2"></i>white'},
+ {id:'field',title:'4 · Balls on the field: breathing, pushing, passing it on',what:'Each ball has its own clock, a beat behind its neighbour. Its ratio z breathes with the clock, so its ruler (its three level shells) grows and shrinks; the shells change shape as they breathe. The gaps come from the clock ratios (r = ln z), never from a knob; with the room fixed, squeezing one gap opens another (the pump). The face between two balls is the peel step of the ratio of their z: it lets 1 − Γ² of the light through, as one ball breathes out and the next breathes in. Charge carries only while a gap is filled past one third. The white signal rides each ball’s outer layer and jumps to the next ball’s outer layer.',
+  why:'His words: “in my multi ball setup the fields change so they can change ruler sizes … the shells are like our shpes and faces … morhpic or chnging all the time so its a matter of see the dif and translating the shapes”; “they vibrate and fields oscilate growing sometimes shrinking others pushing on eachother the chage can go across and the fast curved way is alway the outer layer per the next ball jump from shell layers”.',draw:drawField,
+  ctl:()=>[{type:'select',label:'Balls on the field',options:[['row3','three in a row'],['row5','five in a row'],['flock','a flock of seven']],get:()=>field.layout,set:v=>{field.layout=v;fieldReset();}},
+   {type:'select',label:'The room',options:[['fixed','fixed: squeezing one gap opens another (pump)'],['free','free: the room grows and shrinks']],get:()=>field.room?'fixed':'free',set:v=>field.room=v==='fixed'},
+   {type:'select',label:'Ball size',options:[['one','all balls one size (shells breathe)'],['breathe','balls breathe in size too']],get:()=>field.sizeBreath?'breathe':'one',set:v=>field.sizeBreath=v==='breathe'},
+   {type:'select',label:'Shell shapes',options:[['morph','changing all the time (each ball its own shape)'],['each','each ball a different shape, held'],['round','round'],['triangle','triangle'],['diamond','diamond'],['square','square'],['pentagon','pentagon'],['hexagon','hexagon']],get:()=>field.shape,set:v=>field.shape=v},
+   {type:'range',label:'Clock ratio z between balls',min:1.5,max:9,step:.1,get:()=>field.z0,set:v=>field.z0=v,show:v=>v+(Math.abs(v-M.WALL)<.12?' (wall)':'')},
+   {type:'range',label:'How deep each ball breathes',min:0,max:.8,step:.01,get:()=>field.A,set:v=>field.A=v},
+   {type:'range',label:'Clock lag to the neighbour (radians)',min:0,max:3.14,step:.01,get:()=>field.lag,set:v=>field.lag=v},
+   {type:'select',label:'Charge carries',options:[['breath','on the breath, like the light, when the gap is past one third'],['fill','whenever the gap is past one third (evens out)']],get:()=>field.charge,set:v=>field.charge=v},
+   {type:'select',label:'Signal route',options:[['outer','outer layer, jumping to the next ball’s outer layer'],['inner','the opposite: straight through the inner layers']],get:()=>field.route,set:v=>field.route=v},
+   {type:'range',label:'Snell angle at the faces',min:0,max:89,step:1,get:()=>field.angle,set:v=>field.angle=v,show:v=>v+'°'},
+   {type:'range',label:'Speed',min:.1,max:4,step:.1,get:()=>field.speed,set:v=>field.speed=v},
+   {type:'button',label:'Start again: all light and charge in the first ball',act:fieldReset}],
+  key:'<i style="background:#f2c14e"></i>level shells <i style="background:#4d90ea"></i>charge ring and electrons in the gaps <i style="background:#ff8d7c"></i>proton · bright face = lets more through · face label green = loop held, coral = loop open'},
+ {id:'twin',title:'5 · The twin prime ball: ground or light',what:'Every twin pair is a ball of the tree; each ball hands the chain on along the arm of the next end digit. Each ball is read for what it is doing at that step, three ways, each with its opposite. Wall: two turning steps either close their loop (held) or run to the rim (open); at the wall they are exactly between. Turn: the ball turns the frame, or runs straight. Mix: each step is a face; Γ² comes back and 1 − Γ² goes on, half and half at the wall. In true size the chain’s own ratios set the steps (the field scale stretches them); in ride mode every step is one tree edge of ratio z.',
+  why:'His words: “there is probally a way to tell by looking at the twin prime ball its got to be both depending on what it is or is doing a ground of sorts or a light the old electron vs photon dual and what is the inbetween is the other particles and pahses the key maybe”.',draw:drawTwin,
+  ctl:()=>[{type:'select',label:'Steps',options:[['true','true size: each ball’s own ratio a′/a'],['ride','ride: one tree edge of ratio z']],get:()=>twin.mode,set:v=>{twin.mode=v;show('twin');}},
+   ...(twin.mode==='ride'?[{type:'range',label:'Tree ratio z',min:2,max:9,step:.01,get:()=>twin.z,set:v=>twin.z=v,show:v=>v+(Math.abs(v-M.WALL)<.02?' (wall)':'')},{type:'button',label:'Put z exactly on the wall',act:()=>{twin.z=M.WALL;show('twin');}}]:
+     [{type:'range',label:'Field scale (stretches every step)',min:1,max:5000,step:1,get:()=>(twin.s===null?(twin.s=twinAuto()):twin.s),set:v=>twin.s=v},{type:'button',label:'Put the middle turning ball on the wall',act:()=>{twin.s=twinAuto();show('twin');}}]),
+   {type:'select',label:'Reading',options:[['wall','wall: held, in-between, open (and straight runs)'],['turn','turn: turning or straight'],['mix','mix: what comes back and what goes on']],get:()=>twin.reading,set:v=>twin.reading=v},
+   {type:'check',label:'the opposite: swap which is ground and which is light',get:()=>twin.opposite,set:v=>twin.opposite=v},
+   {type:'range',label:'Width of the in-between band (log of g)',min:0.01,max:0.5,step:.01,get:()=>twin.band,set:v=>twin.band=v},
+   {type:'range',label:'Balls drawn',min:50,max:3700,step:10,get:()=>twin.n,set:v=>twin.n=v}],
+  key:'<i style="background:#4d90ea"></i>ground <i style="background:#b48cff"></i>in-between <i style="background:#f2c14e"></i>light <i style="background:#8e949c"></i>straight run (wall reading) · chain links in their connector colours'}];
+let eye='menu', play=true;
+function show(id){ eye=id; const e=EYES.find(x=>x.id===id); $('what').textContent=e.what; $('why').textContent=e.why; controls(e.ctl()); $('key').innerHTML=e.key||''; [...$('eyes').children].forEach(b=>b.classList.toggle('on',b.dataset.id===id));
+  $('tbl').style.display=id==='menu'?'':'none'; $('tablebox').style.display='none'; if(id==='field'){view.panx=0;view.pany=0;} }
+EYES.forEach(e=>{const b=document.createElement('button');b.dataset.id=e.id;b.textContent=e.title;b.onclick=()=>show(e.id);$('eyes').append(b);});
+$('play').onclick=()=>{play=!play;$('play').textContent=play?'Pause':'Play';};
+$('clean').onclick=()=>{document.body.classList.add('clean');size();}; $('back').onclick=()=>{document.body.classList.remove('clean');size();};
+$('tbl').onclick=()=>{ const b=$('tablebox'); if(b.style.display==='block'){b.style.display='none';return;} b.style.display='block';
+  b.innerHTML='<h2 style="margin:0 0 6px;font-size:15px">Which ball is best: every ball on all 12,178 five-mark rulers (diameters 11 to 30, both reflections)</h2><p class="what">Same test and same frame as his Face Lab. Overestimate = how far the ball’s reading overshoots the exact distance to the nearest wall. “Exact on” = rulers the ball reads exactly. Computed in Python (BALLS-B-VERIFY-01) and again in node with this page’s own code: the two agree to 0.005 points. The first nine rows reproduce his Face Lab table.</p><table><tr><th>Ball</th><th>Faces</th><th>Median over</th><th>Worst over</th><th>Exact on</th></tr>'+
+  PYREC.ball_table.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2].toFixed(2)}%</td><td>${r[3].toFixed(2)}%</td><td>${r[4].toLocaleString()}</td></tr>`).join('')+'</table><p class="what">Best on this test: the 34-face ruler ball (exact on every ruler, by construction). Among the new balls the 26-face ball is exact on 8,400 of 12,178 with a median of 0, and the soccer ball has the smallest worst case of any ball with under 80 faces apart from the 34-face one (7.05%). The tree balls are tuned to the tree, not to rulers: their faces move with z, and on this test ratio 5 reads better than ratio 7. Click to close.</p>';
+  b.onclick=()=>b.style.display='none'; };
+let last=performance.now(), rdT=0;
+function loop(t){ const dt=Math.min(.05,(t-last)/1000); last=t; cx.clearRect(0,0,W,H); if(view.auto&&eye!=='field') view.yaw+=dt*.12*(play?1:0);
+  try{ EYES.find(x=>x.id===eye).draw(dt); }catch(err){ cx.fillStyle='#ff8d7c'; cx.fillText('error: '+err.message,panelW()+20,30); console.error(err); }
+  cx.fillStyle='#6f7f90'; cx.font='11px system-ui'; cx.fillText('zoom '+Math.round(view.zoom*100)+'%',W-80,18);
+  requestAnimationFrame(loop); }
+show('menu'); requestAnimationFrame(loop);
+window.API={show,menu,field,tree,twin,EYES};
+})();
+
+</script>
+</body></html>

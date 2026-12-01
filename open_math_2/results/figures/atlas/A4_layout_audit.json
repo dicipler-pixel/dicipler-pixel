@@ -1,0 +1,1163 @@
+{
+  "canvas": [
+    1080,
+    1350
+  ],
+  "artist_count": 115,
+  "overlaps": 0,
+  "clipped_count": 0,
+  "collisions": [],
+  "clipped": [],
+  "items": [
+    {
+      "text": "reported measured band  0.4–0.6",
+      "bounds": [
+        81.8269813130978,
+        878.7470687373992,
+        191.5,
+        11.70263671875
+      ],
+      "clipped": false
+    },
+    {
+      "text": "h/2 cap · N = 85",
+      "bounds": [
+        405.4448950293524,
+        878.7637516801076,
+        93.0,
+        11.669270833333258
+      ],
+      "clipped": false
+    },
+    {
+      "text": "orange = exact floor(h/2) / √N ceiling on N = 7…85 · no extrapolation",
+      "bounds": [
+        81.8269813130978,
+        952.2544244581653,
+        338.625,
+        10.50244140625
+      ],
+      "clipped": false
+    },
+    {
+      "text": "violet = reported 0.4–0.6 lower-growth reading · NOT a proved asymptotic band",
+      "bounds": [
+        81.8269813130978,
+        926.9850940335182,
+        390.46875,
+        10.452392578125
+      ],
+      "clipped": false
+    },
+    {
+      "text": "N  ·  modulus at the measured cut  (log scale)",
+      "bounds": [
+        345.9049999999999,
+        667.2306640625002,
+        260.75000000000006,
+        11.736002604166629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "7",
+      "bounds": [
+        76.95905044871103,
+        685.9111111111113,
+        6.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10",
+      "bounds": [
+        120.92847452725744,
+        685.9111111111113,
+        12.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "20",
+      "bounds": [
+        212.20689042338853,
+        685.9111111111113,
+        12.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "50",
+      "bounds": [
+        332.87039285329735,
+        685.9111111111113,
+        12.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "85",
+      "bounds": [
+        402.7471918147565,
+        685.9111111111113,
+        12.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "200",
+      "bounds": [
+        512.4272246455596,
+        685.9111111111113,
+        18.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "500",
+      "bounds": [
+        633.0907270754685,
+        685.9111111111113,
+        18.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "1000",
+      "bounds": [
+        721.3691429715996,
+        685.9111111111113,
+        24.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "3000",
+      "bounds": [
+        866.0420092921972,
+        685.9111111111113,
+        24.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "R or ρ  /  √N",
+      "bounds": [
+        26.79733072916667,
+        809.425,
+        11.736002604166668,
+        70.0
+      ],
+      "clipped": false
+    },
+    {
+      "text": "0.2",
+      "bounds": [
+        45.47777777777778,
+        735.3001233828966,
+        15.0,
+        10.416666666666742
+      ],
+      "clipped": false
+    },
+    {
+      "text": "0.4",
+      "bounds": [
+        45.47777777777778,
+        794.8162524151546,
+        15.0,
+        10.416666666666742
+      ],
+      "clipped": false
+    },
+    {
+      "text": "0.6",
+      "bounds": [
+        45.47777777777778,
+        854.3323814474127,
+        15.0,
+        10.416666666666742
+      ],
+      "clipped": false
+    },
+    {
+      "text": "0.8",
+      "bounds": [
+        45.47777777777778,
+        913.8485104796707,
+        15.0,
+        10.416666666666742
+      ],
+      "clipped": false
+    },
+    {
+      "text": "1.0",
+      "bounds": [
+        45.47777777777778,
+        973.3646395119287,
+        15.0,
+        10.416666666666742
+      ],
+      "clipped": false
+    },
+    {
+      "text": "01 / THE DELETION BRACKET — TWO FAMILIES REACH THE SAME MAXIMUM",
+      "bounds": [
+        70.2,
+        1007.1744574652778,
+        600.375,
+        14.166666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "exact R census",
+      "bounds": [
+        581.2974999999999,
+        715.3000000000001,
+        74.8125,
+        10.277777777777828
+      ],
+      "clipped": false
+    },
+    {
+      "text": "Singer maxima",
+      "bounds": [
+        693.1099999999999,
+        715.3000000000001,
+        75.0,
+        10.469075520833371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "Bose maxima",
+      "bounds": [
+        805.1099999999999,
+        715.3000000000001,
+        68.0,
+        10.469075520833371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "HUE · deletions",
+      "bounds": [
+        947.9,
+        804.7250000000001,
+        10.268880208333371,
+        74.0
+      ],
+      "clipped": false
+    },
+    {
+      "text": "1",
+      "bounds": [
+        927.5666666666666,
+        734.1312174479167,
+        6.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "5",
+      "bounds": [
+        927.5666666666666,
+        769.5833913609601,
+        6.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10",
+      "bounds": [
+        927.5666666666666,
+        813.8986087522645,
+        12.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "15",
+      "bounds": [
+        927.5666666666666,
+        858.2138261435688,
+        12.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "21",
+      "bounds": [
+        927.5666666666666,
+        911.3920870131341,
+        12.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "LIGHT · support census",
+      "bounds": [
+        1021.0200000000001,
+        786.7250000000001,
+        9.444444444444457,
+        110.0
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10⁰",
+      "bounds": [
+        996.6866666666667,
+        734.1312174479167,
+        16.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10²",
+      "bounds": [
+        996.6866666666667,
+        782.5715879958132,
+        16.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10⁴",
+      "bounds": [
+        996.6866666666667,
+        831.0119585437097,
+        16.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10⁶",
+      "bounds": [
+        996.6866666666667,
+        879.4523290916062,
+        16.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10⁸",
+      "bounds": [
+        996.6866666666667,
+        927.8926996395027,
+        16.0,
+        9.168782552083371
+      ],
+      "clipped": false
+    },
+    {
+      "text": "selected · 306.339225 M\nactual = 13 pairs",
+      "bounds": [
+        444.03600000000006,
+        480.40687391493054,
+        120.0,
+        24.686252170138914
+      ],
+      "clipped": false
+    },
+    {
+      "text": "FROZEN  p = 2.673 + 7.026 log₁₀(C / 10⁶)",
+      "bounds": [
+        84.105,
+        585.2721927083334,
+        234.0,
+        11.535807291666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "POST-HOC  p = 3.393 + 4.678 log₁₀(C / 10⁶) · corrected first-zero convention",
+      "bounds": [
+        84.105,
+        562.4948515625,
+        361.59375,
+        10.2021484375
+      ],
+      "clipped": false
+    },
+    {
+      "text": "8 / 8 actual points below frozen +2 · post-hoc E = -5.89…-2.02 · verdict unchanged",
+      "bounds": [
+        84.105,
+        534.5434856770834,
+        395.640625,
+        10.235514322916629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "+2 kill line",
+      "bounds": [
+        563.2760000000001,
+        594.2198515625,
+        52.0,
+        10.2021484375
+      ],
+      "clipped": false
+    },
+    {
+      "text": "candidates · millions  (log scale)",
+      "bounds": [
+        257.3,
+        327.09739583333334,
+        182.0,
+        11.669270833333314
+      ],
+      "clipped": false
+    },
+    {
+      "text": "50",
+      "bounds": [
+        113.9415294159221,
+        345.7111111111111,
+        12.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "100",
+      "bounds": [
+        294.06346647015675,
+        345.7111111111111,
+        18.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "200",
+      "bounds": [
+        477.1854035243914,
+        345.7111111111111,
+        18.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "300",
+      "bounds": [
+        584.3048697605388,
+        345.7111111111111,
+        18.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "pairs to empty",
+      "bounds": [
+        30.422222222222224,
+        451.25,
+        11.111111111111121,
+        83.0
+      ],
+      "clipped": false
+    },
+    {
+      "text": "5",
+      "bounds": [
+        54.47777777777778,
+        372.0804459635417,
+        6.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10",
+      "bounds": [
+        48.47777777777778,
+        435.5304459635417,
+        12.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "15",
+      "bounds": [
+        48.47777777777778,
+        498.9804459635417,
+        12.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "20",
+      "bounds": [
+        48.47777777777778,
+        562.4304459635416,
+        12.0,
+        10.416666666666742
+      ],
+      "clipped": false
+    },
+    {
+      "text": "02 / SIZE LAW — EIGHT 16-MARK FIBERS STAY BELOW THE FROZEN +2 GATE",
+      "bounds": [
+        70.2,
+        640.2581814236111,
+        559.84375,
+        12.5
+      ],
+      "clipped": false
+    },
+    {
+      "text": "2",
+      "bounds": [
+        841.9591836734694,
+        433.65916030534356,
+        5.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "6",
+      "bounds": [
+        862.8979591836735,
+        433.65916030534356,
+        5.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "2",
+      "bounds": [
+        883.8367346938776,
+        433.65916030534356,
+        5.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "2",
+      "bounds": [
+        695.3877551020408,
+        433.65916030534356,
+        5.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "8",
+      "bounds": [
+        716.3265306122449,
+        433.65916030534356,
+        5.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "4",
+      "bounds": [
+        758.2040816326531,
+        433.65916030534356,
+        5.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "4",
+      "bounds": [
+        779.1428571428571,
+        433.65916030534356,
+        5.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "6",
+      "bounds": [
+        800.0816326530612,
+        433.65916030534356,
+        5.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "14",
+      "bounds": [
+        821.0204081632653,
+        433.65916030534356,
+        10.0,
+        7.916666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "CERTIFIED HYPOTHESES",
+      "bounds": [
+        712.1387755102041,
+        586.3159147383907,
+        135.5625,
+        9.722222222222172
+      ],
+      "clipped": false
+    },
+    {
+      "text": "C(r,2) ≥ H−1\nand rad ≤ H−1",
+      "bounds": [
+        712.1387755102041,
+        515.0912213740457,
+        73.0,
+        29.0
+      ],
+      "clipped": false
+    },
+    {
+      "text": "majority marks r",
+      "bounds": [
+        797.6,
+        328.6197482638889,
+        95.0,
+        11.535807291666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "2",
+      "bounds": [
+        688.2,
+        345.7111111111111,
+        6.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "4",
+      "bounds": [
+        730.0775510204082,
+        345.7111111111111,
+        6.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "6",
+      "bounds": [
+        771.9551020408163,
+        345.7111111111111,
+        6.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "8",
+      "bounds": [
+        813.8326530612245,
+        345.7111111111111,
+        6.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10",
+      "bounds": [
+        852.7102040816327,
+        345.7111111111111,
+        12.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "12",
+      "bounds": [
+        894.5877551020408,
+        345.7111111111111,
+        12.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "14",
+      "bounds": [
+        936.465306122449,
+        345.7111111111111,
+        12.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "16",
+      "bounds": [
+        978.3428571428572,
+        345.7111111111111,
+        12.0,
+        10.416666666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "kernel span H",
+      "bounds": [
+        646.3864149305557,
+        454.03125,
+        11.535807291666629,
+        77.4375
+      ],
+      "clipped": false
+    },
+    {
+      "text": "1",
+      "bounds": [
+        675.4777777777779,
+        359.3904459635417,
+        6.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "32",
+      "bounds": [
+        669.4777777777779,
+        419.44998794827455,
+        12.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "64",
+      "bounds": [
+        669.4777777777779,
+        481.44693451316004,
+        12.0,
+        10.416666666666629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "96",
+      "bounds": [
+        669.4777777777779,
+        543.4438810780455,
+        12.0,
+        10.416666666666742
+      ],
+      "clipped": false
+    },
+    {
+      "text": "128",
+      "bounds": [
+        663.4777777777779,
+        605.4408276429309,
+        18.0,
+        10.416666666666742
+      ],
+      "clipped": false
+    },
+    {
+      "text": "03 / S9 NO-GO IS BOUNDED BY ITS HYPOTHESES",
+      "bounds": [
+        691.2,
+        640.4250108506944,
+        322.578125,
+        11.836100260416629
+      ],
+      "clipped": false
+    },
+    {
+      "text": "constructed",
+      "bounds": [
+        916.2499999999999,
+        605.9981445312499,
+        46.0,
+        8.90185546875
+      ],
+      "clipped": false
+    },
+    {
+      "text": "outside hypotheses",
+      "bounds": [
+        916.2499999999999,
+        593.0398111979165,
+        78.0,
+        9.0
+      ],
+      "clipped": false
+    },
+    {
+      "text": "14 → 14 / 512  PASS",
+      "bounds": [
+        366.22046511627906,
+        243.18004447565542,
+        93.4375,
+        9.135416666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "1 → 1 / 512  PASS",
+      "bounds": [
+        366.22046511627906,
+        218.91038155430712,
+        81.4375,
+        9.135416666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "8 → 6 / 512  PASS",
+      "bounds": [
+        366.22046511627906,
+        194.6407186329588,
+        81.4375,
+        9.135416666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "29 → 21 / 512  FAIL",
+      "bounds": [
+        366.22046511627906,
+        170.3710557116105,
+        89.1875,
+        9.135416666666686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "successes · hollow expected / filled observed",
+      "bounds": [
+        151.48593749999998,
+        121.91994357638892,
+        220.828125,
+        10.335611979166671
+      ],
+      "clipped": false
+    },
+    {
+      "text": "0",
+      "bounds": [
+        67.2,
+        137.81111111111113,
+        6.0,
+        10.416666666666657
+      ],
+      "clipped": false
+    },
+    {
+      "text": "10",
+      "bounds": [
+        153.36279069767443,
+        137.81111111111113,
+        12.0,
+        10.416666666666657
+      ],
+      "clipped": false
+    },
+    {
+      "text": "20",
+      "bounds": [
+        242.5255813953488,
+        137.81111111111113,
+        12.0,
+        10.416666666666657
+      ],
+      "clipped": false
+    },
+    {
+      "text": "30",
+      "bounds": [
+        331.68837209302325,
+        137.81111111111113,
+        12.0,
+        10.416666666666657
+      ],
+      "clipped": false
+    },
+    {
+      "text": "V0",
+      "bounds": [
+        47.47777777777778,
+        241.7188357082943,
+        13.0,
+        9.722222222222229
+      ],
+      "clipped": false
+    },
+    {
+      "text": "V1",
+      "bounds": [
+        47.47777777777778,
+        217.449172786946,
+        13.0,
+        9.722222222222229
+      ],
+      "clipped": false
+    },
+    {
+      "text": "V3",
+      "bounds": [
+        47.47777777777778,
+        193.17950986559768,
+        13.0,
+        9.722222222222229
+      ],
+      "clipped": false
+    },
+    {
+      "text": "V5o",
+      "bounds": [
+        41.47777777777778,
+        168.90984694424938,
+        19.0,
+        9.722222222222229
+      ],
+      "clipped": false
+    },
+    {
+      "text": "04 / C1 PORTABILITY FAILS · TOLERANCE ±3 PER 512",
+      "bounds": [
+        70.2,
+        281.16945529513885,
+        347.1875,
+        11.836100260416686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "Two families. 21 forced deletions.",
+      "bounds": [
+        70.2,
+        1248.3580403645833,
+        702.953125,
+        36.84195963541674
+      ],
+      "clipped": false
+    },
+    {
+      "text": "The bridge is still open.",
+      "bounds": [
+        70.2,
+        1202.4580403645832,
+        492.00000000000006,
+        36.84195963541674
+      ],
+      "clipped": false
+    },
+    {
+      "text": "TRUTH PLATE 04  /  EXACT FINITE EVIDENCE + CERTIFIED BOUNDS",
+      "bounds": [
+        71.28,
+        1184.85,
+        415.625,
+        11.25
+      ],
+      "clipped": false
+    },
+    {
+      "text": "21",
+      "bounds": [
+        777.6,
+        1066.4777777777779,
+        124.0,
+        97.22222222222217
+      ],
+      "clipped": false
+    },
+    {
+      "text": "forced\ndeletions",
+      "bounds": [
+        945.0,
+        1105.911111111111,
+        90.0,
+        38.888888888888914
+      ],
+      "clipped": false
+    },
+    {
+      "text": "q = 53  ·  Singer N = 2,706",
+      "bounds": [
+        780.8399999999999,
+        1050.6309244791669,
+        162.0,
+        10.469075520833258
+      ],
+      "clipped": false
+    },
+    {
+      "text": "Bose N = 2,670  ·  exact maxima",
+      "bounds": [
+        780.8399999999999,
+        1029.0309244791667,
+        186.0,
+        10.469075520833258
+      ],
+      "clipped": false
+    },
+    {
+      "text": "FIXED PARAMETERS",
+      "bounds": [
+        71.28,
+        1138.8111111111111,
+        124.953125,
+        11.388888888888914
+      ],
+      "clipped": false
+    },
+    {
+      "text": "R N = 7…85 · Singer 16 primes / 397 cuts · Bose all-gap\nS9 m = 32 · L = 4 · h = 1 · H = 32\nGAP-09 k = 16 · D = 176 · 8 fibers · 14 pair slots\ncandidates 46.021262…306.339225 M · exact integer cells\nadaptive scans F 206…446 / A 212…386 · 9 D=150 fibers\nclosure engine 18f85b3ceedc… · matplotlib 3.11.2 / Agg",
+      "bounds": [
+        71.28,
+        1037.55,
+        330.0,
+        93.75
+      ],
+      "clipped": false
+    },
+    {
+      "text": "support = rulers / cuts / variants\nlog₁₀ scale · monitor floor 0.26",
+      "bounds": [
+        907.1999999999999,
+        693.375,
+        130.9999999999999,
+        22.125
+      ],
+      "clipped": false
+    },
+    {
+      "text": "H = 32 row · 10/48 instantiate · 38 outside",
+      "bounds": [
+        691.2,
+        312.2646809895833,
+        174.8125,
+        9.035319010416686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "POST-HOC adversary · pair-channel allocation, not a ruler",
+      "bounds": [
+        691.2,
+        287.9646809895833,
+        230.671875,
+        9.035319010416686
+      ],
+      "clipped": false
+    },
+    {
+      "text": "Three rows pass; V5o moves 29 → 21. Chaotic-float calibration does not port;\nmain runs stopped.",
+      "bounds": [
+        70.2,
+        82.08055555555556,
+        313.625,
+        24.569444444444443
+      ],
+      "clipped": false
+    },
+    {
+      "text": "OPEN / NOT CLAIMED",
+      "bounds": [
+        529.2,
+        253.45,
+        158.0,
+        12.5
+      ],
+      "clipped": false
+    },
+    {
+      "text": "01  exact T(N) / √N tradeoff curve\n02  non-q53 / Bose sliding-curve replay\n03  global tradeoff beyond per-ruler tightness\n04  position–label–separation coupling that beats S9\n05  uniform diameter bound · no prize claim",
+      "bounds": [
+        529.2,
+        173.68124999999998,
+        260.0,
+        67.96875
+      ],
+      "clipped": false
+    },
+    {
+      "text": "SCOPE + GRADE",
+      "bounds": [
+        529.2,
+        144.31666666666666,
+        90.0,
+        9.583333333333343
+      ],
+      "clipped": false
+    },
+    {
+      "text": "R: exact computation, 7…85 + measured family cuts.\nS9: proof + exact rational replay; adversary is post-hoc.\nGAP-09: eight declared D=176 fibers; search efficiency only.\nC1: one named VM replay; stopped at the frozen gate.",
+      "bounds": [
+        529.2,
+        82.49722222222223,
+        300.0,
+        51.15277777777777
+      ],
+      "clipped": false
+    },
+    {
+      "text": "HONESTY  exact values only · no per-candidate geometry invented · no smoothing · lower family trend ≠ asymptotic proof · h/2 ceiling shown only on certified cells",
+      "bounds": [
+        70.2,
+        61.43126627604166,
+        781.90625,
+        10.118733723958336
+      ],
+      "clipped": false
+    },
+    {
+      "text": "PROVENANCE  full paths + SHA-256 + plotted arrays: A4_truth_plotted_values.json · R/S9/C1 use their accepted certificates, not closure CSV surrogates",
+      "bounds": [
+        70.2,
+        47.7,
+        612.015625,
+        9.0
+      ],
+      "clipped": false
+    },
+    {
+      "text": "Jeromie Beasley — gap-conditioned rows, moving cuts, Face Lab, One Tree, One Ball, Sidon Reciprocal Atlas",
+      "bounds": [
+        70.2,
+        25.65,
+        512.59375,
+        10.118733723958336
+      ],
+      "clipped": false
+    }
+  ]
+}
